@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T20:29:41.523Z",
+  "updatedAt": "2026-12-04T16:28:56.923Z",
   "listings": {
     "dollardealers:dd-samsung-43-smart-tv-2": {
       "key": "dollardealers:dd-samsung-43-smart-tv-2",
@@ -1469,9 +1469,9 @@
         "src-a-display-65"
       ],
       "firstSeenAt": "2026-09-30T14:17:31.640Z",
-      "lastSeenAt": "2026-12-03T20:29:41.523Z",
-      "firstSeen": "2026-12-03T20:29:41.523Z",
-      "lastSeen": "2026-12-03T20:29:41.523Z",
+      "lastSeenAt": "2026-12-04T16:28:56.923Z",
+      "firstSeen": "2026-12-04T16:28:56.923Z",
+      "lastSeen": "2026-12-04T16:28:56.923Z",
       "aiContext": "Displays 65\" / OLED (Ref 65\" Display Generic)",
       "ai": {
         "isTruePositive": true,
@@ -1595,9 +1595,9 @@
         "src-a-baseus-blade"
       ],
       "firstSeenAt": "2026-10-06T01:13:27.461Z",
-      "lastSeenAt": "2026-12-03T20:29:41.523Z",
-      "firstSeen": "2026-12-03T20:29:41.523Z",
-      "lastSeen": "2026-12-03T20:29:41.523Z",
+      "lastSeenAt": "2026-12-04T16:28:56.923Z",
+      "firstSeen": "2026-12-04T16:28:56.923Z",
+      "lastSeen": "2026-12-04T16:28:56.923Z",
       "aiContext": "Baseus Power (chargers / power banks) (Baseus charger (GaN / USB-C), Baseus battery pack (mAh))",
       "ai": {
         "isTruePositive": true,
@@ -1891,9 +1891,9 @@
         "src-a-baseus-blade"
       ],
       "firstSeenAt": "2026-10-19T15:02:45.254Z",
-      "lastSeenAt": "2026-12-03T20:29:41.523Z",
-      "firstSeen": "2026-12-03T20:29:41.523Z",
-      "lastSeen": "2026-12-03T20:29:41.523Z",
+      "lastSeenAt": "2026-12-04T16:28:56.923Z",
+      "firstSeen": "2026-12-04T16:28:56.923Z",
+      "lastSeen": "2026-12-04T16:28:56.923Z",
       "aiContext": "Baseus Power (chargers / power banks) (Baseus power bank, Baseus battery pack (mAh))",
       "ai": {
         "isTruePositive": true,
@@ -2058,9 +2058,9 @@
         "src-a-display-65"
       ],
       "firstSeenAt": "2026-10-28T14:34:34.629Z",
-      "lastSeenAt": "2026-12-03T20:29:41.523Z",
-      "firstSeen": "2026-12-03T20:29:41.523Z",
-      "lastSeen": "2026-12-03T20:29:41.523Z",
+      "lastSeenAt": "2026-12-04T16:28:56.923Z",
+      "firstSeen": "2026-12-04T16:28:56.923Z",
+      "lastSeen": "2026-12-04T16:28:56.923Z",
       "aiContext": "Displays 65\" / OLED (Ref 65\" Display Generic)",
       "ai": {
         "isTruePositive": true,
@@ -2112,7 +2112,7 @@
       "seller": "Seller: CCPapakura",
       "rawText": "Ended Auction Lg Smart Tv 4K Oled Evo Ai Tv (2026) With Webos 65 Inch 65G4 ACCBAY Seller: CCPapakura Lg Smart Tv 4K Oled Evo Ai Tv (2026) With Webos 65 Inch 65G4 ACCBAY (185513635) $1,499.50 Quick Bid $1,499.50 remaining Sold $1,499.50 $1,499.50 0 Bid(s) View Details LG Smart Tv 4K Oled Evo Ai Tv (2026) With Webos 65 Inch 65G4 New in the box, with remote and with wall brackets, stand Goods are available for viewing at our store during our trading hours 7 days per week -Goods are offered for sale under the following conditions:-Goods must be paid for within 5 working days of the auction finishing-Goods have a 90 days warranty or longer as required by the Consumer Guarantees Act-ID Required upon pick up.-Online payments only - Credit and debit cards (MasterCard and Visa) and direct deposit.-In-store payments accepted. ***Stock Wanted***We are looking for more stock for our shop floor!Bring your good quality second hand goods for cash on the spot! All you need is your item and a valid ID Come and have a chat with one of our friendly staff at: Cash converters Papakura6-10 Railway Street West09 973 4266",
       "key": "cashconverters:cc-185513635",
-      "status": "active",
+      "status": "removed",
       "siteId": "cashconverters",
       "sourceListingId": "cc-185513635",
       "canonicalUrl": "https://shop.cashconverters.co.nz/Listing/Details/185513635/Lg-Smart-Tv-4K-Oled-Evo-Ai-Tv-2026-With-Webos-65-Inch-65G4-ACCBAY",
@@ -2158,9 +2158,9 @@
         "src-a-power-tools"
       ],
       "firstSeenAt": "2026-10-30T14:38:00.503Z",
-      "lastSeenAt": "2026-12-03T20:29:41.523Z",
-      "firstSeen": "2026-12-03T20:29:41.523Z",
-      "lastSeen": "2026-12-03T20:29:41.523Z",
+      "lastSeenAt": "2026-12-04T16:28:56.923Z",
+      "firstSeen": "2026-12-04T16:28:56.923Z",
+      "lastSeen": "2026-12-04T16:28:56.923Z",
       "aiContext": "Cordless Power Equipment (High-CFM Blower, Any EGO 56V item)",
       "ai": {
         "isTruePositive": true,
@@ -2191,9 +2191,9 @@
         "src-a-power-tools"
       ],
       "firstSeenAt": "2026-10-30T14:38:00.503Z",
-      "lastSeenAt": "2026-12-03T20:29:41.523Z",
-      "firstSeen": "2026-12-03T20:29:41.523Z",
-      "lastSeen": "2026-12-03T20:29:41.523Z",
+      "lastSeenAt": "2026-12-04T16:28:56.923Z",
+      "firstSeen": "2026-12-04T16:28:56.923Z",
+      "lastSeen": "2026-12-04T16:28:56.923Z",
       "aiContext": "Cordless Power Equipment (Arc Lithium Battery Pack, Any EGO 56V item)",
       "ai": {
         "isTruePositive": true,
@@ -2225,9 +2225,9 @@
         "src-a-bluetti"
       ],
       "firstSeenAt": "2026-11-04T15:49:27.801Z",
-      "lastSeenAt": "2026-12-03T20:29:41.523Z",
-      "firstSeen": "2026-12-03T20:29:41.523Z",
-      "lastSeen": "2026-12-03T20:29:41.523Z",
+      "lastSeenAt": "2026-12-04T16:28:56.923Z",
+      "firstSeen": "2026-12-04T16:28:56.923Z",
+      "lastSeen": "2026-12-04T16:28:56.923Z",
       "aiContext": "Bluetti Power Stations (Bluetti AC power station, Bluetti Power Station power station, Any Bluetti item (solar panel, battery, accessory))",
       "ai": {
         "isTruePositive": true,
@@ -2258,9 +2258,9 @@
         "src-a-power-tools"
       ],
       "firstSeenAt": "2026-11-06T00:54:20.303Z",
-      "lastSeenAt": "2026-12-03T20:29:41.523Z",
-      "firstSeen": "2026-12-03T20:29:41.523Z",
-      "lastSeen": "2026-12-03T20:29:41.523Z",
+      "lastSeenAt": "2026-12-04T16:28:56.923Z",
+      "firstSeen": "2026-12-04T16:28:56.923Z",
+      "lastSeen": "2026-12-04T16:28:56.923Z",
       "aiContext": "Cordless Power Equipment (Arc Lithium Battery Pack, Any EGO 56V item)",
       "ai": {
         "isTruePositive": true,
@@ -2290,9 +2290,9 @@
         "src-a-baseus-blade"
       ],
       "firstSeenAt": "2026-11-06T00:54:20.303Z",
-      "lastSeenAt": "2026-12-03T20:29:41.523Z",
-      "firstSeen": "2026-12-03T20:29:41.523Z",
-      "lastSeen": "2026-12-03T20:29:41.523Z",
+      "lastSeenAt": "2026-12-04T16:28:56.923Z",
+      "firstSeen": "2026-12-04T16:28:56.923Z",
+      "lastSeen": "2026-12-04T16:28:56.923Z",
       "aiContext": "Baseus Power (chargers / power banks) (Baseus power bank)",
       "ai": {
         "isTruePositive": true,
@@ -2489,9 +2489,9 @@
         "src-b-baseus-blade"
       ],
       "firstSeenAt": "2026-11-11T00:29:01.801Z",
-      "lastSeenAt": "2026-12-03T20:29:41.523Z",
-      "firstSeen": "2026-12-03T20:29:41.523Z",
-      "lastSeen": "2026-12-03T20:29:41.523Z",
+      "lastSeenAt": "2026-12-04T16:28:56.923Z",
+      "firstSeen": "2026-12-04T16:28:56.923Z",
+      "lastSeen": "2026-12-04T16:28:56.923Z",
       "aiContext": "Baseus Power (chargers / power banks) (Baseus power bank, Baseus battery pack (mAh))",
       "ai": {
         "isTruePositive": true,
@@ -2521,9 +2521,9 @@
         "src-b-display-65"
       ],
       "firstSeenAt": "2026-11-12T01:50:55.901Z",
-      "lastSeenAt": "2026-12-03T20:29:41.523Z",
-      "firstSeen": "2026-12-03T20:29:41.523Z",
-      "lastSeen": "2026-12-03T20:29:41.523Z",
+      "lastSeenAt": "2026-12-04T16:28:56.923Z",
+      "firstSeen": "2026-12-04T16:28:56.923Z",
+      "lastSeen": "2026-12-04T16:28:56.923Z",
       "aiContext": "Displays 65\" / OLED (Ref 65\" Display Generic)",
       "ai": {
         "isTruePositive": true,
@@ -2580,9 +2580,9 @@
         "src-b-anker-nano"
       ],
       "firstSeenAt": "2026-11-20T16:27:36.908Z",
-      "lastSeenAt": "2026-12-03T20:29:41.523Z",
-      "firstSeen": "2026-12-03T20:29:41.523Z",
-      "lastSeen": "2026-12-03T20:29:41.523Z",
+      "lastSeenAt": "2026-12-04T16:28:56.923Z",
+      "firstSeen": "2026-12-04T16:28:56.923Z",
+      "lastSeen": "2026-12-04T16:28:56.923Z",
       "aiContext": "Anker Power (chargers / power banks) (Anker power bank)",
       "ai": {
         "isTruePositive": true,
@@ -2645,9 +2645,9 @@
         "src-a-baseus-blade"
       ],
       "firstSeenAt": "2026-11-21T01:12:43.075Z",
-      "lastSeenAt": "2026-12-03T20:29:41.523Z",
-      "firstSeen": "2026-12-03T20:29:41.523Z",
-      "lastSeen": "2026-12-03T20:29:41.523Z",
+      "lastSeenAt": "2026-12-04T16:28:56.923Z",
+      "firstSeen": "2026-12-04T16:28:56.923Z",
+      "lastSeen": "2026-12-04T16:28:56.923Z",
       "aiContext": "Baseus Power (chargers / power banks) (Baseus power bank)",
       "ai": {
         "isTruePositive": true,
@@ -2678,9 +2678,9 @@
         "src-a-power-tools"
       ],
       "firstSeenAt": "2026-11-22T00:10:52.113Z",
-      "lastSeenAt": "2026-12-03T20:29:41.523Z",
-      "firstSeen": "2026-12-03T20:29:41.523Z",
-      "lastSeen": "2026-12-03T20:29:41.523Z",
+      "lastSeenAt": "2026-12-04T16:28:56.923Z",
+      "firstSeen": "2026-12-04T16:28:56.923Z",
+      "lastSeen": "2026-12-04T16:28:56.923Z",
       "aiContext": "Cordless Power Equipment (Arc Lithium Battery Pack, Any EGO 56V item)",
       "ai": {
         "isTruePositive": true,
@@ -2710,9 +2710,9 @@
         "src-a-display-65"
       ],
       "firstSeenAt": "2026-11-22T15:44:20.813Z",
-      "lastSeenAt": "2026-12-03T20:29:41.523Z",
-      "firstSeen": "2026-12-03T20:29:41.523Z",
-      "lastSeen": "2026-12-03T20:29:41.523Z",
+      "lastSeenAt": "2026-12-04T16:28:56.923Z",
+      "firstSeen": "2026-12-04T16:28:56.923Z",
+      "lastSeen": "2026-12-04T16:28:56.923Z",
       "aiContext": "Displays 65\" / OLED (Ref 65\" Display Generic)",
       "ai": {
         "isTruePositive": true,
@@ -2743,9 +2743,9 @@
         "src-a-power-tools"
       ],
       "firstSeenAt": "2026-11-24T04:40:31.091Z",
-      "lastSeenAt": "2026-12-03T20:29:41.523Z",
-      "firstSeen": "2026-12-03T20:29:41.523Z",
-      "lastSeen": "2026-12-03T20:29:41.523Z",
+      "lastSeenAt": "2026-12-04T16:28:56.923Z",
+      "firstSeen": "2026-12-04T16:28:56.923Z",
+      "lastSeen": "2026-12-04T16:28:56.923Z",
       "aiContext": "Cordless Power Equipment (Line Trimmer / Brushcutter, Any EGO 56V item)",
       "ai": {
         "isTruePositive": true,
@@ -2775,9 +2775,9 @@
         "src-a-ecoflow"
       ],
       "firstSeenAt": "2026-11-24T04:40:31.091Z",
-      "lastSeenAt": "2026-12-03T20:29:41.523Z",
-      "firstSeen": "2026-12-03T20:29:41.523Z",
-      "lastSeen": "2026-12-03T20:29:41.523Z",
+      "lastSeenAt": "2026-12-04T16:28:56.923Z",
+      "firstSeen": "2026-12-04T16:28:56.923Z",
+      "lastSeen": "2026-12-04T16:28:56.923Z",
       "aiContext": "EcoFlow Power Stations (Any Ecoflow item (solar panel, battery, accessory))",
       "ai": {
         "isTruePositive": true,
@@ -2808,9 +2808,9 @@
         "src-a-power-tools"
       ],
       "firstSeenAt": "2026-12-02T15:59:42.741Z",
-      "lastSeenAt": "2026-12-03T20:29:41.523Z",
-      "firstSeen": "2026-12-03T20:29:41.523Z",
-      "lastSeen": "2026-12-03T20:29:41.523Z",
+      "lastSeenAt": "2026-12-04T16:28:56.923Z",
+      "firstSeen": "2026-12-04T16:28:56.923Z",
+      "lastSeen": "2026-12-04T16:28:56.923Z",
       "aiContext": "Cordless Power Equipment (Arc Lithium Battery Pack, Any EGO 56V item)",
       "ai": {
         "isTruePositive": true,
@@ -2818,6 +2818,64 @@
         "verdict": "Steal",
         "reason": "This is an authentic EGO 56V 4.0Ah battery pack (BA2240E) priced at just $74.50, which is exceptionally cheap for a working EGO battery in the New Zealand second-hand market."
       }
+    },
+    "cashconverters:cc-187470354": {
+      "id": "cc-187470354",
+      "title": "Anker Power Bank 25K ANKER POWER BANK",
+      "url": "https://shop.cashconverters.co.nz/Listing/Details/187470354/Anker-Power-Bank-25K-ANKER-POWER-BANK",
+      "price": 64.5,
+      "priceText": "64.50",
+      "seller": "Seller: CCHastings",
+      "rawText": "Ended Auction Anker Power Bank 25K ANKER POWER BANK B3438059-1 Seller: CCHastings Anker Power Bank 25K ANKER POWER BANK (187470354) $64.50 Quick Bid $64.50 remaining Sold $64.50 $64.50 0 Bid(s) View Details Anker Power Bank 25K ANKER POWER BANK All in box",
+      "key": "cashconverters:cc-187470354",
+      "status": "active",
+      "siteId": "cashconverters",
+      "sourceListingId": "cc-187470354",
+      "canonicalUrl": "https://shop.cashconverters.co.nz/Listing/Details/187470354/Anker-Power-Bank-25K-ANKER-POWER-BANK",
+      "priority": "high",
+      "matchedRules": [
+        "rule-a-high-anker-power-bank"
+      ],
+      "searchIds": [
+        "src-a-anker-nano"
+      ],
+      "firstSeenAt": "2026-12-04T16:28:56.923Z",
+      "lastSeenAt": "2026-12-04T16:28:56.923Z",
+      "firstSeen": "2026-12-04T16:28:56.923Z",
+      "lastSeen": "2026-12-04T16:28:56.923Z",
+      "aiContext": "Anker Power (chargers / power banks) (Anker power bank)",
+      "ai": {
+        "isTruePositive": true,
+        "score": 8,
+        "verdict": "Great Deal",
+        "reason": "A 25,000mAh Anker power bank for $64.50 NZD is well below typical second-hand market prices for high-capacity quality units."
+      }
+    },
+    "cashconverters:cc-187470404": {
+      "id": "cc-187470404",
+      "title": "Anker Power Bank 25K POWER BANK",
+      "url": "https://shop.cashconverters.co.nz/Listing/Details/187470404/Anker-Power-Bank-25K-POWER-BANK",
+      "price": 66,
+      "priceText": "66.00",
+      "seller": "Seller: CCHastings",
+      "rawText": "Ended Auction Anker Power Bank 25K POWER BANK B3438056-1 Seller: CCHastings Anker Power Bank 25K POWER BANK (187470404) $66.00 Quick Bid $66.00 remaining Sold $65.00 $65.00 1 Bid(s) View Details Anker Power Bank 25K POWER BANK All in box",
+      "key": "cashconverters:cc-187470404",
+      "status": "active",
+      "siteId": "cashconverters",
+      "sourceListingId": "cc-187470404",
+      "canonicalUrl": "https://shop.cashconverters.co.nz/Listing/Details/187470404/Anker-Power-Bank-25K-POWER-BANK",
+      "priority": "high",
+      "matchedRules": [
+        "rule-a-high-anker-power-bank"
+      ],
+      "searchIds": [
+        "src-a-anker-nano"
+      ],
+      "firstSeenAt": "2026-12-04T16:28:56.923Z",
+      "lastSeenAt": "2026-12-04T16:28:56.923Z",
+      "firstSeen": "2026-12-04T16:28:56.923Z",
+      "lastSeen": "2026-12-04T16:28:56.923Z",
+      "aiContext": "Anker Power (chargers / power banks) (Anker power bank)"
     }
   }
 }
