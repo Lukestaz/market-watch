@@ -63,7 +63,19 @@ Executing search: Source A - XMR/C Drones (alternate spelling) (cashconverters)
 Executing search: Source B - XMR/C Drones (alternate spelling) (dollardealers)
 [DollarDealers] Fetching: https://dollardealers.co.nz/?s=xmr%2Fc&post_type=product
 [DollarDealers] Found 0 listings for /?s=xmr%2Fc&post_type=product
-Total raw listings collected: 72
+Executing search: Source A - eufy (cashconverters)
+[CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=eufy&StatusFilter=active_only
+[CashConverters] Found 8 listings for /Browse?FullTextQuery=eufy&StatusFilter=active_only
+Executing search: Source B - eufy (dollardealers)
+[DollarDealers] Fetching: https://dollardealers.co.nz/?s=eufy&post_type=product
+[DollarDealers] Found 14 listings for /?s=eufy&post_type=product
+Executing search: Source A - Schlage (cashconverters)
+[CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=Schlage&StatusFilter=active_only
+[CashConverters] Found 0 listings for /Browse?FullTextQuery=Schlage&StatusFilter=active_only
+Executing search: Source B - Schlage (dollardealers)
+[DollarDealers] Fetching: https://dollardealers.co.nz/?s=schlage&post_type=product
+[DollarDealers] Found 0 listings for /?s=schlage&post_type=product
+Total raw listings collected: 86
 [Auction] Detail HTTP 403
 [Auction] Detail HTTP 403
 [Auction] Detail HTTP 403
@@ -90,11 +102,32 @@ Total raw listings collected: 72
 [Details] Enriching high item: ANKER POWERBANK
 [Details] Enriching high item: Baseus 20,800mAh Portable Power Bank
 [Auction] Detail HTTP 403
-[Details] Enriching high item: Bluetti Portable Power Station AC180P
-[Auction] Detail HTTP 403
 [Details] Enriching high item: Bluetti Portable Power Station 300W
 [Auction] Detail HTTP 403
-Candidate listings passing keyword rules: 19
+[Details] Enriching high item: Bluetti Portable Power Station AC180P
+[Auction] Detail HTTP 403
+[Auction] Detail HTTP 403
+[Details] Enriching high item: Eufy Security Camera INDOOR CAM 2K PAN & TILT
+[Auction] Detail HTTP 403
+[Details] Enriching high item: Eufy 2K Doorbell Battery + Homebase 2 *Used* E8123C12
+[Auction] Detail HTTP 403
+[Details] Enriching high item: Eufy Security Camera S3 PRO CAMERA ADD ON
+[Auction] Detail HTTP 403
+[Details] Enriching high item: Eufy Security Camera Set 2X CAM 2C PRO + HOMEBASE 2 T8010
+[Auction] Detail HTTP 403
+[Details] Enriching high item: Eufy Camera SOLARCAM 2K MAX COLOUR EUFYCAME40
+[Auction] Detail HTTP 403
+[Details] Enriching high item: Eufy Camera SOLARCAM 2K MAX COLOUR EUFYCAME40
+[Auction] Detail HTTP 403
+[Details] Enriching high item: Eufy Security Camera Kit 2X E42 CAMS WITH HOMEBASE TB030
+[Auction] Detail HTTP 403
+[Details] Enriching high item: EUFY T8210C DOORBELL CAMERA
+[Details] Enriching high item: EUFY E8530TY1 SECURITY CAMERA SET
+[Details] Enriching high item: EUFY SECURITY CAMERA S330
+[Details] Enriching high item: EUFY CAMERA CHARGER 2K RESOLUTION CAM 2C PRO3
+[Details] Enriching high item: EUFY CAMERA 2K RESOLUTION CAM2C PRO3
+[Details] Enriching high item: EUFY SECURITY CAMERA E40
+Candidate listings passing keyword rules: 33
 [AI] "Lg Tv - 65 Inch 4K Uhd Smart Led 65UP7550PVG" -> Great Deal (score: 8/10, valid: true)
 [AI] "Lg Tv 65 INCH SMART 65UA7350PSB" -> Great Deal (score: 8/10, valid: true)
 [AI] "Ego 5Ah Rechargeable Battery 56V BA2800T" -> Great Deal (score: 8/10, valid: true)
@@ -111,13 +144,21 @@ Candidate listings passing keyword rules: 19
 [AI] "LG TV 65" -> Fair Price (score: 5/10, valid: true)
 [AI] "ANKER POWERBANK" -> Fair Price (score: 6/10, valid: true)
 [AI] "Baseus 20,800mAh Portable Power Bank" -> Fair Price (score: 6/10, valid: true)
-[AI] "Bluetti Portable Power Station AC180P" -> Steal (score: 9/10, valid: true)
-[AI Evaluator] Available flash models: gemini-flash-latest, gemini-2.5-flash, gemini-flash-lite-latest, gemini-3.8-flash
 [AI] "Bluetti Portable Power Station 300W" -> Fair Price (score: 6/10, valid: true)
+[AI] "Bluetti Portable Power Station AC180P" -> Steal (score: 9/10, valid: true)
 [AI] "Ecoflow Inverter 245WH EFR705" -> Great Deal (score: 8/10, valid: true)
-Listings verified after AI assessment: 19
-Listing events detected: 19
-Sending email alert for 1 event(s) to [REDACTED_EMAIL]...
-Email alert sent successfully.
-[UI] Generated index.html and feed.json in ./dist
-Market Watch run complete.
+[AI Evaluator] Available flash models: gemini-flash-latest, gemini-2.5-flash, gemini-flash-lite-latest, gemini-3.8-flash
+[AI] "Eufy Security Camera INDOOR CAM 2K PAN & TILT" -> Great Deal (score: 7/10, valid: true)
+[AI Evaluator] Gemini (gemini-flash-latest) HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
+[AI] "Eufy 2K Doorbell Battery + Homebase 2 *Used* E8123C12" -> Fair Price (score: 6/10, valid: true)
+[AI Evaluator] Gemini (gemini-flash-latest) HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
+[AI] "Eufy Security Camera S3 PRO CAMERA ADD ON" -> Great Deal (score: 8/10, valid: true)
+[AI] "Eufy Security Camera Set 2X CAM 2C PRO + HOMEBASE 2 T8010" -> Great Deal (score: 8/10, valid: true)
+[AI] "Eufy Camera SOLARCAM 2K MAX COLOUR EUFYCAME40" -> Great Deal (score: 7/10, valid: true)
+[AI] "Eufy Camera SOLARCAM 2K MAX COLOUR EUFYCAME40" -> Great Deal (score: 8/10, valid: true)
