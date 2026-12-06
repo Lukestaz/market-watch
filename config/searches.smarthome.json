@@ -1,0 +1,26 @@
+[
+  {"id":"src-a-eufy","site":"cashconverters","label":"Source A - eufy","path":"/Browse?FullTextQuery=eufy&StatusFilter=active_only","enabled":true,"rules":[
+    {"id":"rule-a-high-eufy-lock","label":"eufy lock","priority":"high","includeKeywords":["eufy*","lock"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]},
+    {"id":"rule-a-high-eufy-doorbell","label":"eufy doorbell","priority":"high","includeKeywords":["eufy*","doorbell"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]},
+    {"id":"rule-a-high-eufy-camera","label":"eufy camera","priority":"high","includeKeywords":["eufy*","camera"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]},
+    {"id":"rule-a-high-eufycam","label":"EufyCam","priority":"high","includeKeywords":["eufycam*"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]},
+    {"id":"rule-a-high-eufy-robovac","label":"eufy RoboVac","priority":"high","includeKeywords":["eufy*","robovac*"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]},
+    {"id":"rule-a-high-eufy-homebase","label":"eufy HomeBase","priority":"high","includeKeywords":["eufy*","homebase*"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]},
+    {"id":"rule-a-normal-eufy","label":"Any eufy item","priority":"normal","includeKeywords":["eufy*"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]}
+  ]},
+  {"id":"src-b-eufy","site":"dollardealers","label":"Source B - eufy","path":"/?s=eufy&post_type=product","enabled":true,"rules":[
+    {"id":"rule-b-high-eufy-lock","label":"eufy lock","priority":"high","includeKeywords":["eufy*","lock"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]},
+    {"id":"rule-b-high-eufy-doorbell","label":"eufy doorbell","priority":"high","includeKeywords":["eufy*","doorbell"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]},
+    {"id":"rule-b-high-eufy-camera","label":"eufy camera","priority":"high","includeKeywords":["eufy*","camera"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]},
+    {"id":"rule-b-high-eufycam","label":"EufyCam","priority":"high","includeKeywords":["eufycam*"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]},
+    {"id":"rule-b-high-eufy-robovac","label":"eufy RoboVac","priority":"high","includeKeywords":["eufy*","robovac*"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]},
+    {"id":"rule-b-high-eufy-homebase","label":"eufy HomeBase","priority":"high","includeKeywords":["eufy*","homebase*"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]},
+    {"id":"rule-b-normal-eufy","label":"Any eufy item","priority":"normal","includeKeywords":["eufy*"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]}
+  ]},
+  {"id":"src-a-schlage","site":"cashconverters","label":"Source A - Schlage","path":"/Browse?FullTextQuery=Schlage&StatusFilter=active_only","enabled":true,"rules":[
+    {"id":"rule-a-high-schlage","label":"Any Schlage item","priority":"high","includeKeywords":["schlage"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]}
+  ]},
+  {"id":"src-b-schlage","site":"dollardealers","label":"Source B - Schlage","path":"/?s=schlage&post_type=product","enabled":true,"rules":[
+    {"id":"rule-b-high-schlage","label":"Any Schlage item","priority":"high","includeKeywords":["schlage"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]}
+  ]}
+]
