@@ -32,10 +32,10 @@ Executing search: Source B - Anker Power (chargers / power banks) (dollardealers
 [DollarDealers] Found 8 listings for /?s=anker&post_type=product
 Executing search: Source B - Baseus Power (chargers / power banks) (dollardealers)
 [DollarDealers] Fetching: https://dollardealers.co.nz/?s=baseus&post_type=product
-[DollarDealers] Found 6 listings for /?s=baseus&post_type=product
+[DollarDealers] Found 4 listings for /?s=baseus&post_type=product
 Executing search: Source A - Bluetti Power Stations (cashconverters)
 [CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=Bluetti&StatusFilter=active_only
-[CashConverters] Found 1 listings for /Browse?FullTextQuery=Bluetti&StatusFilter=active_only
+[CashConverters] Found 2 listings for /Browse?FullTextQuery=Bluetti&StatusFilter=active_only
 Executing search: Source B - Bluetti Power Stations (dollardealers)
 [DollarDealers] Fetching: https://dollardealers.co.nz/?s=bluetti&post_type=product
 [DollarDealers] Found 0 listings for /?s=bluetti&post_type=product
@@ -92,13 +92,14 @@ Total raw listings collected: 72
 [Auction] Detail HTTP 403
 [Details] Enriching high item: Bluetti Portable Power Station AC180P
 [Auction] Detail HTTP 403
-Candidate listings passing keyword rules: 18
+[Details] Enriching high item: Bluetti Portable Power Station 300W
+[Auction] Detail HTTP 403
+Candidate listings passing keyword rules: 19
 [AI] "Lg Tv - 65 Inch 4K Uhd Smart Led 65UP7550PVG" -> Great Deal (score: 8/10, valid: true)
 [AI] "Lg Tv 65 INCH SMART 65UA7350PSB" -> Great Deal (score: 8/10, valid: true)
 [AI] "Ego 5Ah Rechargeable Battery 56V BA2800T" -> Great Deal (score: 8/10, valid: true)
 [AI] "Ego Tool Battery - 56V 4.0Ah BA2240E**Faulty - Parts Only**" -> Overpriced (score: 2/10, valid: true)
 [AI] "Ego Lithium Ion Battery**56V BA2240E" -> Steal (score: 9/10, valid: true)
-[AI Evaluator] Available flash models: gemini-flash-latest, gemini-2.5-flash, gemini-flash-lite-latest, gemini-3.8-flash
 [AI] "Ego Battery 2.5AH 56V 2023 BA1400T" -> Steal (score: 9/10, valid: true)
 [AI] "Ego 56V Cordless Line Trimmer ST1400E- ST" -> Steal (score: 10/10, valid: true)
 [AI] "Anker Power Bank 25K ANKER POWER BANK" -> Great Deal (score: 8/10, valid: true)
@@ -111,9 +112,11 @@ Candidate listings passing keyword rules: 18
 [AI] "ANKER POWERBANK" -> Fair Price (score: 6/10, valid: true)
 [AI] "Baseus 20,800mAh Portable Power Bank" -> Fair Price (score: 6/10, valid: true)
 [AI] "Bluetti Portable Power Station AC180P" -> Steal (score: 9/10, valid: true)
+[AI Evaluator] Available flash models: gemini-flash-latest, gemini-2.5-flash, gemini-flash-lite-latest, gemini-3.8-flash
+[AI] "Bluetti Portable Power Station 300W" -> Fair Price (score: 6/10, valid: true)
 [AI] "Ecoflow Inverter 245WH EFR705" -> Great Deal (score: 8/10, valid: true)
-Listings verified after AI assessment: 18
-Listing events detected: 18
+Listings verified after AI assessment: 19
+Listing events detected: 19
 Sending email alert for 1 event(s) to [REDACTED_EMAIL]...
 Email alert sent successfully.
 [UI] Generated index.html and feed.json in ./dist
