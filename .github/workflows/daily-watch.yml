@@ -2,8 +2,9 @@ name: Daily Market Watch Scrape and Alert
 
 on:
   schedule:
-    - cron: '0 8 * * *'
-    - cron: '0 20 * * *'
+    - cron: '0 21 * * *' # 10:00 AM NZDT (9:00 AM NZST)
+    - cron: '0 23 * * *' # 12:00 PM NZDT (11:00 AM NZST)
+    - cron: '0 3 * * *'  # 4:00 PM NZDT (3:00 PM NZST)
   push:
     branches: [main]
     paths:
