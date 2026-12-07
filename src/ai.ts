@@ -19,6 +19,33 @@ export interface BatchEvalInput {
   targetContext: string;
 }
 
+// ---- Run-wide AI health: stop hammering Gemini when it is overloaded or out of quota ----
+const AI_BUDGET_MS = 5 * 60 * 1000;
+const BATCH_PAUSE_MS = 6000;
+let aiStartedAt = 0;
+let aiDisabled = false;
+let consecutiveFailures = 0;
+
+function sleep(ms: number): Promise<void> {
+  return new Promise((r) => setTimeout(r, ms));
+}
+
+function aiAvailable(): boolean {
+  if (aiDisabled) return false;
+  if (aiStartedAt && Date.now() - aiStartedAt > AI_BUDGET_MS) {
+    aiDisabled = true;
+    console.warn("[AI Evaluator] Time budget exhausted; skipping AI for the rest of this run.");
+    return false;
+  }
+  return true;
+}
+
+function retryDelayMs(errText: string): number {
+  const m = errText.match(/"retryDelay":\s*"(\d+(?:\.\d+)?)s"/) ?? errText.match(/retry in (\d+(?:\.\d+)?)s/i);
+  const seconds = m ? Number(m[1]) : 0;
+  return Math.min(Math.max(seconds * 1000, 3000), 20000);
+}
+
 function toEvaluation(parsed: any): AiEvaluation | null {
   if (!parsed || typeof parsed !== "object") return null;
   return {
@@ -34,48 +61,72 @@ function toEvaluation(parsed: any): AiEvaluation | null {
 }
 
 async function callGeminiJson(apiKey: string, prompt: string, label: string): Promise<any | null> {
+  if (!aiAvailable()) return null;
+  if (!aiStartedAt) aiStartedAt = Date.now();
+
   const models = await resolveModels(apiKey);
   if (models.length === 0) return null;
 
-  let attempt = 0;
-  for (const model of models) {
-    const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`;
+  let sawRetryable = false;
+  for (let pass = 0; pass < 2; pass++) {
+    let waitMs = 0;
+    for (const model of models) {
+      if (deadModels.has(model)) continue;
+      const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`;
 
-    try {
-      const res = await fetch(endpoint, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          contents: [{ parts: [{ text: prompt }] }],
-          generationConfig: {
-            responseMimeType: "application/json",
-            temperature: 0.1
+      try {
+        const res = await fetch(endpoint, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            contents: [{ parts: [{ text: prompt }] }],
+            generationConfig: {
+              responseMimeType: "application/json",
+              temperature: 0.1
+            }
+          })
+        });
+
+        if (!res.ok) {
+          const errText = await res.text();
+          console.warn(`[AI Evaluator] Gemini (${model}) HTTP ${res.status}: ${errText.slice(0, 150)}`);
+          if (res.status === 404 || res.status === 400) {
+            deadModels.add(model);
+          } else if (res.status === 429 || res.status === 503) {
+            sawRetryable = true;
+            waitMs = Math.max(waitMs, retryDelayMs(errText));
+            if (res.status === 429 && /PerDay/i.test(errText)) {
+              aiDisabled = true;
+              console.warn("[AI Evaluator] Daily quota exhausted; skipping AI for the rest of this run.");
+              return null;
+            }
           }
-        })
-      });
-
-      if (!res.ok) {
-        const errText = await res.text();
-        console.warn(`[AI Evaluator] Gemini (${model}) HTTP ${res.status}: ${errText.slice(0, 150)}`);
-        if (res.status === 404 || res.status === 400) deadModels.add(model);
-        if ((res.status === 503 || res.status === 429) && attempt < 2) {
-          await new Promise((r) => setTimeout(r, 2000 * (attempt + 1)));
-          attempt++;
-          models.splice(models.indexOf(model) + 1, 0, model);
+          continue;
         }
-        continue;
+
+        const data = (await res.json()) as GeminiResponse;
+        const rawText = data.candidates?.[0]?.content?.parts?.[0]?.text;
+        if (!rawText) continue;
+
+        const parsed = JSON.parse(rawText);
+        consecutiveFailures = 0;
+        return parsed;
+      } catch (err) {
+        console.warn(`[AI Evaluator] Error evaluating ${label} with ${model}:`, err);
       }
-
-      const data = (await res.json()) as GeminiResponse;
-      const rawText = data.candidates?.[0]?.content?.parts?.[0]?.text;
-      if (!rawText) continue;
-
-      return JSON.parse(rawText);
-    } catch (err) {
-      console.warn(`[AI Evaluator] Error evaluating ${label} with ${model}:`, err);
     }
+
+    if (!sawRetryable || pass === 1 || !aiAvailable()) break;
+    await sleep(waitMs);
   }
 
+  if (sawRetryable) {
+    consecutiveFailures++;
+    if (consecutiveFailures >= 2) {
+      aiDisabled = true;
+      console.warn("[AI Evaluator] Gemini is overloaded or rate-limited; skipping AI for the rest of this run.");
+    }
+  }
   return null;
 }
 
@@ -129,7 +180,8 @@ Respond ONLY with valid, raw JSON in this exact structure:
 
 /**
  * Evaluates candidate listings in batches (default 12 per request) to minimize API calls and 429s.
- * Falls back to single-item evaluation for any items missing from a batch response.
+ * If a whole batch fails, those listings are left unscored this run (no per-item retry storm).
+ * Single-item fallback is used only for items missing from an otherwise valid batch response.
  */
 export async function evaluateListingsBatchWithGemini(
   items: BatchEvalInput[],
@@ -140,7 +192,13 @@ export async function evaluateListingsBatchWithGemini(
   if (!apiKey || items.length === 0) return results;
 
   for (let i = 0; i < items.length; i += batchSize) {
+    if (!aiAvailable()) {
+      console.warn(`[AI Evaluator] Skipping remaining ${items.length - i} listings (AI unavailable this run).`);
+      break;
+    }
+
     const chunk = items.slice(i, i + batchSize);
+    const batchLabel = `batch ${Math.floor(i / batchSize) + 1} (${chunk.length} items)`;
     const payload = chunk.map(({ listing, targetContext }) => ({
       id: listing.key,
       targetContext,
@@ -180,27 +238,31 @@ Respond ONLY with a raw JSON array containing one object per input listing, pres
   }
 ]`;
 
-    const parsed = await callGeminiJson(apiKey, prompt, `batch ${Math.floor(i / batchSize) + 1} (${chunk.length} items)`);
-    if (Array.isArray(parsed)) {
-      for (const entry of parsed) {
+    const parsed = await callGeminiJson(apiKey, prompt, batchLabel);
+    const entries: any[] | undefined = Array.isArray(parsed)
+      ? parsed
+      : parsed && typeof parsed === "object"
+        ? (Object.values(parsed).find((v) => Array.isArray(v)) as any[] | undefined)
+        : undefined;
+
+    if (!entries) {
+      console.warn(`[AI Evaluator] ${batchLabel} failed; leaving these listings unscored this run.`);
+    } else {
+      for (const entry of entries) {
         if (entry && typeof entry.id === "string") {
           const ev = toEvaluation(entry);
           if (ev) results.set(entry.id, ev);
         }
       }
-    }
-
-    // Fallback for any items missing from the batch response
-    for (const item of chunk) {
-      if (!results.has(item.listing.key)) {
+      for (const item of chunk) {
+        if (results.has(item.listing.key)) continue;
+        if (!aiAvailable()) break;
         const single = await evaluateListingWithGemini(item.listing, item.targetContext);
         if (single) results.set(item.listing.key, single);
       }
     }
 
-    if (i + batchSize < items.length) {
-      await new Promise((r) => setTimeout(r, 2000));
-    }
+    if (i + batchSize < items.length) await sleep(BATCH_PAUSE_MS);
   }
 
   return results;
