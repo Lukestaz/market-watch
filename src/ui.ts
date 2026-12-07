@@ -103,9 +103,12 @@ export async function generateUiFiles(state: WatchState, events: ListingEvent[])
   const now = new Date();
   const nzTimeString = now.toLocaleString("en-NZ", {
     timeZone: "Pacific/Auckland",
-    dateStyle: "full",
-    timeStyle: "medium"
-  });
+    day: "numeric",
+    month: "numeric",
+    year: "numeric",
+    hour: "numeric",
+    minute: "2-digit"
+  }) + " NZ";
 
   const cardsHtml =
     activeListings.length > 0
@@ -117,7 +120,7 @@ export async function generateUiFiles(state: WatchState, events: ListingEvent[])
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Market Watcher Dashboard</title>
+  <title>Market Watch</title>
   <style>
     :root {
       --bg: #0f172a;
@@ -139,7 +142,7 @@ export async function generateUiFiles(state: WatchState, events: ListingEvent[])
       background-color: var(--bg);
       color: var(--text);
       line-height: 1.5;
-      padding: 24px;
+      padding: 20px;
     }
 
     .container {
@@ -151,11 +154,11 @@ export async function generateUiFiles(state: WatchState, events: ListingEvent[])
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding-bottom: 20px;
-      margin-bottom: 20px;
+      padding-bottom: 12px;
+      margin-bottom: 12px;
       border-bottom: 1px solid var(--border);
       flex-wrap: wrap;
-      gap: 16px;
+      gap: 12px;
     }
 
     .title-group h1 {
@@ -171,16 +174,16 @@ export async function generateUiFiles(state: WatchState, events: ListingEvent[])
       margin-top: 6px;
       background: rgba(59, 130, 246, 0.1);
       border: 1px solid rgba(59, 130, 246, 0.25);
-      padding: 4px 10px;
+      padding: 3px 9px;
       border-radius: 6px;
       color: #93c5fd;
-      font-size: 13px;
+      font-size: 12px;
       font-weight: 500;
     }
 
     .pulse-dot {
-      width: 8px;
-      height: 8px;
+      width: 7px;
+      height: 7px;
       border-radius: 50%;
       background: #22c55e;
       display: inline-block;
@@ -188,22 +191,23 @@ export async function generateUiFiles(state: WatchState, events: ListingEvent[])
     }
 
     .stats {
-      display: flex;
-      gap: 12px;
-      flex-wrap: wrap;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 6px;
     }
 
     .stat-box {
       background: var(--card-bg);
       border: 1px solid var(--border);
-      padding: 8px 14px;
+      padding: 6px 10px;
       border-radius: 8px;
       text-align: center;
-      min-width: 85px;
+      min-width: 0;
     }
 
     .stat-val {
       font-size: 18px;
+      line-height: 1.2;
       font-weight: 800;
       color: var(--text);
     }
@@ -211,32 +215,35 @@ export async function generateUiFiles(state: WatchState, events: ListingEvent[])
     .stat-box.high .stat-val { color: var(--high); }
 
     .stat-label {
-      font-size: 11px;
+      font-size: 10px;
       text-transform: uppercase;
       color: var(--text-muted);
       font-weight: 600;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
 
     /* Controls Bar */
     .controls {
       display: flex;
       flex-wrap: wrap;
-      gap: 12px;
+      gap: 8px;
       align-items: center;
-      margin-bottom: 24px;
+      margin-bottom: 16px;
       background: var(--card-bg);
-      padding: 12px 16px;
+      padding: 10px;
       border-radius: 10px;
       border: 1px solid var(--border);
     }
 
     .search-input {
       flex: 1;
-      min-width: 260px;
+      min-width: 200px;
       background: var(--bg);
       border: 1px solid var(--border);
       color: var(--text);
-      padding: 10px 14px;
+      padding: 8px 12px;
       border-radius: 8px;
       font-size: 14px;
       outline: none;
@@ -248,7 +255,7 @@ export async function generateUiFiles(state: WatchState, events: ListingEvent[])
 
     .filter-group {
       display: flex;
-      gap: 8px;
+      gap: 6px;
       flex-wrap: wrap;
     }
 
@@ -256,9 +263,9 @@ export async function generateUiFiles(state: WatchState, events: ListingEvent[])
       background: var(--bg);
       border: 1px solid var(--border);
       color: var(--text-muted);
-      padding: 8px 14px;
+      padding: 7px 11px;
       border-radius: 8px;
-      font-size: 13px;
+      font-size: 12px;
       font-weight: 600;
       cursor: pointer;
       transition: all 0.15s ease;
@@ -277,8 +284,8 @@ export async function generateUiFiles(state: WatchState, events: ListingEvent[])
 
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
-      gap: 20px;
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+      gap: 16px;
     }
 
     .card {
@@ -441,12 +448,21 @@ export async function generateUiFiles(state: WatchState, events: ListingEvent[])
     }
 
     footer {
-      margin-top: 40px;
-      padding-top: 20px;
+      margin-top: 30px;
+      padding-top: 16px;
       border-top: 1px solid var(--border);
       text-align: center;
       font-size: 12px;
       color: var(--text-muted);
+    }
+
+    @media (max-width: 640px) {
+      body { padding: 12px; }
+      .stats { width: 100%; }
+      .stat-box { padding: 5px 4px; }
+      .stat-val { font-size: 16px; }
+      .stat-label { font-size: 9px; }
+      .search-input { width: 100%; min-width: 0; }
     }
   </style>
 </head>
@@ -454,10 +470,10 @@ export async function generateUiFiles(state: WatchState, events: ListingEvent[])
   <div class="container">
     <header>
       <div class="title-group">
-        <h1>Market Watcher Dashboard</h1>
+        <h1>Market Watch</h1>
         <div class="last-updated">
           <span class="pulse-dot"></span>
-          <span>Last updated: <strong>${nzTimeString}</strong></span>
+          <span>Updated <strong>${nzTimeString}</strong></span>
         </div>
       </div>
       <div class="stats">
@@ -471,7 +487,7 @@ export async function generateUiFiles(state: WatchState, events: ListingEvent[])
         </div>
         <div class="stat-box high">
           <div class="stat-val">${highCount}</div>
-          <div class="stat-label">Priority</div>
+          <div class="stat-label">High</div>
         </div>
         <div class="stat-box">
           <div class="stat-val">${events.length}</div>
@@ -485,12 +501,12 @@ export async function generateUiFiles(state: WatchState, events: ListingEvent[])
       <input type="text" 
              id="searchInput" 
              class="search-input" 
-             placeholder="Search items, models (e.g. TG-7, 65, Blade), branch, or keywords..." 
+             placeholder="Search title, model, branch, rules…" 
              oninput="applyFilters()">
       <div class="filter-group">
         <button class="filter-btn active" data-filter="priority" data-value="all" onclick="setPriorityFilter('all', this)">All</button>
         <button class="filter-btn" data-filter="priority" data-value="critical" onclick="setPriorityFilter('critical', this)">🚨 Critical (${criticalCount})</button>
-        <button class="filter-btn" data-filter="priority" data-value="high" onclick="setPriorityFilter('high', this)">⭐ Priority (${highCount})</button>
+        <button class="filter-btn" data-filter="priority" data-value="high" onclick="setPriorityFilter('high', this)">⭐ High (${highCount})</button>
         <button class="filter-btn" data-filter="priority" data-value="normal" onclick="setPriorityFilter('normal', this)">Normal (${normalCount})</button>
         <button class="filter-btn" data-filter="store" data-value="cashconverters" onclick="setStoreFilter('cashconverters', this)">Store A (${storeACount})</button>
         <button class="filter-btn" data-filter="store" data-value="dollardealers" onclick="setStoreFilter('dollardealers', this)">Store B (${storeBCount})</button>
@@ -502,7 +518,7 @@ export async function generateUiFiles(state: WatchState, events: ListingEvent[])
     </div>
 
     <footer>
-      <p>Automated market alerts running via GitHub Actions &bull; <a href="${REPO_URL}" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">View Repository</a></p>
+      <p>Automated market alerts via GitHub Actions &bull; <a href="${REPO_URL}" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">View Repository</a></p>
     </footer>
   </div>
 
@@ -527,7 +543,6 @@ export async function generateUiFiles(state: WatchState, events: ListingEvent[])
       if (activeStore === store) {
         activeStore = 'all';
         btn.classList.remove('active');
-        document.querySelector('[data-filter="store"]').classList.add('active');
       } else {
         activeStore = store;
         document.querySelectorAll('[data-filter="store"]').forEach(b => b.classList.remove('active'));
