@@ -146,3 +146,42 @@ Candidate listings passing keyword rules: 35
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
+[AI Evaluator] Gemini (gemini-flash-latest) HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
+[AI Evaluator] Gemini (gemini-2.5-flash) HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use
+[AI] "Ego Tool Charger POWER+ CHARGER 56V CH2100E" -> Not Relevant (score: 1/10, valid: false)
+[AI] Dropping false positive: Ego Tool Charger POWER+ CHARGER 56V CH2100E (This is a battery charger rather than a cordless power equipment bare tool, and at NZD $134.50 it is overpriced for a used standard CH2100E charger.)
+[AI] "Ego 5Ah Rechargeable Battery 56V BA2800T" -> Great Deal (score: 8/10, valid: true)
+[AI] "Ego 56V Cordless Line Trimmer ST1400E- ST" -> Steal (score: 10/10, valid: true)
+[AI] "Anker Power Bank 25K ANKER POWER BANK" -> Great Deal (score: 8/10, valid: true)
+[AI] "Anker Power Bank 25K POWER BANK" -> Great Deal (score: 8/10, valid: true)
+[AI Evaluator] Gemini (gemini-flash-latest) HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
+[AI Evaluator] Gemini (gemini-flash-latest) HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
+[AI Evaluator] Gemini (gemini-flash-latest) HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
+[AI] "Anker Power Bank 25K ANKER POWER BANK" -> Steal (score: 9/10, valid: true)
+[AI] "Baseus Wireless Charger 5000 MAH" -> Fair Price (score: 5/10, valid: true)
+[AI] "Baseus Power Bank 10K" -> Fair Price (score: 4/10, valid: true)
+[AI] "Baseus Power Bank 10000MAH 22.5W" -> Great Deal (score: 8/10, valid: true)
+[AI] "Baseus Powerbank **10K**" -> Fair Price (score: 6.5/10, valid: true)
+[AI] "LG TV 65" -> Fair Price (score: 5/10, valid: true)
+[AI] "ANKER POWERBANK" -> Fair Price (score: 6/10, valid: true)
+[AI] "Baseus 20,800mAh Portable Power Bank" -> Fair Price (score: 6/10, valid: true)
+[AI] "Bluetti Portable Power Station 300W" -> Fair Price (score: 6/10, valid: true)
+[AI Evaluator] Gemini (gemini-flash-latest) HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a

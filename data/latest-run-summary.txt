@@ -1,42 +1,3 @@
-[CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=FIMI&StatusFilter=active_only
-[CashConverters] Found 0 listings for /Browse?FullTextQuery=FIMI&StatusFilter=active_only
-Executing search: Source B - FIMI Drones (all models) (dollardealers)
-[DollarDealers] Fetching: https://dollardealers.co.nz/?s=fimi&post_type=product
-[DollarDealers] Found 0 listings for /?s=fimi&post_type=product
-Executing search: Source A - XMRC Drones (M9 and other models) (cashconverters)
-[CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=XMRC&StatusFilter=active_only
-[CashConverters] Found 0 listings for /Browse?FullTextQuery=XMRC&StatusFilter=active_only
-Executing search: Source B - XMRC Drones (M9 and other models) (dollardealers)
-[DollarDealers] Fetching: https://dollardealers.co.nz/?s=xmrc&post_type=product
-[DollarDealers] Found 0 listings for /?s=xmrc&post_type=product
-Executing search: Source A - XMR/C Drones (alternate spelling) (cashconverters)
-[CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=XMR%2FC&StatusFilter=active_only
-[CashConverters] Found 0 listings for /Browse?FullTextQuery=XMR%2FC&StatusFilter=active_only
-Executing search: Source B - XMR/C Drones (alternate spelling) (dollardealers)
-[DollarDealers] Fetching: https://dollardealers.co.nz/?s=xmr%2Fc&post_type=product
-[DollarDealers] Found 0 listings for /?s=xmr%2Fc&post_type=product
-Executing search: Source A - eufy (cashconverters)
-[CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=eufy&StatusFilter=active_only
-[CashConverters] Found 8 listings for /Browse?FullTextQuery=eufy&StatusFilter=active_only
-Executing search: Source B - eufy (dollardealers)
-[DollarDealers] Fetching: https://dollardealers.co.nz/?s=eufy&post_type=product
-[DollarDealers] Found 12 listings for /?s=eufy&post_type=product
-Executing search: Source A - Schlage (cashconverters)
-[CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=Schlage&StatusFilter=active_only
-[CashConverters] Found 0 listings for /Browse?FullTextQuery=Schlage&StatusFilter=active_only
-Executing search: Source B - Schlage (dollardealers)
-[DollarDealers] Fetching: https://dollardealers.co.nz/?s=schlage&post_type=product
-[DollarDealers] Found 0 listings for /?s=schlage&post_type=product
-Total raw listings collected: 86
-[Auction] Detail HTTP 403
-[Auction] Detail HTTP 403
-[Auction] Detail HTTP 403
-[Details] Enriching high item: Ego Lithium Ion Battery**56V BA2240E
-[Auction] Detail HTTP 403
-[Details] Enriching high item: Ego Tool Battery - 56V 4.0Ah BA2240E**Faulty - Parts Only**
-[Auction] Detail HTTP 403
-[Details] Enriching high item: Ego Battery 2.5AH 56V 2023 BA1400T
-[Auction] Detail HTTP 403
 [Details] Enriching high item: Ego Tool Charger POWER+ CHARGER 56V CH2100E
 [Auction] Detail HTTP 403
 [Details] Enriching high item: Ego 5Ah Rechargeable Battery 56V BA2800T
@@ -94,6 +55,45 @@ Candidate listings passing keyword rules: 35
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
+[AI Evaluator] Gemini (gemini-flash-latest) HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
+[AI Evaluator] Gemini (gemini-flash-latest) HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
+[AI Evaluator] Gemini (gemini-2.5-flash) HTTP 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use
+[AI] "Ego Tool Charger POWER+ CHARGER 56V CH2100E" -> Not Relevant (score: 1/10, valid: false)
+[AI] Dropping false positive: Ego Tool Charger POWER+ CHARGER 56V CH2100E (This is a battery charger rather than a cordless power equipment bare tool, and at NZD $134.50 it is overpriced for a used standard CH2100E charger.)
+[AI] "Ego 5Ah Rechargeable Battery 56V BA2800T" -> Great Deal (score: 8/10, valid: true)
+[AI] "Ego 56V Cordless Line Trimmer ST1400E- ST" -> Steal (score: 10/10, valid: true)
+[AI] "Anker Power Bank 25K ANKER POWER BANK" -> Great Deal (score: 8/10, valid: true)
+[AI] "Anker Power Bank 25K POWER BANK" -> Great Deal (score: 8/10, valid: true)
+[AI Evaluator] Gemini (gemini-flash-latest) HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
+[AI Evaluator] Gemini (gemini-flash-latest) HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
+[AI Evaluator] Gemini (gemini-flash-latest) HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
+[AI] "Anker Power Bank 25K ANKER POWER BANK" -> Steal (score: 9/10, valid: true)
+[AI] "Baseus Wireless Charger 5000 MAH" -> Fair Price (score: 5/10, valid: true)
+[AI] "Baseus Power Bank 10K" -> Fair Price (score: 4/10, valid: true)
+[AI] "Baseus Power Bank 10000MAH 22.5W" -> Great Deal (score: 8/10, valid: true)
+[AI] "Baseus Powerbank **10K**" -> Fair Price (score: 6.5/10, valid: true)
+[AI] "LG TV 65" -> Fair Price (score: 5/10, valid: true)
+[AI] "ANKER POWERBANK" -> Fair Price (score: 6/10, valid: true)
+[AI] "Baseus 20,800mAh Portable Power Bank" -> Fair Price (score: 6/10, valid: true)
+[AI] "Bluetti Portable Power Station 300W" -> Fair Price (score: 6/10, valid: true)
 [AI Evaluator] Gemini (gemini-flash-latest) HTTP 503: {
   "error": {
     "code": 503,
