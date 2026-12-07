@@ -45,7 +45,16 @@ export async function recoverAuction(raw: RawListing): Promise<AuctionRaw> {
   const url = new URL(raw.url);
   if (url.protocol !== 'https:' || url.hostname !== 'shop.cashconverters.co.nz' || !url.pathname.startsWith('/Listing/Details/')) return raw;
   try {
-    const res = await fetch(url, { redirect: 'error', signal: AbortSignal.timeout(15000), headers: { 'User-Agent': 'Mozilla/5.0', Accept: 'text/html' } });
+    const res = await fetch(url, {
+      redirect: 'error',
+      signal: AbortSignal.timeout(15000),
+      headers: {
+        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
+        Accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
+        'Accept-Language': 'en-NZ,en;q=0.9',
+        Referer: 'https://shop.cashconverters.co.nz/Browse'
+      }
+    });
     if (!res.ok) { console.warn('[Auction] Detail HTTP ' + res.status); return raw; }
     const fields = parseAuctionHtml(await res.text());
     return { ...raw, ...fields, price: fields.price ?? raw.price, priceText: fields.priceText ?? raw.priceText, auctionFetchedAt: new Date().toISOString() };
