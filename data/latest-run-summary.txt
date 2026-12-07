@@ -1,3 +1,54 @@
+
+> market-watch@0.1.0 watch
+> NODE_EXTRA_CA_CERTS=certs/geotrust-tls-rsa-ca-g1.pem tsx src/index.ts
+
+Starting Market Watch run...
+Executing search: Source A - Displays 65" / OLED (cashconverters)
+[CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=LG%20tv
+[CashConverters] Found 29 listings for /Browse?FullTextQuery=LG%20tv
+Executing search: Source A - Cordless Power Equipment (cashconverters)
+[CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=EGO%2056V
+[CashConverters] Found 6 listings for /Browse?FullTextQuery=EGO%2056V
+Executing search: Source A - Tough Cameras (TG-6 / TG-7) (cashconverters)
+[CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=Olympus%20Tough
+[CashConverters] Found 0 listings for /Browse?FullTextQuery=Olympus%20Tough
+Executing search: Source A - Anker Power (chargers / power banks) (cashconverters)
+[CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=Anker&StatusFilter=active_only
+[CashConverters] Found 4 listings for /Browse?FullTextQuery=Anker&StatusFilter=active_only
+Executing search: Source A - Baseus Power (chargers / power banks) (cashconverters)
+[CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=Baseus&StatusFilter=active_only
+[CashConverters] Found 6 listings for /Browse?FullTextQuery=Baseus&StatusFilter=active_only
+Executing search: Source B - Displays 65" / OLED (dollardealers)
+[DollarDealers] Fetching: https://dollardealers.co.nz/?s=lg+tv&post_type=product
+[DollarDealers] Found 20 listings for /?s=lg+tv&post_type=product
+Executing search: Source B - Cordless Power Equipment (dollardealers)
+[DollarDealers] Fetching: https://dollardealers.co.nz/?s=ego+56v&post_type=product
+[DollarDealers] Found 16 listings for /?s=ego+56v&post_type=product
+Executing search: Source B - Tough Cameras (TG-6 / TG-7) (dollardealers)
+[DollarDealers] Fetching: https://dollardealers.co.nz/?s=olympus+tough&post_type=product
+[DollarDealers] Found 0 listings for /?s=olympus+tough&post_type=product
+Executing search: Source B - Anker Power (chargers / power banks) (dollardealers)
+[DollarDealers] Fetching: https://dollardealers.co.nz/?s=anker&post_type=product
+[DollarDealers] Found 6 listings for /?s=anker&post_type=product
+Executing search: Source B - Baseus Power (chargers / power banks) (dollardealers)
+[DollarDealers] Fetching: https://dollardealers.co.nz/?s=baseus&post_type=product
+[DollarDealers] Found 4 listings for /?s=baseus&post_type=product
+Executing search: Source A - Bluetti Power Stations (cashconverters)
+[CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=Bluetti&StatusFilter=active_only
+[CashConverters] Found 2 listings for /Browse?FullTextQuery=Bluetti&StatusFilter=active_only
+Executing search: Source B - Bluetti Power Stations (dollardealers)
+[DollarDealers] Fetching: https://dollardealers.co.nz/?s=bluetti&post_type=product
+[DollarDealers] Found 0 listings for /?s=bluetti&post_type=product
+Executing search: Source A - EcoFlow Power Stations (cashconverters)
+[CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=EcoFlow&StatusFilter=active_only
+[CashConverters] Found 2 listings for /Browse?FullTextQuery=EcoFlow&StatusFilter=active_only
+Executing search: Source B - EcoFlow Power Stations (dollardealers)
+[DollarDealers] Fetching: https://dollardealers.co.nz/?s=ecoflow&post_type=product
+[DollarDealers] Found 0 listings for /?s=ecoflow&post_type=product
+Executing search: Source A - FIMI Drones (all models) (cashconverters)
+[CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=FIMI&StatusFilter=active_only
+[CashConverters] Found 0 listings for /Browse?FullTextQuery=FIMI&StatusFilter=active_only
+Executing search: Source B - FIMI Drones (all models) (dollardealers)
 [DollarDealers] Fetching: https://dollardealers.co.nz/?s=fimi&post_type=product
 [DollarDealers] Found 0 listings for /?s=fimi&post_type=product
 Executing search: Source A - XMRC Drones (M9 and other models) (cashconverters)
@@ -41,60 +92,3 @@ Total raw listings collected: 86
 [Details] Enriching high item: Baseus 20,800mAh Portable Power Bank
 [Details] Enriching high item: Bluetti Portable Power Station 300W
 [Details] Enriching high item: Bluetti Portable Power Station AC180P
-[Details] Enriching high item: Eufy Security Camera INDOOR CAM 2K PAN & TILT
-[Details] Enriching high item: Eufy 2K Doorbell Battery + Homebase 2 *Used* E8123C12
-[Details] Enriching high item: Eufy Security Camera S3 PRO CAMERA ADD ON
-[Details] Enriching high item: Eufy Security Camera Set 2X CAM 2C PRO + HOMEBASE 2 T8010
-[Details] Enriching high item: Eufy Camera SOLARCAM 2K MAX COLOUR EUFYCAME40
-[Details] Enriching high item: Eufy Camera SOLARCAM 2K MAX COLOUR EUFYCAME40
-[Details] Enriching high item: Eufy Security Camera Kit 2X E42 CAMS WITH HOMEBASE TB030
-[Details] Enriching high item: EUFY T8210C DOORBELL CAMERA
-[Details] Enriching high item: EUFY E8530TY1 SECURITY CAMERA SET
-[Details] Enriching high item: EUFY SECURITY CAMERA S330
-[Details] Enriching high item: EUFY CAMERA CHARGER 2K RESOLUTION CAM 2C PRO3
-[Details] Enriching high item: EUFY CAMERA 2K RESOLUTION CAM2C PRO3
-[Details] Enriching high item: EUFY SECURITY CAMERA E40
-Candidate listings passing keyword rules: 35
-[AI Evaluator] Available flash models: gemini-flash-latest, gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash
-[AI Evaluator] Gemini (gemini-flash-latest) HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
-[AI Evaluator] Gemini (gemini-3.8-flash) HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
-[AI Evaluator] Gemini (gemini-3.7-flash) HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
-[AI Evaluator] Error evaluating batch 1 (12 items) with gemini-3.6-flash: TypeError: fetch failed
-    at node:internal/deps/undici/undici:14976:13
-    at async callGeminiJson (/home/runner/work/market-watch/market-watch/src/ai.ts:78:21)
-    at async evaluateListingsBatchWithGemini (/home/runner/work/market-watch/market-watch/src/ai.ts:241:20)
-    at async main (/home/runner/work/market-watch/market-watch/src/index.ts:78:46) {
-  [cause]: HeadersTimeoutError: Headers Timeout Error
-      at FastTimer.onParserTimeout [as _onTimeout] (/home/runner/work/market-watch/market-watch/node_modules/undici/lib/dispatcher/client-h1.js:811:28)
-      at Timeout.onTick [as _onTimeout] (/home/runner/work/market-watch/market-watch/node_modules/undici/lib/util/timers.js:162:13)
-      at listOnTimeout (node:internal/timers:581:17)
-      at process.processTimers (node:internal/timers:519:7) {
-    code: 'UND_ERR_HEADERS_TIMEOUT'
-  }
-}
-[AI Evaluator] Time budget exhausted; skipping AI for the rest of this run.
-[AI Evaluator] batch 1 (12 items) failed; leaving these listings unscored this run.
-[AI Evaluator] Skipping remaining 15 listings (AI unavailable this run).
-[AI] "LG TV 65" -> Fair Price (score: 5/10, valid: true)
-[AI] "ANKER POWERBANK" -> Fair Price (score: 6/10, valid: true)
-[AI] "Baseus 20,800mAh Portable Power Bank" -> Fair Price (score: 6/10, valid: true)
-[AI] "EUFY T8210C DOORBELL CAMERA" -> Overpriced (score: 4/10, valid: true)
-[AI] "EUFY E8530TY1 SECURITY CAMERA SET" -> Great Deal (score: 7/10, valid: true)
-[AI] "EUFY SECURITY CAMERA S330" -> Great Deal (score: 7/10, valid: true)
-[AI] "EUFY CAMERA 2K RESOLUTION CAM2C PRO3" -> Overpriced (score: 3/10, valid: true)
-[AI] "EUFY SECURITY CAMERA E40" -> Overpriced (score: 4/10, valid: true)
-Listings verified after AI assessment: 35
-Listing events detected: 35
-Sending email alert for 7 event(s) to [REDACTED_EMAIL]...
-Email alert sent successfully.
-[UI] Generated index.html and feed.json in ./dist
-Market Watch run complete.
