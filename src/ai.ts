@@ -14,30 +14,49 @@ interface GeminiResponse {
   };
 }
 
+interface GroqResponse {
+  choices?: Array<{ message?: { content?: string } }>;
+}
+
 export interface BatchEvalInput {
   listing: EnrichedListing;
   targetContext: string;
 }
 
-// ---- Run-wide AI health: stop hammering Gemini when it is overloaded or out of quota ----
+// ---- Run-wide AI health: stop hammering providers when they are overloaded or out of quota ----
 const AI_BUDGET_MS = 5 * 60 * 1000;
 const BATCH_PAUSE_MS = 6000;
 let aiStartedAt = 0;
-let aiDisabled = false;
-let consecutiveFailures = 0;
+let budgetWarned = false;
+let geminiDisabled = false;
+let groqDisabled = false;
+let geminiFailures = 0;
+let groqFailures = 0;
 
 function sleep(ms: number): Promise<void> {
   return new Promise((r) => setTimeout(r, ms));
 }
 
-function aiAvailable(): boolean {
-  if (aiDisabled) return false;
+function groqKey(): string {
+  return process.env.GROQ_API_KEY?.trim() ?? "";
+}
+
+function budgetOk(): boolean {
   if (aiStartedAt && Date.now() - aiStartedAt > AI_BUDGET_MS) {
-    aiDisabled = true;
-    console.warn("[AI Evaluator] Time budget exhausted; skipping AI for the rest of this run.");
+    if (!budgetWarned) {
+      budgetWarned = true;
+      console.warn("[AI Evaluator] Time budget exhausted; skipping AI for the rest of this run.");
+    }
+    geminiDisabled = true;
+    groqDisabled = true;
     return false;
   }
   return true;
+}
+
+function aiAvailable(): boolean {
+  if (!budgetOk()) return false;
+  return !geminiDisabled || (Boolean(groqKey()) && !groqDisabled);
 }
 
 function retryDelayMs(errText: string): number {
@@ -61,7 +80,7 @@ function toEvaluation(parsed: any): AiEvaluation | null {
 }
 
 async function callGeminiJson(apiKey: string, prompt: string, label: string): Promise<any | null> {
-  if (!aiAvailable()) return null;
+  if (!apiKey || geminiDisabled || !budgetOk()) return null;
   if (!aiStartedAt) aiStartedAt = Date.now();
 
   const models = await resolveModels(apiKey);
@@ -96,8 +115,8 @@ async function callGeminiJson(apiKey: string, prompt: string, label: string): Pr
             sawRetryable = true;
             waitMs = Math.max(waitMs, retryDelayMs(errText));
             if (res.status === 429 && /PerDay/i.test(errText)) {
-              aiDisabled = true;
-              console.warn("[AI Evaluator] Daily quota exhausted; skipping AI for the rest of this run.");
+              geminiDisabled = true;
+              console.warn("[AI Evaluator] Gemini daily quota exhausted; skipping Gemini for the rest of this run.");
               return null;
             }
           }
@@ -109,36 +128,114 @@ async function callGeminiJson(apiKey: string, prompt: string, label: string): Pr
         if (!rawText) continue;
 
         const parsed = JSON.parse(rawText);
-        consecutiveFailures = 0;
+        geminiFailures = 0;
         return parsed;
       } catch (err) {
         console.warn(`[AI Evaluator] Error evaluating ${label} with ${model}:`, err);
       }
     }
 
-    if (!sawRetryable || pass === 1 || !aiAvailable()) break;
+    // With a fallback available, don't sit waiting on Gemini: hand over to Groq immediately.
+    if (!sawRetryable || pass === 1 || !budgetOk() || (groqKey() && !groqDisabled)) break;
     await sleep(waitMs);
   }
 
   if (sawRetryable) {
-    consecutiveFailures++;
-    if (consecutiveFailures >= 2) {
-      aiDisabled = true;
-      console.warn("[AI Evaluator] Gemini is overloaded or rate-limited; skipping AI for the rest of this run.");
+    geminiFailures++;
+    if (geminiFailures >= 2) {
+      geminiDisabled = true;
+      console.warn("[AI Evaluator] Gemini is overloaded or rate-limited; skipping Gemini for the rest of this run.");
     }
   }
   return null;
 }
 
+// ---- Groq fallback (OpenAI-compatible endpoint) ----
+const GROQ_MODELS = ["openai/gpt-oss-120b", "llama-3.3-70b-versatile"];
+const groqDead = new Set<string>();
+
+async function callGroqJson(prompt: string, label: string, wrapArray: boolean): Promise<any | null> {
+  const key = groqKey();
+  if (!key || groqDisabled || !budgetOk()) return null;
+  if (!aiStartedAt) aiStartedAt = Date.now();
+
+  const content = wrapArray
+    ? `${prompt}\n\nIMPORTANT: return ONE JSON object of the form {"results": [ ...the array described above... ]} and nothing else.`
+    : prompt;
+
+  let sawRetryable = false;
+  for (let pass = 0; pass < 2; pass++) {
+    let waitMs = 0;
+    for (const model of GROQ_MODELS) {
+      if (groqDead.has(model)) continue;
+      try {
+        const res = await fetch("https://api.groq.com/openai/v1/chat/completions", {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Authorization: `Bearer ${key}` },
+          body: JSON.stringify({
+            model,
+            messages: [{ role: "user", content }],
+            temperature: 0.1,
+            response_format: { type: "json_object" },
+            max_completion_tokens: 4000,
+            reasoning_effort: model.includes("gpt-oss") ? "low" : undefined
+          })
+        });
+
+        if (!res.ok) {
+          const errText = await res.text();
+          console.warn(`[AI Evaluator] Groq (${model}) HTTP ${res.status}: ${errText.slice(0, 150)}`);
+          if (res.status === 404) {
+            groqDead.add(model);
+          } else if (res.status === 429 || res.status >= 500) {
+            sawRetryable = true;
+            const retryAfter = Number(res.headers.get("retry-after"));
+            const ms = (Number.isFinite(retryAfter) ? retryAfter : 0) * 1000;
+            waitMs = Math.max(waitMs, Math.min(Math.max(ms, 3000), 20000));
+          }
+          continue;
+        }
+
+        const data = (await res.json()) as GroqResponse;
+        const text = data.choices?.[0]?.message?.content;
+        if (!text) continue;
+
+        const parsed = JSON.parse(text);
+        groqFailures = 0;
+        console.log(`[AI Evaluator] ${label} scored by Groq (${model}).`);
+        return parsed;
+      } catch (err) {
+        console.warn(`[AI Evaluator] Groq error evaluating ${label} with ${model}:`, err);
+      }
+    }
+
+    if (!sawRetryable || pass === 1 || !budgetOk()) break;
+    await sleep(waitMs);
+  }
+
+  groqFailures++;
+  if (groqFailures >= 2) {
+    groqDisabled = true;
+    console.warn("[AI Evaluator] Groq is failing; skipping Groq for the rest of this run.");
+  }
+  return null;
+}
+
+async function callAiJson(apiKey: string, prompt: string, label: string, wrapArray: boolean): Promise<any | null> {
+  const fromGemini = await callGeminiJson(apiKey, prompt, label);
+  if (fromGemini !== null) return fromGemini;
+  return callGroqJson(prompt, label, wrapArray);
+}
+
 /**
- * Evaluates a single candidate listing using Google Gemini Flash.
+ * Evaluates a single candidate listing (Gemini first, Groq fallback).
  */
 export async function evaluateListingWithGemini(
   listing: EnrichedListing,
   targetContext: string
 ): Promise<AiEvaluation | null> {
-  const apiKey = process.env.GEMINI_API_KEY?.trim();
-  if (!apiKey) return null;
+  const apiKey = process.env.GEMINI_API_KEY?.trim() ?? "";
+  if (!apiKey && !groqKey()) return null;
 
   const descriptionSnippet = (listing.rawText ?? "").replace(/\s+/g, " ").trim().slice(0, 400);
 
@@ -174,22 +271,23 @@ Respond ONLY with valid, raw JSON in this exact structure:
   "reason": "1-sentence plain text summary of why it matches and if it's a good deal"
 }`;
 
-  const parsed = await callGeminiJson(apiKey, prompt, `"${listing.title}"`);
+  const parsed = await callAiJson(apiKey, prompt, `"${listing.title}"`, false);
   return toEvaluation(parsed);
 }
 
 /**
- * Evaluates candidate listings in batches (default 12 per request) to minimize API calls and 429s.
- * If a whole batch fails, those listings are left unscored this run (no per-item retry storm).
- * Single-item fallback is used only for items missing from an otherwise valid batch response.
+ * Evaluates candidate listings in batches (default 8 per request) to minimize API calls and 429s.
+ * Each batch tries Gemini first, then Groq. If a whole batch fails on both, those listings are
+ * left unscored this run (no per-item retry storm). Single-item fallback is used only for items
+ * missing from an otherwise valid batch response.
  */
 export async function evaluateListingsBatchWithGemini(
   items: BatchEvalInput[],
-  batchSize = 12
+  batchSize = 8
 ): Promise<Map<string, AiEvaluation>> {
   const results = new Map<string, AiEvaluation>();
-  const apiKey = process.env.GEMINI_API_KEY?.trim();
-  if (!apiKey || items.length === 0) return results;
+  const apiKey = process.env.GEMINI_API_KEY?.trim() ?? "";
+  if ((!apiKey && !groqKey()) || items.length === 0) return results;
 
   for (let i = 0; i < items.length; i += batchSize) {
     if (!aiAvailable()) {
@@ -238,7 +336,7 @@ Respond ONLY with a raw JSON array containing one object per input listing, pres
   }
 ]`;
 
-    const parsed = await callGeminiJson(apiKey, prompt, batchLabel);
+    const parsed = await callAiJson(apiKey, prompt, batchLabel, true);
     const entries: any[] | undefined = Array.isArray(parsed)
       ? parsed
       : parsed && typeof parsed === "object"
@@ -314,7 +412,7 @@ async function resolveModels(apiKey: string): Promise<string[]> {
   const list = (await discovered).filter((m) => !deadModels.has(m));
   if (list.length === 0 && deadModels.size > 0 && !(resolveModels as any).warned) {
     (resolveModels as any).warned = true;
-    console.warn("[AI Evaluator] No working Gemini model; skipping AI for the rest of this run.");
+    console.warn("[AI Evaluator] No working Gemini model; skipping Gemini for the rest of this run.");
   }
   return list;
 }
