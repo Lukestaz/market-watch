@@ -5,11 +5,12 @@
 <title>Market Watch — Watch / Hide</title>
 <style>
 :root{color-scheme:dark;--critical:#ef4444;--high:#f97316;--normal:#64748b}*{box-sizing:border-box}body{margin:0;background:#0f172a;color:#f8fafc;font:16px/1.5 system-ui,sans-serif}main{max-width:1280px;margin:auto;padding:24px}h1{margin:0;font-size:28px}p{color:#cbd5e1}header,.controls,.actions,.badges,.card-header,.stats{display:flex;gap:10px;flex-wrap:wrap;align-items:center}header{justify-content:space-between;border-bottom:1px solid #334155;padding-bottom:18px}.controls{margin:20px 0;padding:14px;background:#1e293b;border:1px solid #334155;border-radius:10px}input,select,button,.link{font:inherit;padding:9px 12px;border-radius:8px;border:1px solid #475569;background:#1e293b;color:#f8fafc}input{flex:1;min-width:180px}select{max-width:100%}button,.link{cursor:pointer}button:disabled{opacity:.45;cursor:wait}a{color:#93c5fd}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:20px}.card{padding:18px;border:1px solid #334155;border-left:4px solid var(--normal);border-radius:10px;background:#1e293b;display:flex;flex-direction:column;gap:12px;min-width:0;overflow-wrap:anywhere}.card[data-priority=critical]{border-left-color:var(--critical)}.card[data-priority=high]{border-left-color:var(--high)}.card h2{font-size:17px;line-height:1.35;margin:0}.card h2 a{color:#f8fafc;text-decoration:none}.card h2 a:hover{color:#93c5fd}.card p{margin:0}.card[data-decision=watch]{box-shadow:0 0 0 1px #fbbf24}.card[data-decision=hide]{border-style:dashed}.card-header{justify-content:space-between}.badges{gap:6px}.badge{font-size:11px;font-weight:700;padding:3px 7px;border-radius:4px;background:#334155}.badge-critical{background:var(--critical)}.badge-high{background:var(--high)}.badge-normal{background:var(--normal)}.badge-watch{background:#854d0e;color:#fde68a}.badge-hide{color:#cbd5e1}.actions{margin-top:auto;border-top:1px solid #334155;padding-top:12px}.actions button,.actions .link{font-size:13px}.link{text-decoration:none;display:inline-block}.primary{background:#2563eb;border-color:#3b82f6;color:white}.feedback{color:#fca5a5;font-size:12px}.price{color:#4ade80;font-weight:700;font-size:19px}.muted{font-size:13px;color:#94a3b8}.meta{font-size:13px;color:#94a3b8}.meta p{margin-bottom:4px;color:#94a3b8}.meta strong{color:#cbd5e1}.rules{font-size:11px}.ai-box{background:rgba(34,197,94,.1);border:1px solid rgba(34,197,94,.25);border-radius:6px;padding:10px;font-size:12px}.ai-box p{color:#86efac}.ai-box .ai-title{color:#4ade80;font-weight:600;margin-bottom:4px}.updated{display:inline-block;margin-top:8px;padding:4px 10px;border-radius:6px;background:rgba(59,130,246,.1);border:1px solid rgba(59,130,246,.25);color:#93c5fd;font-size:13px}.stats{margin-top:18px}.stat{background:#1e293b;border:1px solid #334155;border-radius:8px;padding:8px 14px;text-align:center;min-width:85px}.stat strong{display:block;font-size:20px}.stat span{font-size:11px;color:#94a3b8;text-transform:uppercase}.stat.critical strong{color:var(--critical)}.stat.high strong{color:var(--high)}.stat.watch strong{color:#fbbf24}#status{padding:10px 0;min-height:44px}#status[data-error=true]{color:#fca5a5}.active-choice{background:#854d0e}.empty{grid-column:1/-1;padding:30px;text-align:center}footer{margin-top:25px;color:#94a3b8;font-size:13px}@media(max-width:480px){main{padding:14px}.controls>*{width:100%}.card-header{align-items:flex-start}}
+.card{touch-action:pan-y;transition:transform .15s ease}.card[data-swipe=watch]{outline:2px solid #fbbf24}.card[data-swipe=hide]{outline:2px solid #94a3b8}
 </style>
 </head>
 <body><main>
 <header><div><h1>Market Watch</h1><div id="updated" class="updated">Feed updated: loading…</div></div><div class="actions"><button id="refresh">Refresh</button><button id="undo" disabled>Undo last change</button></div></header>
-<p class="muted">Private Watch/Hide view. Decisions sync across devices. Hide does not suppress email alerts yet.</p>
+<p class="muted">Private Watch/Hide view. Decisions sync across devices. Hide does not suppress email alerts yet. On touch screens, swipe a card right to Watch or left to Hide.</p>
 <div id="stats" class="stats" aria-label="Active listing totals"></div>
 <div id="status" role="status" aria-live="polite">Loading…</div>
 <div class="controls">
@@ -49,6 +50,37 @@ async function jsonRequest(path, options = {}) {
   if (!response.ok) throw new Error('Request failed (' + response.status + '). Reload to sign in again if needed.');
   if (!(response.headers.get('Content-Type') || '').includes('application/json')) throw new Error('Login required. Reload this page to sign in.');
   return response.json();
+}
+const SWIPE_DISTANCE = 90;
+function attachSwipe(card, id, row) {
+  let pointer = null, startX = 0, startY = 0, dx = 0, moved = false;
+  const reset = () => { pointer = null; dx = 0; card.style.transition = ''; card.style.transform = ''; delete card.dataset.swipe; };
+  card.addEventListener('pointerdown', event => {
+    moved = false;
+    if (event.pointerType === 'mouse' || !event.isPrimary || busy || !loaded) return;
+    pointer = event.pointerId; startX = event.clientX; startY = event.clientY; dx = 0;
+  });
+  card.addEventListener('pointermove', event => {
+    if (pointer !== event.pointerId) return;
+    dx = event.clientX - startX;
+    const dy = event.clientY - startY;
+    if (!moved && (Math.abs(dx) < 12 || Math.abs(dx) < Math.abs(dy) * 1.5)) return;
+    moved = true;
+    card.style.transition = 'none';
+    card.style.transform = 'translateX(' + Math.max(-140, Math.min(140, dx * 0.6)) + 'px)';
+    if (Math.abs(dx) >= SWIPE_DISTANCE) card.dataset.swipe = dx > 0 ? 'watch' : 'hide'; else delete card.dataset.swipe;
+  });
+  card.addEventListener('pointerup', event => {
+    if (pointer !== event.pointerId) return;
+    const distance = dx, wasMoved = moved;
+    reset();
+    if (!wasMoved || Math.abs(distance) < SWIPE_DISTANCE) return;
+    const decision = distance > 0 ? 'watch' : 'hide';
+    if (row.decision === decision) { status('Already ' + (decision === 'watch' ? 'watching' : 'hidden') + '.'); return; }
+    save(id, decision);
+  });
+  card.addEventListener('pointercancel', event => { if (pointer === event.pointerId) { reset(); moved = false; } });
+  card.addEventListener('click', event => { if (moved) { event.preventDefault(); event.stopPropagation(); moved = false; } }, true);
 }
 function render() {
   $('refresh').disabled = busy;
@@ -94,6 +126,7 @@ function render() {
     const hide = element('button', row.decision === 'hide' ? 'Unhide' : 'Hide'); hide.disabled = busy || !loaded; hide.addEventListener('click', () => save(id, row.decision === 'hide' ? 'normal' : 'hide'));
     actions.append(externalLink('View Listing →', id, 'link primary'), watch, hide); card.append(actions);
     const report = new URL('https://github.com/Lukestaz/market-watch/issues/new'); report.searchParams.set('title', '[False Positive] ' + (listing.title || 'Listing')); report.searchParams.set('body', '### False Positive Report\n- Item: ' + (listing.title || '') + '\n- URL: ' + id + '\n- Matched Rules: ' + (Array.isArray(listing.matchedRules) ? listing.matchedRules.join(', ') : '') + '\n\nPlease tune keywords to exclude this item.'); report.searchParams.set('labels', 'feedback'); card.append(externalLink('👎 False Positive', report.toString(), 'feedback'));
+    attachSwipe(card, id, row);
     fragment.append(card);
   }
   if (!visible.length) fragment.append(element('p', loaded ? 'No listings match this view.' : 'Listings unavailable until Refresh succeeds.', 'empty'));
