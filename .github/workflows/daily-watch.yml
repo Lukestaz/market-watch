@@ -48,23 +48,6 @@ jobs:
         id: typecheck
         run: npx tsc --noEmit -p .
 
-      - name: Create fallback dashboard
-        if: always()
-        run: |
-          mkdir -p dist data src/generated
-          if [ ! -f dist/index.html ]; then
-          cat > dist/index.html <<'HTML'
-          <!doctype html>
-          <html lang="en">
-          <head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>Market Watch</title></head>
-          <body style="font-family:system-ui;background:#0f172a;color:#f8fafc;padding:32px">
-            <h1>Market Watch</h1>
-            <p>The latest run did not produce a dashboard. See data/run-status.json in the repo.</p>
-          </body>
-          </html>
-          HTML
-          fi
-
       - name: Run Market Watcher
         id: pipeline
         env:
@@ -79,6 +62,18 @@ jobs:
           echo "exit_code=$exit_code" >> "$GITHUB_OUTPUT"
           exit "$exit_code"
 
+      - name: Validate dashboard output before publishing
+        id: pages_output
+        if: ${{ success() && steps.pipeline.outcome == 'success' }}
+        run: |
+          test -s dist/index.html
+          node -e '
+            const feed = JSON.parse(require("node:fs").readFileSync("dist/feed.json", "utf8"));
+            if (!Array.isArray(feed?.listings) || typeof feed.updatedAt !== "string" || !Number.isFinite(Date.parse(feed.updatedAt))) {
+              throw new Error("Invalid listings feed; leaving the published dashboard unchanged.");
+            }
+          '
+
       - name: Write diagnostics (always)
         if: always()
         env:
@@ -86,6 +81,7 @@ jobs:
           STEP_INSTALL: ${{ steps.install.outcome }}
           STEP_TYPECHECK: ${{ steps.typecheck.outcome }}
           STEP_PIPELINE: ${{ steps.pipeline.outcome }}
+          STEP_PAGES_OUTPUT: ${{ steps.pages_output.outcome }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           mkdir -p data dist src/generated
@@ -102,7 +98,7 @@ jobs:
           node -e '
             const fs = require("fs");
             const e = process.env;
-            const steps = { setup: e.STEP_SETUP, install: e.STEP_INSTALL, typecheck: e.STEP_TYPECHECK, pipeline: e.STEP_PIPELINE };
+            const steps = { setup: e.STEP_SETUP, install: e.STEP_INSTALL, typecheck: e.STEP_TYPECHECK, pipeline: e.STEP_PIPELINE, pagesOutput: e.STEP_PAGES_OUTPUT };
             const failed = Object.entries(steps).filter(([, v]) => v && v !== "success").map(([k]) => k);
             const latestRun = {
               status: failed.length ? "failed" : "success",
@@ -144,7 +140,8 @@ jobs:
           fi
 
       - name: Deploy dashboard to GitHub Pages
-        if: always()
+        # A failed or cancelled run must leave the last working dashboard and feed in place.
+        if: ${{ success() && steps.pages_output.outcome == 'success' }}
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
