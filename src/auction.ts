@@ -3,7 +3,14 @@ import { readFile, writeFile } from 'node:fs/promises';
 import type { RawListing, Listing, WatchState, ListingEvent } from './models.js';
 import { generateUiFiles as generateBaseUi } from './ui.js';
 
-export interface AuctionFields { minimumBid?: number; bidCount?: number; bidIncrease?: number; auctionFetchedAt?: string; }
+export interface AuctionFields {
+  buyNowPrice?: number;
+  currentBid?: number;
+  minimumBid?: number;
+  bidCount?: number;
+  bidIncrease?: number;
+  auctionFetchedAt?: string;
+}
 export type AuctionRaw = RawListing & AuctionFields;
 
 export function parseAuctionHtml(html: string): Partial<AuctionRaw> {
@@ -17,12 +24,21 @@ export function parseAuctionHtml(html: string): Partial<AuctionRaw> {
     }
     return undefined;
   };
-  const price = number('.awe-rt-CurrentPrice .NumberPart');
-  const minimumBid = number('.awe-rt-MinimumBid.InlineQuickBid .NumberPart');
+  const buyNowPrice = number('.awe-rt-BuyNowPrice .NumberPart, .awe-rt-BuyItNowContainer .NumberPart, .awe-rt-BuyNowPrice');
+  const currentBid = number('.awe-rt-CurrentPrice .NumberPart, .awe-rt-CurrentPrice');
+  const minimumBid = number('.awe-rt-MinimumBid.InlineQuickBid .NumberPart, .awe-rt-MinimumBid .NumberPart');
+  const price = buyNowPrice ?? currentBid;
   const countText = $('.awe-rt-AcceptedListingActionCount').first().text().trim().replace(/,/g, '');
   const count = /^\d+$/.test(countText) ? Number(countText) : undefined;
   const bidCount = count !== undefined && Number.isSafeInteger(count) ? count : undefined;
-  return { price, priceText: price === undefined ? undefined : '$' + price.toFixed(2), minimumBid, bidCount };
+  return {
+    price,
+    priceText: price === undefined ? undefined : '$' + price.toFixed(2),
+    buyNowPrice,
+    currentBid,
+    minimumBid,
+    bidCount
+  };
 }
 
 export async function recoverAuction(raw: RawListing): Promise<AuctionRaw> {
@@ -52,6 +68,7 @@ export async function generateAuctionUi(state: WatchState, events: ListingEvent[
     if (!listing || listing.siteId !== 'cashconverters') return;
     const row = $('<p class="meta-row auction-activity"></p>');
     const parts: string[] = [];
+    if (listing.currentBid !== undefined && listing.buyNowPrice !== undefined) parts.push('Current Bid: NZ$' + listing.currentBid.toFixed(2));
     if (listing.bidCount !== undefined) parts.push(listing.bidCount + ' recorded auction actions');
     if (listing.bidIncrease !== undefined && listing.bidIncrease > 0) parts.push('🔥 +' + listing.bidIncrease + ' since last observation');
     if (listing.minimumBid !== undefined) parts.push('Quick Bid: NZ$' + listing.minimumBid.toFixed(2));
