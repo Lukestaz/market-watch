@@ -1,18 +1,15 @@
 {
-  "status": "failed",
-  "failedSteps": [
-    "pipeline",
-    "pagesOutput"
-  ],
+  "status": "success",
+  "failedSteps": [],
   "steps": {
     "setup": "success",
     "install": "success",
     "typecheck": "success",
-    "pipeline": "cancelled",
-    "pagesOutput": "skipped"
+    "pipeline": "success",
+    "pagesOutput": "success"
   },
-  "commit": "13e5ab63d7a7f23e35a9499eff2378baabf8ed4c",
-  "runUrl": "https://github.com/Lukestaz/market-watch/actions/runs/47792818983",
-  "finishedAt": "2026-12-07T09:54:51.893Z",
-  "summary": "    code: 'UND_ERR_HEADERS_TIMEOUT'\n  }\n}\n[AI Evaluator] Gemini (gemini-3.8-flash) HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on t\n[AI Evaluator] Gemini (gemini-3.7-flash) HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on t\n[AI Evaluator] Gemini (gemini-flash-latest) HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a\n[AI Evaluator] Gemini (gemini-flash-latest) HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a\n"
+  "commit": "e148151eb7ba2f01b4e80c72a6d3468634b3bbd7",
+  "runUrl": "https://github.com/Lukestaz/market-watch/actions/runs/47795657856",
+  "finishedAt": "2026-12-07T10:09:07.912Z",
+  "summary": "  }\n}\n[AI Evaluator] Time budget exhausted; skipping AI for the rest of this run.\n[AI Evaluator] batch 1 (12 items) failed; leaving these listings unscored this run.\n[AI Evaluator] Skipping remaining 15 listings (AI unavailable this run).\n[AI] \"LG TV 65\" -> Fair Price (score: 5/10, valid: true)\n[AI] \"ANKER POWERBANK\" -> Fair Price (score: 6/10, valid: true)\n[AI] \"Baseus 20,800mAh Portable Power Bank\" -> Fair Price (score: 6/10, valid: true)\n[AI] \"EUFY T8210C DOORBELL CAMERA\" -> Overpriced (score: 4/10, valid: true)\n[AI] \"EUFY E8530TY1 SECURITY CAMERA SET\" -> Great Deal (score: 7/10, valid: true)\n[AI] \"EUFY SECURITY CAMERA S330\" -> Great Deal (score: 7/10, valid: true)\n[AI] \"EUFY CAMERA 2K RESOLUTION CAM2C PRO3\" -> Overpriced (score: 3/10, valid: true)\n[AI] \"EUFY SECURITY CAMERA E40\" -> Overpriced (score: 4/10, valid: true)\nListings verified after AI assessment: 35\nListing events detected: 35\nSending email alert for 7 event(s) to [REDACTED_EMAIL]...\nEmail alert sent successfully.\n[UI] Generated index.html and feed.json in ./dist\nMarket Watch run complete.\n"
 }

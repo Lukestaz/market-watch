@@ -111,14 +111,6 @@ Candidate listings passing keyword rules: 35
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
-[AI Evaluator] Gemini (gemini-flash-latest) HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
-[AI Evaluator] Gemini (gemini-flash-latest) HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
 [AI Evaluator] Gemini (gemini-3.8-flash) HTTP 503: {
   "error": {
     "code": 503,
@@ -127,18 +119,10 @@ Candidate listings passing keyword rules: 35
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
-[AI Evaluator] Gemini (gemini-flash-latest) HTTP 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
-[AI Evaluator] Gemini (gemini-flash-latest) HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
-[AI Evaluator] Error evaluating batch 2 (12 items) with gemini-flash-latest: TypeError: fetch failed
+[AI Evaluator] Error evaluating batch 1 (12 items) with gemini-3.6-flash: TypeError: fetch failed
     at node:internal/deps/undici/undici:14976:13
-    at async callGeminiJson (/home/runner/work/market-watch/market-watch/src/ai.ts:45:19)
-    at async evaluateListingsBatchWithGemini (/home/runner/work/market-watch/market-watch/src/ai.ts:183:20)
+    at async callGeminiJson (/home/runner/work/market-watch/market-watch/src/ai.ts:78:21)
+    at async evaluateListingsBatchWithGemini (/home/runner/work/market-watch/market-watch/src/ai.ts:241:20)
     at async main (/home/runner/work/market-watch/market-watch/src/index.ts:78:46) {
   [cause]: HeadersTimeoutError: Headers Timeout Error
       at FastTimer.onParserTimeout [as _onTimeout] (/home/runner/work/market-watch/market-watch/node_modules/undici/lib/dispatcher/client-h1.js:811:28)
@@ -148,19 +132,20 @@ Candidate listings passing keyword rules: 35
     code: 'UND_ERR_HEADERS_TIMEOUT'
   }
 }
-[AI Evaluator] Gemini (gemini-3.8-flash) HTTP 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
-[AI Evaluator] Gemini (gemini-3.7-flash) HTTP 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
-[AI Evaluator] Gemini (gemini-flash-latest) HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
-[AI Evaluator] Gemini (gemini-flash-latest) HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
+[AI Evaluator] Time budget exhausted; skipping AI for the rest of this run.
+[AI Evaluator] batch 1 (12 items) failed; leaving these listings unscored this run.
+[AI Evaluator] Skipping remaining 15 listings (AI unavailable this run).
+[AI] "LG TV 65" -> Fair Price (score: 5/10, valid: true)
+[AI] "ANKER POWERBANK" -> Fair Price (score: 6/10, valid: true)
+[AI] "Baseus 20,800mAh Portable Power Bank" -> Fair Price (score: 6/10, valid: true)
+[AI] "EUFY T8210C DOORBELL CAMERA" -> Overpriced (score: 4/10, valid: true)
+[AI] "EUFY E8530TY1 SECURITY CAMERA SET" -> Great Deal (score: 7/10, valid: true)
+[AI] "EUFY SECURITY CAMERA S330" -> Great Deal (score: 7/10, valid: true)
+[AI] "EUFY CAMERA 2K RESOLUTION CAM2C PRO3" -> Overpriced (score: 3/10, valid: true)
+[AI] "EUFY SECURITY CAMERA E40" -> Overpriced (score: 4/10, valid: true)
+Listings verified after AI assessment: 35
+Listing events detected: 35
+Sending email alert for 7 event(s) to [REDACTED_EMAIL]...
+Email alert sent successfully.
+[UI] Generated index.html and feed.json in ./dist
+Market Watch run complete.

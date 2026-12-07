@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T03:09:26.818Z",
+  "updatedAt": "2026-12-07T10:00:49.565Z",
   "listings": {
     "dollardealers:dd-samsung-43-smart-tv-2": {
       "key": "dollardealers:dd-samsung-43-smart-tv-2",
@@ -1579,7 +1579,7 @@
       "id": "cc-184233413",
       "title": "Baseus Wireless Charger 5000 MAH",
       "url": "https://shop.cashconverters.co.nz/Listing/Details/184233413/Baseus-Wireless-Charger-5000-MAH",
-      "priceText": "30.00",
+      "priceText": "$60.00",
       "rawText": "Ended Auction Baseus Wireless Charger 5000 MAH Seller: CCWanganui Baseus Wireless Charger 5000 MAH (184233413) $30.00 Quick Bid $30.00 remaining Sold $30.00 $30.00 0 Bid(s) View Details",
       "key": "cashconverters:cc-184233413",
       "status": "active",
@@ -1595,9 +1595,9 @@
         "src-a-baseus-blade"
       ],
       "firstSeenAt": "2026-10-06T01:13:27.461Z",
-      "lastSeenAt": "2026-12-07T03:09:26.818Z",
-      "firstSeen": "2026-12-07T03:09:26.818Z",
-      "lastSeen": "2026-12-07T03:09:26.818Z",
+      "lastSeenAt": "2026-12-07T10:00:49.565Z",
+      "firstSeen": "2026-12-07T10:00:49.565Z",
+      "lastSeen": "2026-12-07T10:00:49.565Z",
       "aiContext": "Baseus Power (chargers / power banks) (Baseus charger (GaN / USB-C), Baseus battery pack (mAh))",
       "ai": {
         "isTruePositive": true,
@@ -1605,8 +1605,13 @@
         "verdict": "Fair Price",
         "reason": "This is a genuine Baseus 5000mAh wireless power bank, but $30 NZD is close to retail sale pricing for this capacity."
       },
-      "price": 30,
-      "seller": "Seller: CCWanganui"
+      "price": 60,
+      "seller": "Seller: CCWanganui",
+      "buyNowPrice": 60,
+      "currentBid": 30,
+      "minimumBid": 30,
+      "bidCount": 0,
+      "auctionFetchedAt": "2026-12-07T10:01:56.193Z"
     },
     "dollardealers:dd-3532010": {
       "id": "dd-3532010",
@@ -1873,8 +1878,8 @@
       "id": "cc-184862234",
       "title": "Baseus Power Bank 10000MAH 22.5W",
       "url": "https://shop.cashconverters.co.nz/Listing/Details/184862234/Baseus-Power-Bank-10000MAH-225W",
-      "price": 24.5,
-      "priceText": "24.50",
+      "price": 49,
+      "priceText": "$49.00",
       "seller": "Seller: CCManukau",
       "rawText": "Ended Auction Baseus Power Bank 10000MAH 22.5W Seller: CCManukau Baseus Power Bank 10000MAH 22.5W (184862234) $24.50 Quick Bid $24.50 remaining Sold $24.50 $24.50 0 Bid(s) View Details Baseus Power Bank Model: 10000MAH 22.5W Stock Needed! Bring your unwanted quality items for instant cash !!Valid ID is required WE ALSO PAWN ON CARS, BIKES, AND BOATS!For more information contact our stores and get in touch with one of our friendly staffStore ContactPhone: (09) 262 0783Address : 615 Great South Road Manukau 2104 Products must be paid within five days when auction is closedOnline payments only - if you buy an item online then you will need to pay it online onlyID is required upon collecting goods in-store P : 09 262 0783 | 615 Great South Road, Manukau 2104",
       "key": "cashconverters:cc-184862234",
@@ -1891,16 +1896,21 @@
         "src-a-baseus-blade"
       ],
       "firstSeenAt": "2026-10-19T15:02:45.254Z",
-      "lastSeenAt": "2026-12-07T03:09:26.818Z",
-      "firstSeen": "2026-12-07T03:09:26.818Z",
-      "lastSeen": "2026-12-07T03:09:26.818Z",
+      "lastSeenAt": "2026-12-07T10:00:49.565Z",
+      "firstSeen": "2026-12-07T10:00:49.565Z",
+      "lastSeen": "2026-12-07T10:00:49.565Z",
       "aiContext": "Baseus Power (chargers / power banks) (Baseus power bank, Baseus battery pack (mAh))",
       "ai": {
         "isTruePositive": true,
         "score": 8,
         "verdict": "Great Deal",
         "reason": "This is a genuine Baseus 10000mAh 22.5W power bank offered at NZD $24.50, which is well below standard retail value for a fast-charging portable power bank."
-      }
+      },
+      "buyNowPrice": 49,
+      "currentBid": 24.5,
+      "minimumBid": 24.5,
+      "bidCount": 0,
+      "auctionFetchedAt": "2026-12-07T10:02:06.832Z"
     },
     "cashconverters:cc-184977140": {
       "id": "cc-184977140",
@@ -2041,8 +2051,8 @@
       "id": "cc-185374775",
       "title": "Lg Tv 65 INCH SMART 65UA7350PSB",
       "url": "https://shop.cashconverters.co.nz/Listing/Details/185374775/Lg-Tv-65-INCH-SMART-65UA7350PSB",
-      "price": 450,
-      "priceText": "450.00",
+      "price": 900,
+      "priceText": "$900.00",
       "seller": "Seller: CCPalmerstonNorth",
       "rawText": "Ended Auction Lg Tv 65 INCH SMART 65UA7350PSB Seller: CCPalmerstonNorth Lg Tv 65 INCH SMART 65UA7350PSB (185374775) $450.00 Quick Bid $450.00 remaining Sold $450.00 $450.00 0 Bid(s) View Details",
       "key": "cashconverters:cc-185374775",
@@ -2058,16 +2068,21 @@
         "src-a-display-65"
       ],
       "firstSeenAt": "2026-10-28T14:34:34.629Z",
-      "lastSeenAt": "2026-12-07T03:09:26.818Z",
-      "firstSeen": "2026-12-07T03:09:26.818Z",
-      "lastSeen": "2026-12-07T03:09:26.818Z",
+      "lastSeenAt": "2026-12-07T10:00:49.565Z",
+      "firstSeen": "2026-12-07T10:00:49.565Z",
+      "lastSeen": "2026-12-07T10:00:49.565Z",
       "aiContext": "Displays 65\" / OLED (Ref 65\" Display Generic)",
       "ai": {
         "isTruePositive": true,
         "score": 8,
         "verdict": "Great Deal",
         "reason": "At NZD $450, a modern 65-inch 4K LG Smart TV is priced well below typical secondhand market value."
-      }
+      },
+      "buyNowPrice": 900,
+      "currentBid": 450,
+      "minimumBid": 450,
+      "bidCount": 0,
+      "auctionFetchedAt": "2026-12-07T10:00:54.526Z"
     },
     "dollardealers:dd-3584638": {
       "id": "dd-3584638",
@@ -2206,10 +2221,10 @@
       "id": "cc-185763467",
       "title": "Bluetti Portable Power Station AC180P",
       "url": "https://shop.cashconverters.co.nz/Listing/Details/185763467/Bluetti-Portable-Power-Station-AC180P",
-      "price": 574.5,
-      "priceText": "574.50",
+      "price": 1149,
+      "priceText": "$1149.00",
       "seller": "Seller: CCManukau",
-      "rawText": "Ended Auction Bluetti Portable Power Station AC180P Seller: CCManukau Bluetti Portable Power Station AC180P (185763467) $574.50 Quick Bid $574.50 remaining Sold $574.50 $574.50 0 Bid(s) View Details Bluetti Portable Power Station Model: AC180P comes with powercord Stock Needed! Bring your unwanted quality items for instant cash !!Valid ID is required WE ALSO PAWN ON CARS, BIKES, AND BOATS!For more information contact our stores and get in touch with one of our friendly staffStore ContactPhone: (09) 262 0783Address : 615 Great South Road Manukau 2104 Products must be paid within five days when auction is closedOnline payments only - if you buy an item online then you will need to pay it online onlyID is required upon collecting goods in-store P : 09 262 0783 | 615 Great South Road, Manukau 2104",
+      "rawText": "Ended Auction Bluetti Portable Power Station AC180P Seller: CCManukau Bluetti Portable Power Station AC180P (185763467) $854.00 Quick Bid $854.00 remaining Sold $849.00 $849.00 4 Bid(s) View Details Bluetti Portable Power Station Model: AC180P comes with powercord Stock Needed! Bring your unwanted quality items for instant cash !!Valid ID is required WE ALSO PAWN ON CARS, BIKES, AND BOATS!For more information contact our stores and get in touch with one of our friendly staffStore ContactPhone: (09) 262 0783Address : 615 Great South Road Manukau 2104 Products must be paid within five days when auction is closedOnline payments only - if you buy an item online then you will need to pay it online onlyID is required upon collecting goods in-store P : 09 262 0783 | 615 Great South Road, Manukau 2104",
       "key": "cashconverters:cc-185763467",
       "status": "active",
       "siteId": "cashconverters",
@@ -2225,23 +2240,28 @@
         "src-a-bluetti"
       ],
       "firstSeenAt": "2026-11-04T15:49:27.801Z",
-      "lastSeenAt": "2026-12-07T03:09:26.818Z",
-      "firstSeen": "2026-12-07T03:09:26.818Z",
-      "lastSeen": "2026-12-07T03:09:26.818Z",
+      "lastSeenAt": "2026-12-07T10:00:49.565Z",
+      "firstSeen": "2026-12-07T10:00:49.565Z",
+      "lastSeen": "2026-12-07T10:00:49.565Z",
       "aiContext": "Bluetti Power Stations (Bluetti AC power station, Bluetti Power Station power station, Any Bluetti item (solar panel, battery, accessory))",
       "ai": {
         "isTruePositive": true,
         "score": 9,
         "verdict": "Steal",
         "reason": "The AC180P offers 1440Wh capacity and retails for over NZD $1,400 new, making NZD $574.50 an exceptional bargain if fully functional."
-      }
+      },
+      "buyNowPrice": 1149,
+      "currentBid": 849,
+      "minimumBid": 854,
+      "bidCount": 4,
+      "auctionFetchedAt": "2026-12-07T10:02:26.744Z"
     },
     "cashconverters:cc-185864783": {
       "id": "cc-185864783",
       "title": "Ego 5Ah Rechargeable Battery 56V BA2800T",
       "url": "https://shop.cashconverters.co.nz/Listing/Details/185864783/Ego-5Ah-Rechargeable-Battery-56V-BA2800T",
-      "price": 149.5,
-      "priceText": "149.50",
+      "price": 299,
+      "priceText": "$299.00",
       "seller": "Seller: CCOtara",
       "rawText": "Ended Auction Ego 5Ah Rechargeable Battery 56V BA2800T Seller: CCOtara Ego 5Ah Rechargeable Battery 56V BA2800T (185864783) $149.50 Quick Bid $149.50 remaining Sold $149.50 $149.50 0 Bid(s) View Details Ego 5Ah Rechargeable Battery 56V BA2800T Stock needed! Bring your unwanted quality items for instant cash !! Valid id is required Store contact! Phone: (09-320 3821) Address : 15 fair mall, otara auckland 2023 Products must be paid within five days when auction is closed Online payments only - we are not accepting in-store payments ID is required upon collecting goods in-store We Also Pawn Cars, Boats And Bikes For More Info Contact Our Store!!",
       "key": "cashconverters:cc-185864783",
@@ -2258,23 +2278,28 @@
         "src-a-power-tools"
       ],
       "firstSeenAt": "2026-11-06T00:54:20.303Z",
-      "lastSeenAt": "2026-12-07T03:09:26.818Z",
-      "firstSeen": "2026-12-07T03:09:26.818Z",
-      "lastSeen": "2026-12-07T03:09:26.818Z",
+      "lastSeenAt": "2026-12-07T10:00:49.565Z",
+      "firstSeen": "2026-12-07T10:00:49.565Z",
+      "lastSeen": "2026-12-07T10:00:49.565Z",
       "aiContext": "Cordless Power Equipment (Arc Lithium Battery Pack, Any EGO 56V item)",
       "ai": {
         "isTruePositive": true,
         "score": 8,
         "verdict": "Great Deal",
         "reason": "This is a genuine EGO 56V 5Ah battery pack at a significantly discounted price compared to typical second-hand market value in New Zealand."
-      }
+      },
+      "buyNowPrice": 299,
+      "currentBid": 149.5,
+      "minimumBid": 149.5,
+      "bidCount": 0,
+      "auctionFetchedAt": "2026-12-07T10:01:27.469Z"
     },
     "cashconverters:cc-185832937": {
       "id": "cc-185832937",
       "title": "Baseus Power Bank 10K",
       "url": "https://shop.cashconverters.co.nz/Listing/Details/185832937/Baseus-Power-Bank-10K",
-      "price": 34.5,
-      "priceText": "34.50",
+      "price": 69,
+      "priceText": "$69.00",
       "seller": "Seller: CCOtahuhu",
       "rawText": "Ended Auction Baseus Power Bank 10K Seller: CCOtahuhu Baseus Power Bank 10K (185832937) $34.50 Quick Bid $34.50 remaining Sold $34.50 $34.50 0 Bid(s) View Details Baseus Power Bank 10K Model: QPOW 3 Stock Code: B4841864-1 Stock Needed! Bring your unwanted quality items for instant cash!! Valid ID is required Store Contact Phone: (09) 973 4265 Address: 225 Great South Road Otahuhu 1062 Products must be paid within five days when auction is closed Online payments only - we are not accepting in-store payments ID is required upon collecting goods in-store For more information contact our stores and get in touch with one of our friendly staff",
       "key": "cashconverters:cc-185832937",
@@ -2290,16 +2315,21 @@
         "src-a-baseus-blade"
       ],
       "firstSeenAt": "2026-11-06T00:54:20.303Z",
-      "lastSeenAt": "2026-12-07T03:09:26.818Z",
-      "firstSeen": "2026-12-07T03:09:26.818Z",
-      "lastSeen": "2026-12-07T03:09:26.818Z",
+      "lastSeenAt": "2026-12-07T10:00:49.565Z",
+      "firstSeen": "2026-12-07T10:00:49.565Z",
+      "lastSeen": "2026-12-07T10:00:49.565Z",
       "aiContext": "Baseus Power (chargers / power banks) (Baseus power bank)",
       "ai": {
         "isTruePositive": true,
         "score": 4,
         "verdict": "Fair Price",
         "reason": "It is a genuine Baseus 10,000mAh power bank, but at $34.50 second-hand it sits close to the price of a brand new unit."
-      }
+      },
+      "buyNowPrice": 69,
+      "currentBid": 34.5,
+      "minimumBid": 34.5,
+      "bidCount": 0,
+      "auctionFetchedAt": "2026-12-07T10:02:01.149Z"
     },
     "cashconverters:cc-185954140": {
       "id": "cc-185954140",
@@ -2489,9 +2519,9 @@
         "src-b-baseus-blade"
       ],
       "firstSeenAt": "2026-11-11T00:29:01.801Z",
-      "lastSeenAt": "2026-12-07T03:09:26.818Z",
-      "firstSeen": "2026-12-07T03:09:26.818Z",
-      "lastSeen": "2026-12-07T03:09:26.818Z",
+      "lastSeenAt": "2026-12-07T10:00:49.565Z",
+      "firstSeen": "2026-12-07T10:00:49.565Z",
+      "lastSeen": "2026-12-07T10:00:49.565Z",
       "aiContext": "Baseus Power (chargers / power banks) (Baseus power bank, Baseus battery pack (mAh))",
       "ai": {
         "isTruePositive": true,
@@ -2521,9 +2551,9 @@
         "src-b-display-65"
       ],
       "firstSeenAt": "2026-11-12T01:50:55.901Z",
-      "lastSeenAt": "2026-12-07T03:09:26.818Z",
-      "firstSeen": "2026-12-07T03:09:26.818Z",
-      "lastSeen": "2026-12-07T03:09:26.818Z",
+      "lastSeenAt": "2026-12-07T10:00:49.565Z",
+      "firstSeen": "2026-12-07T10:00:49.565Z",
+      "lastSeen": "2026-12-07T10:00:49.565Z",
       "aiContext": "Displays 65\" / OLED (Ref 65\" Display Generic)",
       "ai": {
         "isTruePositive": true,
@@ -2580,9 +2610,9 @@
         "src-b-anker-nano"
       ],
       "firstSeenAt": "2026-11-20T16:27:36.908Z",
-      "lastSeenAt": "2026-12-07T03:09:26.818Z",
-      "firstSeen": "2026-12-07T03:09:26.818Z",
-      "lastSeen": "2026-12-07T03:09:26.818Z",
+      "lastSeenAt": "2026-12-07T10:00:49.565Z",
+      "firstSeen": "2026-12-07T10:00:49.565Z",
+      "lastSeen": "2026-12-07T10:00:49.565Z",
       "aiContext": "Anker Power (chargers / power banks) (Anker power bank)",
       "ai": {
         "isTruePositive": true,
@@ -2628,8 +2658,8 @@
       "id": "cc-186724294",
       "title": "Baseus Powerbank **10K**",
       "url": "https://shop.cashconverters.co.nz/Listing/Details/186724294/Baseus-Powerbank-10K",
-      "price": 19.5,
-      "priceText": "19.50",
+      "price": 39,
+      "priceText": "$39.00",
       "seller": "Seller: CCOtahuhu",
       "rawText": "Ended Auction Baseus Powerbank **10K** Seller: CCOtahuhu Baseus Powerbank **10K** (186724294) $19.50 Quick Bid $19.50 remaining Sold $19.50 $19.50 0 Bid(s) View Details Baseus Powerbank **10K** Model: QPOW3 Stock Code: B4842100-5 Stock Needed! Bring your unwanted quality items for instant cash!! Valid ID is required Store Contact Phone: (09) 973 4265 Address: 225 Great South Road Otahuhu 1062 Products must be paid within five days when auction is closed Online payments only - we are not accepting in-store payments ID is required upon collecting goods in-store For more information contact our stores and get in touch with one of our friendly staff",
       "key": "cashconverters:cc-186724294",
@@ -2645,23 +2675,28 @@
         "src-a-baseus-blade"
       ],
       "firstSeenAt": "2026-11-21T01:12:43.075Z",
-      "lastSeenAt": "2026-12-07T03:09:26.818Z",
-      "firstSeen": "2026-12-07T03:09:26.818Z",
-      "lastSeen": "2026-12-07T03:09:26.818Z",
+      "lastSeenAt": "2026-12-07T10:00:49.565Z",
+      "firstSeen": "2026-12-07T10:00:49.565Z",
+      "lastSeen": "2026-12-07T10:00:49.565Z",
       "aiContext": "Baseus Power (chargers / power banks) (Baseus power bank)",
       "ai": {
         "isTruePositive": true,
         "score": 6.5,
         "verdict": "Fair Price",
         "reason": "Authentic Baseus 10,000mAh power bank offered at a modest discount compared to retail prices."
-      }
+      },
+      "buyNowPrice": 39,
+      "currentBid": 19.5,
+      "minimumBid": 19.5,
+      "bidCount": 0,
+      "auctionFetchedAt": "2026-12-07T10:02:12.516Z"
     },
     "cashconverters:cc-186760769": {
       "id": "cc-186760769",
       "title": "Ego Tool Battery - 56V 4.0Ah BA2240E**Faulty - Parts Only**",
       "url": "https://shop.cashconverters.co.nz/Listing/Details/186760769/Ego-Tool-Battery-56V-40Ah-BA2240EFaulty-Parts-Only",
-      "price": 100,
-      "priceText": "100.00",
+      "price": 0,
+      "priceText": "$0.00",
       "seller": "Seller: CCMountRoskill",
       "rawText": "Ended Auction Ego Tool Battery - 56V 4.0Ah BA2240E**Faulty - Parts Only** Seller: CCMountRoskill Ego Tool Battery - 56V 4.0Ah BA2240E**Faulty - Parts Only** (186760769) $100.00 Quick Bid $100.00 remaining Sold $100.00 $100.00 0 Bid(s) View Details Ego Tool Battery - 56V 4.0Ah **Faulty - Parts Only** Model - BA2240E",
       "key": "cashconverters:cc-186760769",
@@ -2678,23 +2713,28 @@
         "src-a-power-tools"
       ],
       "firstSeenAt": "2026-11-22T00:10:52.113Z",
-      "lastSeenAt": "2026-12-07T03:09:26.818Z",
-      "firstSeen": "2026-12-07T03:09:26.818Z",
-      "lastSeen": "2026-12-07T03:09:26.818Z",
+      "lastSeenAt": "2026-12-07T10:00:49.565Z",
+      "firstSeen": "2026-12-07T10:00:49.565Z",
+      "lastSeen": "2026-12-07T10:00:49.565Z",
       "aiContext": "Cordless Power Equipment (Arc Lithium Battery Pack, Any EGO 56V item)",
       "ai": {
         "isTruePositive": true,
         "score": 2,
         "verdict": "Overpriced",
         "reason": "Although this is an authentic EGO 56V 4.0Ah battery, $100 is excessively high for a faulty, parts-only unit with unknown cell viability."
-      }
+      },
+      "buyNowPrice": 0,
+      "currentBid": 100,
+      "minimumBid": 100,
+      "bidCount": 0,
+      "auctionFetchedAt": "2026-12-07T10:01:10.345Z"
     },
     "cashconverters:cc-186775743": {
       "id": "cc-186775743",
       "title": "Lg Tv - 65 Inch 4K Uhd Smart Led 65UP7550PVG",
       "url": "https://shop.cashconverters.co.nz/Listing/Details/186775743/Lg-Tv-65-Inch-4K-Uhd-Smart-Led-65UP7550PVG",
-      "price": 324.5,
-      "priceText": "324.50",
+      "price": 649,
+      "priceText": "$649.00",
       "seller": "Seller: CCMountRoskill",
       "rawText": "Ended Auction Lg Tv - 65 Inch 4K Uhd Smart Led 65UP7550PVG Seller: CCMountRoskill Lg Tv - 65 Inch 4K Uhd Smart Led 65UP7550PVG (186775743) $324.50 Quick Bid $324.50 remaining Sold $324.50 $324.50 0 Bid(s) View Details",
       "key": "cashconverters:cc-186775743",
@@ -2710,23 +2750,28 @@
         "src-a-display-65"
       ],
       "firstSeenAt": "2026-11-22T15:44:20.813Z",
-      "lastSeenAt": "2026-12-07T03:09:26.818Z",
-      "firstSeen": "2026-12-07T03:09:26.818Z",
-      "lastSeen": "2026-12-07T03:09:26.818Z",
+      "lastSeenAt": "2026-12-07T10:00:49.565Z",
+      "firstSeen": "2026-12-07T10:00:49.565Z",
+      "lastSeen": "2026-12-07T10:00:49.565Z",
       "aiContext": "Displays 65\" / OLED (Ref 65\" Display Generic)",
       "ai": {
         "isTruePositive": true,
         "score": 8,
         "verdict": "Great Deal",
         "reason": "At NZD $324.50, a 65-inch 4K smart TV from a reputable brand like LG is an excellent deal well below typical second-hand rates."
-      }
+      },
+      "buyNowPrice": 649,
+      "currentBid": 324.5,
+      "minimumBid": 324.5,
+      "bidCount": 0,
+      "auctionFetchedAt": "2026-12-07T10:00:59.501Z"
     },
     "cashconverters:cc-186878975": {
       "id": "cc-186878975",
       "title": "Ego 56V Cordless Line Trimmer ST1400E- ST",
       "url": "https://shop.cashconverters.co.nz/Listing/Details/186878975/Ego-56V-Cordless-Line-Trimmer-ST1400E-ST",
-      "price": 29.5,
-      "priceText": "29.50",
+      "price": 59,
+      "priceText": "$59.00",
       "seller": "Seller: CCLinwood",
       "rawText": "Ended Auction Ego 56V Cordless Line Trimmer ST1400E- ST Seller: CCLinwood Ego 56V Cordless Line Trimmer ST1400E- ST (186878975) $29.50 Quick Bid $29.50 remaining Sold $29.50 $29.50 0 Bid(s) View Details Ego 56V Cordless Line Trimmer ST1400E- ST Shipping: Not AvailablePlease Contact Store To Arrange Shipping",
       "key": "cashconverters:cc-186878975",
@@ -2743,23 +2788,28 @@
         "src-a-power-tools"
       ],
       "firstSeenAt": "2026-11-24T04:40:31.091Z",
-      "lastSeenAt": "2026-12-07T03:09:26.818Z",
-      "firstSeen": "2026-12-07T03:09:26.818Z",
-      "lastSeen": "2026-12-07T03:09:26.818Z",
+      "lastSeenAt": "2026-12-07T10:00:49.565Z",
+      "firstSeen": "2026-12-07T10:00:49.565Z",
+      "lastSeen": "2026-12-07T10:00:49.565Z",
       "aiContext": "Cordless Power Equipment (Line Trimmer / Brushcutter, Any EGO 56V item)",
       "ai": {
         "isTruePositive": true,
         "score": 10,
         "verdict": "Steal",
         "reason": "An EGO 56V line trimmer for under $30 is an unbelievable pricing error or massive steal for a high-end cordless tool."
-      }
+      },
+      "buyNowPrice": 59,
+      "currentBid": 29.5,
+      "minimumBid": 29.5,
+      "bidCount": 0,
+      "auctionFetchedAt": "2026-12-07T10:01:33.164Z"
     },
     "cashconverters:cc-186852109": {
       "id": "cc-186852109",
       "title": "Ecoflow Inverter 245WH EFR705",
       "url": "https://shop.cashconverters.co.nz/Listing/Details/186852109/Ecoflow-Inverter-245WH-EFR705",
-      "price": 130,
-      "priceText": "130.00",
+      "price": 260,
+      "priceText": "$260.00",
       "seller": "Seller: CCPalmerstonNorth",
       "rawText": "Ended Auction Ecoflow Inverter 245WH EFR705 Seller: CCPalmerstonNorth Ecoflow Inverter 245WH EFR705 (186852109) $130.00 Quick Bid $130.00 remaining Sold $130.00 $130.00 0 Bid(s) View Details",
       "key": "cashconverters:cc-186852109",
@@ -2775,23 +2825,28 @@
         "src-a-ecoflow"
       ],
       "firstSeenAt": "2026-11-24T04:40:31.091Z",
-      "lastSeenAt": "2026-12-07T03:09:26.818Z",
-      "firstSeen": "2026-12-07T03:09:26.818Z",
-      "lastSeen": "2026-12-07T03:09:26.818Z",
+      "lastSeenAt": "2026-12-07T10:00:49.565Z",
+      "firstSeen": "2026-12-07T10:00:49.565Z",
+      "lastSeen": "2026-12-07T10:00:49.565Z",
       "aiContext": "EcoFlow Power Stations (Any Ecoflow item (solar panel, battery, accessory))",
       "ai": {
         "isTruePositive": true,
         "score": 8,
         "verdict": "Great Deal",
         "reason": "Genuine EcoFlow portable power station (River Mini / ~245Wh) priced well below typical secondary market value of $200-$250+ NZD."
-      }
+      },
+      "buyNowPrice": 260,
+      "currentBid": 130,
+      "minimumBid": 130,
+      "bidCount": 0,
+      "auctionFetchedAt": "2026-12-07T10:02:32.420Z"
     },
     "cashconverters:cc-187382731": {
       "id": "cc-187382731",
       "title": "Ego Lithium Ion Battery**56V BA2240E",
       "url": "https://shop.cashconverters.co.nz/Listing/Details/187382731/Ego-Lithium-Ion-Battery56V-BA2240E",
-      "price": 74.5,
-      "priceText": "74.50",
+      "price": 149,
+      "priceText": "$149.00",
       "seller": "Seller: CCOtara",
       "rawText": "Ended Auction Ego Lithium Ion Battery**56V BA2240E Seller: CCOtara Ego Lithium Ion Battery**56V BA2240E (187382731) $74.50 Quick Bid $74.50 remaining Sold $74.50 $74.50 0 Bid(s) View Details Ego Lithium Ion Battery**56V BA2240E No acc**does not charge** Stock needed! Bring your unwanted quality items for instant cash !! Valid id is required Store contact! Phone: (09-320 3821) Address : 15 fair mall, otara auckland 2023 Products must be paid within five days when auction is closed Online payments only - we are not accepting in-store payments ID is required upon collecting goods in-store We Also Pawn Cars, Boats And Bikes For More Info Contact Our Store!!",
       "key": "cashconverters:cc-187382731",
@@ -2808,23 +2863,28 @@
         "src-a-power-tools"
       ],
       "firstSeenAt": "2026-12-02T15:59:42.741Z",
-      "lastSeenAt": "2026-12-07T03:09:26.818Z",
-      "firstSeen": "2026-12-07T03:09:26.818Z",
-      "lastSeen": "2026-12-07T03:09:26.818Z",
+      "lastSeenAt": "2026-12-07T10:00:49.565Z",
+      "firstSeen": "2026-12-07T10:00:49.565Z",
+      "lastSeen": "2026-12-07T10:00:49.565Z",
       "aiContext": "Cordless Power Equipment (Arc Lithium Battery Pack, Any EGO 56V item)",
       "ai": {
         "isTruePositive": true,
         "score": 9,
         "verdict": "Steal",
         "reason": "This is an authentic EGO 56V 4.0Ah battery pack (BA2240E) priced at just $74.50, which is exceptionally cheap for a working EGO battery in the New Zealand second-hand market."
-      }
+      },
+      "buyNowPrice": 149,
+      "currentBid": 74.5,
+      "minimumBid": 74.5,
+      "bidCount": 0,
+      "auctionFetchedAt": "2026-12-07T10:01:04.628Z"
     },
     "cashconverters:cc-187470354": {
       "id": "cc-187470354",
       "title": "Anker Power Bank 25K ANKER POWER BANK",
       "url": "https://shop.cashconverters.co.nz/Listing/Details/187470354/Anker-Power-Bank-25K-ANKER-POWER-BANK",
-      "price": 64.5,
-      "priceText": "64.50",
+      "price": 129,
+      "priceText": "$129.00",
       "seller": "Seller: CCHastings",
       "rawText": "Ended Auction Anker Power Bank 25K ANKER POWER BANK B3438059-1 Seller: CCHastings Anker Power Bank 25K ANKER POWER BANK (187470354) $64.50 Quick Bid $64.50 remaining Sold $64.50 $64.50 0 Bid(s) View Details Anker Power Bank 25K ANKER POWER BANK All in box",
       "key": "cashconverters:cc-187470354",
@@ -2840,23 +2900,28 @@
         "src-a-anker-nano"
       ],
       "firstSeenAt": "2026-12-04T16:28:56.923Z",
-      "lastSeenAt": "2026-12-07T03:09:26.818Z",
-      "firstSeen": "2026-12-07T03:09:26.818Z",
-      "lastSeen": "2026-12-07T03:09:26.818Z",
+      "lastSeenAt": "2026-12-07T10:00:49.565Z",
+      "firstSeen": "2026-12-07T10:00:49.565Z",
+      "lastSeen": "2026-12-07T10:00:49.565Z",
       "aiContext": "Anker Power (chargers / power banks) (Anker power bank)",
       "ai": {
         "isTruePositive": true,
         "score": 8,
         "verdict": "Great Deal",
         "reason": "A 25,000mAh Anker power bank for $64.50 NZD is well below typical second-hand market prices for high-capacity quality units."
-      }
+      },
+      "buyNowPrice": 129,
+      "currentBid": 64.5,
+      "minimumBid": 64.5,
+      "bidCount": 0,
+      "auctionFetchedAt": "2026-12-07T10:01:38.846Z"
     },
     "cashconverters:cc-187470404": {
       "id": "cc-187470404",
       "title": "Anker Power Bank 25K POWER BANK",
       "url": "https://shop.cashconverters.co.nz/Listing/Details/187470404/Anker-Power-Bank-25K-POWER-BANK",
-      "price": 66,
-      "priceText": "66.00",
+      "price": 129,
+      "priceText": "$129.00",
       "seller": "Seller: CCHastings",
       "rawText": "Ended Auction Anker Power Bank 25K POWER BANK B3438056-1 Seller: CCHastings Anker Power Bank 25K POWER BANK (187470404) $66.00 Quick Bid $66.00 remaining Sold $65.00 $65.00 1 Bid(s) View Details Anker Power Bank 25K POWER BANK All in box",
       "key": "cashconverters:cc-187470404",
@@ -2872,23 +2937,28 @@
         "src-a-anker-nano"
       ],
       "firstSeenAt": "2026-12-04T16:28:56.923Z",
-      "lastSeenAt": "2026-12-07T03:09:26.818Z",
-      "firstSeen": "2026-12-07T03:09:26.818Z",
-      "lastSeen": "2026-12-07T03:09:26.818Z",
+      "lastSeenAt": "2026-12-07T10:00:49.565Z",
+      "firstSeen": "2026-12-07T10:00:49.565Z",
+      "lastSeen": "2026-12-07T10:00:49.565Z",
       "aiContext": "Anker Power (chargers / power banks) (Anker power bank)",
       "ai": {
         "isTruePositive": true,
         "score": 8,
         "verdict": "Great Deal",
         "reason": "Anker 25,000mAh capacity power banks typically retail above $150 NZD, making $66 an excellent second-hand price."
-      }
+      },
+      "buyNowPrice": 129,
+      "currentBid": 65,
+      "minimumBid": 66,
+      "bidCount": 1,
+      "auctionFetchedAt": "2026-12-07T10:01:44.559Z"
     },
     "cashconverters:cc-187580224": {
       "id": "cc-187580224",
       "title": "Ego Battery 2.5AH 56V 2023 BA1400T",
       "url": "https://shop.cashconverters.co.nz/Listing/Details/187580224/Ego-Battery-25AH-56V-2023-BA1400T",
-      "price": 69.5,
-      "priceText": "69.50",
+      "price": 139,
+      "priceText": "$139.00",
       "seller": "Seller: CCWhangarei",
       "rawText": "Ended Auction Ego Battery 2.5AH 56V 2023 BA1400T Seller: CCWhangarei Ego Battery 2.5AH 56V 2023 BA1400T (187580224) $69.50 Quick Bid $69.50 remaining Sold $69.50 $69.50 0 Bid(s) View Details Ego Battery 2.5AH 56V 2023 BA1400T",
       "key": "cashconverters:cc-187580224",
@@ -2905,23 +2975,28 @@
         "src-a-power-tools"
       ],
       "firstSeenAt": "2026-12-05T16:38:43.299Z",
-      "lastSeenAt": "2026-12-07T03:09:26.818Z",
-      "firstSeen": "2026-12-07T03:09:26.818Z",
-      "lastSeen": "2026-12-07T03:09:26.818Z",
+      "lastSeenAt": "2026-12-07T10:00:49.565Z",
+      "firstSeen": "2026-12-07T10:00:49.565Z",
+      "lastSeen": "2026-12-07T10:00:49.565Z",
       "aiContext": "Cordless Power Equipment (Arc Lithium Battery Pack, Any EGO 56V item)",
       "ai": {
         "isTruePositive": true,
         "score": 9,
         "verdict": "Steal",
         "reason": "A genuine 2023 EGO 56V 2.5Ah battery typically retails for over $200, making $69.50 an exceptional bargain if cells hold charge."
-      }
+      },
+      "buyNowPrice": 139,
+      "currentBid": 69.5,
+      "minimumBid": 69.5,
+      "bidCount": 0,
+      "auctionFetchedAt": "2026-12-07T10:01:16.053Z"
     },
     "cashconverters:cc-187593227": {
       "id": "cc-187593227",
       "title": "Bluetti Portable Power Station 300W",
       "url": "https://shop.cashconverters.co.nz/Listing/Details/187593227/Bluetti-Portable-Power-Station-300W",
-      "price": 279,
-      "priceText": "279.00",
+      "price": 0,
+      "priceText": "$0.00",
       "seller": "Seller: CCLinwood",
       "rawText": "Ended Auction Bluetti Portable Power Station 300W Seller: CCLinwood Bluetti Portable Power Station 300W (187593227) $279.00 Quick Bid $279.00 remaining Sold $279.00 $279.00 0 Bid(s) View Details Bluetti Portable Power Station 300W",
       "key": "cashconverters:cc-187593227",
@@ -2938,23 +3013,28 @@
         "src-a-bluetti"
       ],
       "firstSeenAt": "2026-12-06T01:33:15.097Z",
-      "lastSeenAt": "2026-12-07T03:09:26.818Z",
-      "firstSeen": "2026-12-07T03:09:26.818Z",
-      "lastSeen": "2026-12-07T03:09:26.818Z",
+      "lastSeenAt": "2026-12-07T10:00:49.565Z",
+      "firstSeen": "2026-12-07T10:00:49.565Z",
+      "lastSeen": "2026-12-07T10:00:49.565Z",
       "aiContext": "Bluetti Power Stations (Bluetti Power Station power station, Any Bluetti item (solar panel, battery, accessory))",
       "ai": {
         "isTruePositive": true,
         "score": 6,
         "verdict": "Fair Price",
         "reason": "Genuine Bluetti portable power station (likely EB3A or similar compact model) priced reasonably below new retail, though not heavily discounted."
-      }
+      },
+      "buyNowPrice": 0,
+      "currentBid": 279,
+      "minimumBid": 279,
+      "bidCount": 0,
+      "auctionFetchedAt": "2026-12-07T10:02:21.027Z"
     },
     "cashconverters:cc-178912346": {
       "id": "cc-178912346",
       "title": "Eufy Security Camera INDOOR CAM 2K PAN & TILT",
       "url": "https://shop.cashconverters.co.nz/Listing/Details/178912346/Eufy-Security-Camera-INDOOR-CAM-2K-PAN-TILT",
-      "price": 49.5,
-      "priceText": "49.50",
+      "price": 99,
+      "priceText": "$99.00",
       "seller": "Seller: CCOtahuhu",
       "rawText": "Ended Auction Eufy Security Camera INDOOR CAM 2K PAN & TILT Seller: CCOtahuhu Eufy Security Camera INDOOR CAM 2K PAN & TILT (178912346) $49.50 Quick Bid $49.50 remaining Sold $49.50 $49.50 0 Bid(s) View Details Eufy Security Camera INDOOR CAM 2K PAN & TILT Model: T8410C24 With: Used in box with power cord Stock Needed! Bring your unwanted quality items for instant cash!! Valid ID is required Store Contact Phone: (09) 973 4265 Address: 225 Great South Road Otahuhu 1062 Products must be paid within five days when auction is closed Online payments only - we are not accepting in-store payments ID is required upon collecting goods in-store For more information contact our stores and get in touch with one of our friendly staff",
       "key": "cashconverters:cc-178912346",
@@ -2971,23 +3051,28 @@
         "src-a-eufy"
       ],
       "firstSeenAt": "2026-12-07T01:47:34.261Z",
-      "lastSeenAt": "2026-12-07T03:09:26.818Z",
-      "firstSeen": "2026-12-07T03:09:26.818Z",
-      "lastSeen": "2026-12-07T03:09:26.818Z",
+      "lastSeenAt": "2026-12-07T10:00:49.565Z",
+      "firstSeen": "2026-12-07T10:00:49.565Z",
+      "lastSeen": "2026-12-07T10:00:49.565Z",
       "aiContext": "eufy (eufy camera, Any eufy item)",
       "ai": {
         "isTruePositive": true,
         "score": 6,
         "verdict": "Fair Price",
         "reason": "Genuine Eufy 2K Pan & Tilt indoor camera priced fairly against its typical NZ retail price of $80-$90."
-      }
+      },
+      "buyNowPrice": 99,
+      "currentBid": 49.5,
+      "minimumBid": 49.5,
+      "bidCount": 0,
+      "auctionFetchedAt": "2026-12-07T10:02:37.355Z"
     },
     "cashconverters:cc-186590159": {
       "id": "cc-186590159",
       "title": "Eufy 2K Doorbell Battery + Homebase 2 *Used* E8123C12",
       "url": "https://shop.cashconverters.co.nz/Listing/Details/186590159/Eufy-2K-Doorbell-Battery-Homebase-2-Used-E8123C12",
-      "price": 199,
-      "priceText": "199.00",
+      "price": 0,
+      "priceText": "$0.00",
       "seller": "Seller: CCPanmure",
       "rawText": "Ended Auction Eufy 2K Doorbell Battery + Homebase 2 *Used* E8123C12 Seller: CCPanmure Eufy 2K Doorbell Battery + Homebase 2 *Used* E8123C12 (186590159) $199.00 Quick Bid $199.00 remaining Sold $199.00 $199.00 0 Bid(s) View Details Eufy 2K Doorbell Battery + Homebase 2 *Used* E8123C12 *** Want to get rid of your old items/ unwanted presents or thinking to upgrade *** We can help with that *** Bring your good quality goods for instant cash on the spot! All you need is your item, mobile phone, and a valid photo ID. *** Looking to buy presents for friends and family with affordable prices *** Please come and visit us in our Panmure store for a wide range of products 7 days a week or alternatively you can shop online. If you need any help, please chat with one of our friendly staff. Goods are offered for sale under the following conditions: Goods must be paid for within 5 working days of the auction finishing. Goods have a 90-days warranty or longer as required by the Consumer Guarantees Act ID Required upon pick up. Online payments only - Credit and debit cards (MasterCard and Visa) and direct deposit. No instore payments accepted.",
       "key": "cashconverters:cc-186590159",
@@ -3005,23 +3090,28 @@
         "src-a-eufy"
       ],
       "firstSeenAt": "2026-12-07T01:47:34.261Z",
-      "lastSeenAt": "2026-12-07T03:09:26.818Z",
-      "firstSeen": "2026-12-07T03:09:26.818Z",
-      "lastSeen": "2026-12-07T03:09:26.818Z",
+      "lastSeenAt": "2026-12-07T10:00:49.565Z",
+      "firstSeen": "2026-12-07T10:00:49.565Z",
+      "lastSeen": "2026-12-07T10:00:49.565Z",
       "aiContext": "eufy (eufy doorbell, eufy HomeBase, Any eufy item)",
       "ai": {
         "isTruePositive": true,
         "score": 6,
         "verdict": "Fair Price",
         "reason": "Authentic Eufy 2K Battery Doorbell and HomeBase 2 bundle priced reasonably against typical retail of over $350 NZD new."
-      }
+      },
+      "buyNowPrice": 0,
+      "currentBid": 199,
+      "minimumBid": 199,
+      "bidCount": 0,
+      "auctionFetchedAt": "2026-12-07T10:02:43.098Z"
     },
     "cashconverters:cc-187444794": {
       "id": "cc-187444794",
       "title": "Eufy Security Camera S3 PRO CAMERA ADD ON",
       "url": "https://shop.cashconverters.co.nz/Listing/Details/187444794/Eufy-Security-Camera-S3-PRO-CAMERA-ADD-ON",
-      "price": 210,
-      "priceText": "210.00",
+      "price": 349,
+      "priceText": "$349.00",
       "seller": "Seller: CCMountRoskill",
       "rawText": "Ended Auction Eufy Security Camera S3 PRO CAMERA ADD ON Seller: CCMountRoskill Eufy Security Camera S3 PRO CAMERA ADD ON (187444794) $210.00 Quick Bid $210.00 remaining Sold $205.00 $205.00 3 Bid(s) View Details Eufy Security Camera Model - S3 PRO CAMERA ADD ON",
       "key": "cashconverters:cc-187444794",
@@ -3038,25 +3128,30 @@
         "src-a-eufy"
       ],
       "firstSeenAt": "2026-12-07T01:47:34.261Z",
-      "lastSeenAt": "2026-12-07T03:09:26.818Z",
-      "firstSeen": "2026-12-07T03:09:26.818Z",
-      "lastSeen": "2026-12-07T03:09:26.818Z",
+      "lastSeenAt": "2026-12-07T10:00:49.565Z",
+      "firstSeen": "2026-12-07T10:00:49.565Z",
+      "lastSeen": "2026-12-07T10:00:49.565Z",
       "aiContext": "eufy (eufy camera, Any eufy item)",
       "ai": {
         "isTruePositive": true,
         "score": 8,
         "verdict": "Great Deal",
         "reason": "The EufyCam S3 Pro is Eufy's flagship 4K camera retailing over $400 NZD new, making $210 an excellent price for an add-on unit."
-      }
+      },
+      "buyNowPrice": 349,
+      "currentBid": 205,
+      "minimumBid": 210,
+      "bidCount": 3,
+      "auctionFetchedAt": "2026-12-07T10:02:48.771Z"
     },
     "cashconverters:cc-179162677": {
       "id": "cc-179162677",
       "title": "Eufy Security Camera Set 2X CAM 2C PRO + HOMEBASE 2 T8010",
       "url": "https://shop.cashconverters.co.nz/Listing/Details/179162677/Eufy-Security-Camera-Set-2X-CAM-2C-PRO-HOMEBASE-2-T8010",
-      "price": 249.5,
-      "priceText": "249.50",
+      "price": 0,
+      "priceText": "$0.00",
       "seller": "Seller: CCMountRoskill",
-      "rawText": "Ended Auction Eufy Security Camera Set 2X CAM 2C PRO + HOMEBASE 2 T8010 Seller: CCMountRoskill Eufy Security Camera Set 2X CAM 2C PRO + HOMEBASE 2 T8010 (179162677) $249.50 Quick Bid $249.50 remaining Sold $249.50 $249.50 0 Bid(s) View Details Eufy Security Camera Set - 2X CAM 2C PRO + HOMEBASE 2 Model - T8010",
+      "rawText": "Ended Auction Eufy Security Camera Set 2X CAM 2C PRO + HOMEBASE 2 T8010 Seller: CCMountRoskill Eufy Security Camera Set 2X CAM 2C PRO + HOMEBASE 2 T8010 (179162677) $454.10 Quick Bid $454.10 remaining Sold $449.10 $449.10 3 Bid(s) View Details Eufy Security Camera Set - 2X CAM 2C PRO + HOMEBASE 2 Model - T8010",
       "key": "cashconverters:cc-179162677",
       "status": "active",
       "siteId": "cashconverters",
@@ -3072,23 +3167,28 @@
         "src-a-eufy"
       ],
       "firstSeenAt": "2026-12-07T01:47:34.261Z",
-      "lastSeenAt": "2026-12-07T03:09:26.818Z",
-      "firstSeen": "2026-12-07T03:09:26.818Z",
-      "lastSeen": "2026-12-07T03:09:26.818Z",
+      "lastSeenAt": "2026-12-07T10:00:49.565Z",
+      "firstSeen": "2026-12-07T10:00:49.565Z",
+      "lastSeen": "2026-12-07T10:00:49.565Z",
       "aiContext": "eufy (eufy camera, eufy HomeBase, Any eufy item)",
       "ai": {
         "isTruePositive": true,
         "score": 8,
         "verdict": "Great Deal",
         "reason": "A 2-camera 2K Eufy 2C Pro kit with HomeBase 2 typically retails over $500 new, making $249.50 an excellent price for a complete set."
-      }
+      },
+      "buyNowPrice": 0,
+      "currentBid": 449.1,
+      "minimumBid": 454.1,
+      "bidCount": 3,
+      "auctionFetchedAt": "2026-12-07T10:02:54.473Z"
     },
     "cashconverters:cc-185716964": {
       "id": "cc-185716964",
       "title": "Eufy Camera SOLARCAM 2K MAX COLOUR EUFYCAME40",
       "url": "https://shop.cashconverters.co.nz/Listing/Details/185716964/Eufy-Camera-SOLARCAM-2K-MAX-COLOUR-EUFYCAME40",
-      "price": 114.5,
-      "priceText": "114.50",
+      "price": 229,
+      "priceText": "$229.00",
       "seller": "Seller: CCWhangarei",
       "rawText": "Ended Auction Eufy Camera SOLARCAM 2K MAX COLOUR EUFYCAME40 Seller: CCWhangarei Eufy Camera SOLARCAM 2K MAX COLOUR EUFYCAME40 (185716964) $114.50 Quick Bid $114.50 remaining Sold $114.50 $114.50 0 Bid(s) View Details Eufy Camera SOLARCAM 2K MAX COLOUR EUFYCAME40 New in box",
       "key": "cashconverters:cc-185716964",
@@ -3106,23 +3206,28 @@
         "src-a-eufy"
       ],
       "firstSeenAt": "2026-12-07T01:47:34.261Z",
-      "lastSeenAt": "2026-12-07T03:09:26.818Z",
-      "firstSeen": "2026-12-07T03:09:26.818Z",
-      "lastSeen": "2026-12-07T03:09:26.818Z",
+      "lastSeenAt": "2026-12-07T10:00:49.565Z",
+      "firstSeen": "2026-12-07T10:00:49.565Z",
+      "lastSeen": "2026-12-07T10:00:49.565Z",
       "aiContext": "eufy (eufy camera, EufyCam, Any eufy item)",
       "ai": {
         "isTruePositive": true,
         "score": 9,
         "verdict": "Steal",
         "reason": "This is a genuine Eufy SolarCam 2K Max Colour camera offered at $114.50, which is significantly below its standard New Zealand retail value."
-      }
+      },
+      "buyNowPrice": 229,
+      "currentBid": 114.5,
+      "minimumBid": 114.5,
+      "bidCount": 0,
+      "auctionFetchedAt": "2026-12-07T10:03:00.172Z"
     },
     "cashconverters:cc-185716991": {
       "id": "cc-185716991",
       "title": "Eufy Camera SOLARCAM 2K MAX COLOUR EUFYCAME40",
       "url": "https://shop.cashconverters.co.nz/Listing/Details/185716991/Eufy-Camera-SOLARCAM-2K-MAX-COLOUR-EUFYCAME40",
-      "price": 114.5,
-      "priceText": "114.50",
+      "price": 229,
+      "priceText": "$229.00",
       "seller": "Seller: CCWhangarei",
       "rawText": "Ended Auction Eufy Camera SOLARCAM 2K MAX COLOUR EUFYCAME40 Seller: CCWhangarei Eufy Camera SOLARCAM 2K MAX COLOUR EUFYCAME40 (185716991) $114.50 Quick Bid $114.50 remaining Sold $114.50 $114.50 0 Bid(s) View Details Eufy Camera SOLARCAM 2K MAX COLOUR EUFYCAME40 New in box",
       "key": "cashconverters:cc-185716991",
@@ -3140,23 +3245,28 @@
         "src-a-eufy"
       ],
       "firstSeenAt": "2026-12-07T01:47:34.261Z",
-      "lastSeenAt": "2026-12-07T03:09:26.818Z",
-      "firstSeen": "2026-12-07T03:09:26.818Z",
-      "lastSeen": "2026-12-07T03:09:26.818Z",
+      "lastSeenAt": "2026-12-07T10:00:49.565Z",
+      "firstSeen": "2026-12-07T10:00:49.565Z",
+      "lastSeen": "2026-12-07T10:00:49.565Z",
       "aiContext": "eufy (eufy camera, EufyCam, Any eufy item)",
       "ai": {
         "isTruePositive": true,
         "score": 9,
         "verdict": "Steal",
         "reason": "This is a genuine Eufy SolarCam 2K Max Colour camera listed at a remarkably low second-hand price for a solar-powered security unit."
-      }
+      },
+      "buyNowPrice": 229,
+      "currentBid": 114.5,
+      "minimumBid": 114.5,
+      "bidCount": 0,
+      "auctionFetchedAt": "2026-12-07T10:03:05.869Z"
     },
     "cashconverters:cc-186694360": {
       "id": "cc-186694360",
       "title": "Eufy Security Camera Kit 2X E42 CAMS WITH HOMEBASE TB030",
       "url": "https://shop.cashconverters.co.nz/Listing/Details/186694360/Eufy-Security-Camera-Kit-2X-E42-CAMS-WITH-HOMEBASE-TB030",
-      "price": 546.2,
-      "priceText": "546.20",
+      "price": 599,
+      "priceText": "$599.00",
       "seller": "Seller: CCLowerHutt",
       "rawText": "Ended Auction Eufy Security Camera Kit 2X E42 CAMS WITH HOMEBASE TB030 Seller: CCLowerHutt Eufy Security Camera Kit 2X E42 CAMS WITH HOMEBASE TB030 (186694360) $546.20 Quick Bid $546.20 remaining Sold $546.20 $546.20 0 Bid(s) View Details Eufy Security Camera Kit 2X E42 CAMS WITH HOMEBASE TB030 2x cameras, base,mounts, power,usb",
       "key": "cashconverters:cc-186694360",
@@ -3174,23 +3284,28 @@
         "src-a-eufy"
       ],
       "firstSeenAt": "2026-12-07T01:47:34.261Z",
-      "lastSeenAt": "2026-12-07T03:09:26.818Z",
-      "firstSeen": "2026-12-07T03:09:26.818Z",
-      "lastSeen": "2026-12-07T03:09:26.818Z",
+      "lastSeenAt": "2026-12-07T10:00:49.565Z",
+      "firstSeen": "2026-12-07T10:00:49.565Z",
+      "lastSeen": "2026-12-07T10:00:49.565Z",
       "aiContext": "eufy (eufy camera, eufy HomeBase, Any eufy item)",
       "ai": {
         "isTruePositive": true,
         "score": 4,
         "verdict": "Fair Price",
         "reason": "Authentic Eufy camera and HomeBase kit, but priced at $546.20 second-hand, which is close to retail sale prices for many 2-camera Eufy bundles."
-      }
+      },
+      "buyNowPrice": 599,
+      "currentBid": 546.2,
+      "minimumBid": 546.2,
+      "bidCount": 0,
+      "auctionFetchedAt": "2026-12-07T10:03:11.607Z"
     },
     "cashconverters:cc-186880948": {
       "id": "cc-186880948",
       "title": "Eufy Smart Home Security Hub",
       "url": "https://shop.cashconverters.co.nz/Listing/Details/186880948/Eufy-Smart-Home-Security-Hub",
-      "price": 49.5,
-      "priceText": "49.50",
+      "price": 99,
+      "priceText": "$99.00",
       "seller": "Seller: CCOtahuhu",
       "rawText": "Ended Auction Eufy Smart Home Security Hub Seller: CCOtahuhu Eufy Smart Home Security Hub (186880948) $49.50 Quick Bid $49.50 remaining Sold $49.50 $49.50 0 Bid(s) View Details",
       "key": "cashconverters:cc-186880948",
@@ -3206,16 +3321,21 @@
         "src-a-eufy"
       ],
       "firstSeenAt": "2026-12-07T01:47:34.261Z",
-      "lastSeenAt": "2026-12-07T03:09:26.818Z",
-      "firstSeen": "2026-12-07T03:09:26.818Z",
-      "lastSeen": "2026-12-07T03:09:26.818Z",
+      "lastSeenAt": "2026-12-07T10:00:49.565Z",
+      "firstSeen": "2026-12-07T10:00:49.565Z",
+      "lastSeen": "2026-12-07T10:00:49.565Z",
       "aiContext": "eufy (Any eufy item)",
       "ai": {
         "isTruePositive": true,
         "score": 8,
         "verdict": "Great Deal",
         "reason": "This is a genuine Eufy smart home security hub priced at a fraction of its retail value, making it a great bargain."
-      }
+      },
+      "buyNowPrice": 99,
+      "currentBid": 49.5,
+      "minimumBid": 49.5,
+      "bidCount": 0,
+      "auctionFetchedAt": "2026-12-07T10:03:17.308Z"
     },
     "dollardealers:dd-3668023": {
       "id": "dd-3668023",
@@ -3241,9 +3361,9 @@
         "src-b-eufy"
       ],
       "firstSeenAt": "2026-12-07T01:47:34.261Z",
-      "lastSeenAt": "2026-12-07T03:09:26.818Z",
-      "firstSeen": "2026-12-07T03:09:26.818Z",
-      "lastSeen": "2026-12-07T03:09:26.818Z",
+      "lastSeenAt": "2026-12-07T10:00:49.565Z",
+      "firstSeen": "2026-12-07T10:00:49.565Z",
+      "lastSeen": "2026-12-07T10:00:49.565Z",
       "aiContext": "eufy (eufy doorbell, eufy camera, Any eufy item)",
       "ai": {
         "isTruePositive": true,
@@ -3275,9 +3395,9 @@
         "src-b-eufy"
       ],
       "firstSeenAt": "2026-12-07T01:47:34.261Z",
-      "lastSeenAt": "2026-12-07T03:09:26.818Z",
-      "firstSeen": "2026-12-07T03:09:26.818Z",
-      "lastSeen": "2026-12-07T03:09:26.818Z",
+      "lastSeenAt": "2026-12-07T10:00:49.565Z",
+      "firstSeen": "2026-12-07T10:00:49.565Z",
+      "lastSeen": "2026-12-07T10:00:49.565Z",
       "aiContext": "eufy (eufy camera, Any eufy item)",
       "ai": {
         "isTruePositive": true,
@@ -3309,9 +3429,9 @@
         "src-b-eufy"
       ],
       "firstSeenAt": "2026-12-07T01:47:34.261Z",
-      "lastSeenAt": "2026-12-07T03:09:26.818Z",
-      "firstSeen": "2026-12-07T03:09:26.818Z",
-      "lastSeen": "2026-12-07T03:09:26.818Z",
+      "lastSeenAt": "2026-12-07T10:00:49.565Z",
+      "firstSeen": "2026-12-07T10:00:49.565Z",
+      "lastSeen": "2026-12-07T10:00:49.565Z",
       "aiContext": "eufy (eufy camera, Any eufy item)",
       "ai": {
         "isTruePositive": true,
@@ -3343,9 +3463,9 @@
         "src-b-eufy"
       ],
       "firstSeenAt": "2026-12-07T01:47:34.261Z",
-      "lastSeenAt": "2026-12-07T03:09:26.818Z",
-      "firstSeen": "2026-12-07T03:09:26.818Z",
-      "lastSeen": "2026-12-07T03:09:26.818Z",
+      "lastSeenAt": "2026-12-07T10:00:49.565Z",
+      "firstSeen": "2026-12-07T10:00:49.565Z",
+      "lastSeen": "2026-12-07T10:00:49.565Z",
       "aiContext": "eufy (eufy camera, Any eufy item)",
       "ai": {
         "isTruePositive": true,
@@ -3377,9 +3497,9 @@
         "src-b-eufy"
       ],
       "firstSeenAt": "2026-12-07T01:47:34.261Z",
-      "lastSeenAt": "2026-12-07T03:09:26.818Z",
-      "firstSeen": "2026-12-07T03:09:26.818Z",
-      "lastSeen": "2026-12-07T03:09:26.818Z",
+      "lastSeenAt": "2026-12-07T10:00:49.565Z",
+      "firstSeen": "2026-12-07T10:00:49.565Z",
+      "lastSeen": "2026-12-07T10:00:49.565Z",
       "aiContext": "eufy (eufy camera, Any eufy item)",
       "ai": {
         "isTruePositive": true,
@@ -3398,7 +3518,7 @@
       "rawText": "Uncategorized EUFY EUFYCAM E330 PROFESSIONAL 4K SECURITY CAMERA SYSTEM $599.00 incl. GST The Eufy E330 Professional delivers high-resolution 4K surveillance, colour night vision, smart motion detection and remote monitoring via the Eufy Security app. Ideal for home or business security, providing reliable day and night monitoring. THIS ITEM COMES WITH A 30-DAY DOLLAR DEALERS STORE WARRANTY. THIS IS IN ADDITION TO YOUR RIGHTS UNDER THE CONSUMER GUARANTEES ACT. 120 DAY PURCHASE PLAN CAN BE PURCHASED AT AN ADDITIONAL COST FOR EXTRA COVER AND PEACE OF MIND. THIS ITEM IS AVAILABLE FOR VIEWING AT NEW LYNN DOLLAR DEALERS, LOCATED AT 30 DELTA AVENUE. WE ARE OPEN 7 DAYS A WEEK FROM 9AM – 5PM. STOCK NUMBER: 385641",
       "modelNumber": "385641",
       "key": "dollardealers:dd-3675823",
-      "status": "active",
+      "status": "removed",
       "siteId": "dollardealers",
       "sourceListingId": "dd-3675823",
       "canonicalUrl": "https://dollardealers.co.nz/product/eufy-eufycam-e330-professional-4k-security-camera-system/",
@@ -3422,6 +3542,97 @@
         "verdict": "Great Deal",
         "reason": "This is a genuine EufyCam E330 4K security camera system priced well below typical retail value for a multi-camera setup in New Zealand."
       }
+    },
+    "cashconverters:cc-187662099": {
+      "id": "cc-187662099",
+      "title": "Ego Tool Charger POWER+ CHARGER 56V CH2100E",
+      "url": "https://shop.cashconverters.co.nz/Listing/Details/187662099/Ego-Tool-Charger-POWER-CHARGER-56V-CH2100E",
+      "price": 269,
+      "priceText": "$269.00",
+      "seller": "Seller: CCWhangarei",
+      "rawText": "Ended Auction Ego Tool Charger POWER+ CHARGER 56V CH2100E Seller: CCWhangarei Ego Tool Charger POWER+ CHARGER 56V CH2100E (187662099) $134.50 Quick Bid $134.50 remaining Sold $134.50 $134.50 0 Bid(s) View Details Ego Tool Charger POWER+ CHARGER 56V CH2100E",
+      "buyNowPrice": 269,
+      "currentBid": 134.5,
+      "minimumBid": 134.5,
+      "bidCount": 0,
+      "auctionFetchedAt": "2026-12-07T10:01:21.781Z",
+      "key": "cashconverters:cc-187662099",
+      "status": "active",
+      "siteId": "cashconverters",
+      "sourceListingId": "cc-187662099",
+      "canonicalUrl": "https://shop.cashconverters.co.nz/Listing/Details/187662099/Ego-Tool-Charger-POWER-CHARGER-56V-CH2100E",
+      "priority": "high",
+      "matchedRules": [
+        "rule-a-high-bare",
+        "rule-a-normal-ego-56v"
+      ],
+      "searchIds": [
+        "src-a-power-tools"
+      ],
+      "firstSeenAt": "2026-12-07T10:00:49.565Z",
+      "lastSeenAt": "2026-12-07T10:00:49.565Z",
+      "firstSeen": "2026-12-07T10:00:49.565Z",
+      "lastSeen": "2026-12-07T10:00:49.565Z",
+      "aiContext": "Cordless Power Equipment (Power Equipment Bare Tool, Any EGO 56V item)"
+    },
+    "cashconverters:cc-187656313": {
+      "id": "cc-187656313",
+      "title": "Anker Power Bank 25K ANKER POWER BANK",
+      "url": "https://shop.cashconverters.co.nz/Listing/Details/187656313/Anker-Power-Bank-25K-ANKER-POWER-BANK",
+      "price": 99,
+      "priceText": "$99.00",
+      "seller": "Seller: CCGlenInnes",
+      "rawText": "Ended Auction Anker Power Bank 25K ANKER POWER BANK Seller: CCGlenInnes Anker Power Bank 25K ANKER POWER BANK (187656313) $49.50 Quick Bid $49.50 remaining Sold $49.50 $49.50 0 Bid(s) View Details Anker Power Bank 25K ANKER POWER BANK *** Want to get rid of your old items/ unwanted presents or thinking to upgrade *** We can help with that *** Bring your good quality goods for instant cash on the spot! All you need is your item, mobile phone, and a valid photo ID. *** Looking to buy presents for friends and family with affordable prices *** We got everyone covered at Cash Converters Glen Innes Please come and visit us in our Glen Innes store for a wide range of products 7 days a week or alternatively you can shop online. If you need any help, please chat with one of our friendly staff. Goods must be paid for within 5 working days of the auction finishing.All goods come with a 90-day warranty, or longer where required under the Consumer Guarantees Act.Valid photo ID is required upon collection of goods.Online payments only are accepted for online purchases. Payment methods include Visa and Mastercard credit/debit cards and direct bank deposit.Prefer to shop in person? If you don't wish to participate in an online auction or make a purchase online, you're welcome to visit our store and purchase goods in person. Store Contact Address: 231 Taniwha Street, Glen Innes, Auckland 1072 Phone: 09-973 4268",
+      "buyNowPrice": 99,
+      "currentBid": 49.5,
+      "minimumBid": 49.5,
+      "bidCount": 0,
+      "auctionFetchedAt": "2026-12-07T10:01:50.250Z",
+      "key": "cashconverters:cc-187656313",
+      "status": "active",
+      "siteId": "cashconverters",
+      "sourceListingId": "cc-187656313",
+      "canonicalUrl": "https://shop.cashconverters.co.nz/Listing/Details/187656313/Anker-Power-Bank-25K-ANKER-POWER-BANK",
+      "priority": "high",
+      "matchedRules": [
+        "rule-a-high-anker-power-bank"
+      ],
+      "searchIds": [
+        "src-a-anker-nano"
+      ],
+      "firstSeenAt": "2026-12-07T10:00:49.565Z",
+      "lastSeenAt": "2026-12-07T10:00:49.565Z",
+      "firstSeen": "2026-12-07T10:00:49.565Z",
+      "lastSeen": "2026-12-07T10:00:49.565Z",
+      "aiContext": "Anker Power (chargers / power banks) (Anker power bank)"
+    },
+    "dollardealers:dd-3657112": {
+      "id": "dd-3657112",
+      "title": "EUFY CAMERA CHARGER 2K RESOLUTION CAM 2C PRO3",
+      "url": "https://dollardealers.co.nz/product/eufy-camera-charger-2k-resolution-cam-2c-pro3/",
+      "priceText": "$499.00 incl. GST",
+      "price": 499,
+      "imageUrl": "https://i3.wp.com/pawnitstockimages.s3-ap-southeast-2.amazonaws.com/dollarprod/e63ba22e-224d-4660-8caa-76e114193947.jpeg?resize=247&w=247",
+      "rawText": "Electronics and gaming EUFY CAMERA CHARGER 2K RESOLUTION CAM 2C PRO3 $499.00 incl. GST The Eufy Camera Charger for the 2K Resolution CAM 2C Pro 3 provides a convenient charging solution for your compatible Eufy security camera. Designed to keep your camera powered and ready for use, it is a practical replacement or spare accessory for maintaining your home security setup. This item comes with no warranty. SKU-384091",
+      "modelNumber": "384091",
+      "key": "dollardealers:dd-3657112",
+      "status": "active",
+      "siteId": "dollardealers",
+      "sourceListingId": "dd-3657112",
+      "canonicalUrl": "https://dollardealers.co.nz/product/eufy-camera-charger-2k-resolution-cam-2c-pro3/",
+      "priority": "high",
+      "matchedRules": [
+        "rule-b-high-eufy-camera",
+        "rule-b-normal-eufy"
+      ],
+      "searchIds": [
+        "src-b-eufy"
+      ],
+      "firstSeenAt": "2026-12-07T10:00:49.565Z",
+      "lastSeenAt": "2026-12-07T10:00:49.565Z",
+      "firstSeen": "2026-12-07T10:00:49.565Z",
+      "lastSeen": "2026-12-07T10:00:49.565Z",
+      "aiContext": "eufy (eufy camera, Any eufy item)"
     }
   }
 }
