@@ -3,7 +3,7 @@ import { CashConvertersAdapter } from './sites/cashconverters.js';
 import { DollarDealersAdapter } from './sites/dollardealers.js';
 import type { SiteAdapter, SiteAdapterContext } from './sites/base.js';
 import { toListing } from './normalise.js';
-import { evaluateListingWithGemini } from './ai.js';
+import { evaluateListingsBatchWithGemini } from './ai.js';
 import { applyListings, loadState, saveState } from './state.js';
 import { sendEmailAlerts } from './alerts.js';
 import { recoverAuction, withBidIncrease, generateAuctionUi } from './auction.js';
@@ -65,16 +65,20 @@ async function main(): Promise<void> {
     activeCandidates.push({ ...normalised, status: 'active', firstSeen: normalised.firstSeenAt || now, lastSeen: normalised.lastSeenAt || now });
   }
   console.log(`Candidate listings passing keyword rules: ${activeCandidates.length}`);
-  const evaluatedListings: EnrichedListing[] = [];
-  for (const listing of activeCandidates) {
+  const prepared = activeCandidates.map(listing => {
     const labels = searches.flatMap(s => s.rules).filter(r => listing.matchedRules.includes(r.id)).map(r => r.label).join(', ') || 'Target Item';
     const searchLabel = searches.find(s => listing.searchIds.includes(s.id))?.label.replace(/^Source [AB] - /, '') ?? '';
     const targetContext = searchLabel ? `${searchLabel} (${labels})` : labels;
     const prior = state.listings[listing.key];
     const cached = prior?.ai && prior.price === listing.price && prior.aiContext === targetContext ? prior.ai : null;
-    const aiResult = cached ?? await evaluateListingWithGemini(listing, targetContext);
-    if (!cached && aiResult) await sleep(4500);
     listing.aiContext = targetContext;
+    return { listing, targetContext, cached };
+  });
+  const uncached = prepared.filter(p => !p.cached).map(({ listing, targetContext }) => ({ listing, targetContext }));
+  const batchResults = uncached.length > 0 ? await evaluateListingsBatchWithGemini(uncached) : new Map();
+  const evaluatedListings: EnrichedListing[] = [];
+  for (const { listing, cached } of prepared) {
+    const aiResult = cached ?? batchResults.get(listing.key) ?? null;
     if (aiResult) {
       console.log(`[AI] "${listing.title}" -> ${aiResult.verdict} (score: ${aiResult.score}/10, valid: ${aiResult.isTruePositive})`);
       if (!aiResult.isTruePositive) { console.log(`[AI] Dropping false positive: ${listing.title} (${aiResult.reason})`); continue; }
