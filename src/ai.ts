@@ -27,6 +27,8 @@ export async function evaluateListingWithGemini(
     return null;
   }
 
+  const descriptionSnippet = (listing.rawText ?? "").replace(/\s+/g, " ").trim().slice(0, 400);
+
   const prompt = `You are an expert second-hand valuation and deal assessment engine for a personal market watcher in New Zealand.
 We are searching second-hand stores (Cash Converters / Dollar Dealers NZ) for: "${targetContext}".
 
@@ -35,8 +37,10 @@ Listing to evaluate:
 - Price: NZD $${listing.price ?? "Unknown"}
 - Model Number: "${listing.modelNumber ?? "N/A"}"
 - Condition: "${listing.condition ?? "N/A"}"
+- Accessories / Includes: "${listing.accessories ?? "N/A"}"
 - Store/Seller: "${listing.seller ?? "N/A"}"
 - Matched Rule IDs: "${listing.matchedRules.join(", ")}"
+- Description snippet: "${descriptionSnippet || "N/A"}"
 
 TASK:
 1. Determine if this item is a true positive match for the intended category ("${targetContext}").
@@ -44,13 +48,16 @@ TASK:
      (e.g. a Milwaukee or AEG tool is not an EGO tool; a soundbar is not a TV; a non-OLED TV is not an OLED TV).
    - Filter OUT accessories-only, phone cases, boxes, wall brackets, completely different categories (e.g. washing machines, jewelry, wristwatches, unrelated models).
 2. Rate the deal attractiveness on a scale of 1 to 10 (10 = incredible steal, 5 = average resale market price, 1 = overpriced or junk).
-3. Provide a short 1-line reason for the rating and valuation.
+   - Benchmark against NEW ZEALAND retail prices in NZD (including 15% GST, e.g. PB Tech, Noel Leeming, JB Hi-Fi NZ, Mighty Ape), NOT US USD prices.
+   - Factor in condition and inclusions: "BRAND NEW / SEALED" or "IN BOX" items have substantially higher fair value than loose/used items.
+3. Provide a short 1-line reason for the rating and valuation, plus your estimated NZD market price.
 
 Respond ONLY with valid, raw JSON in this exact structure:
 {
   "isTruePositive": boolean,
   "score": number,
   "verdict": "Steal" | "Great Deal" | "Fair Price" | "Overpriced" | "Not Relevant",
+  "estimatedMarketPriceNzd": number,
   "reason": "1-sentence plain text summary of why it matches and if it's a good deal"
 }`;
 
@@ -99,7 +106,11 @@ Respond ONLY with valid, raw JSON in this exact structure:
         isTruePositive: Boolean(parsed.isTruePositive),
         score: typeof parsed.score === "number" ? parsed.score : 5,
         verdict: String(parsed.verdict || "Fair Price"),
-        reason: String(parsed.reason || "")
+        reason: String(parsed.reason || ""),
+        estimatedMarketPriceNzd:
+          typeof parsed.estimatedMarketPriceNzd === "number" && Number.isFinite(parsed.estimatedMarketPriceNzd)
+            ? parsed.estimatedMarketPriceNzd
+            : undefined
       };
     } catch (err) {
       console.warn(`[AI Evaluator] Error evaluating "${listing.title}" with ${model}:`, err);
