@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T01:33:15.097Z",
+  "updatedAt": "2026-12-07T01:47:34.261Z",
   "listings": {
     "dollardealers:dd-samsung-43-smart-tv-2": {
       "key": "dollardealers:dd-samsung-43-smart-tv-2",
@@ -1595,9 +1595,9 @@
         "src-a-baseus-blade"
       ],
       "firstSeenAt": "2026-10-06T01:13:27.461Z",
-      "lastSeenAt": "2026-12-06T01:33:15.097Z",
-      "firstSeen": "2026-12-06T01:33:15.097Z",
-      "lastSeen": "2026-12-06T01:33:15.097Z",
+      "lastSeenAt": "2026-12-07T01:47:34.261Z",
+      "firstSeen": "2026-12-07T01:47:34.261Z",
+      "lastSeen": "2026-12-07T01:47:34.261Z",
       "aiContext": "Baseus Power (chargers / power banks) (Baseus charger (GaN / USB-C), Baseus battery pack (mAh))",
       "ai": {
         "isTruePositive": true,
@@ -1891,9 +1891,9 @@
         "src-a-baseus-blade"
       ],
       "firstSeenAt": "2026-10-19T15:02:45.254Z",
-      "lastSeenAt": "2026-12-06T01:33:15.097Z",
-      "firstSeen": "2026-12-06T01:33:15.097Z",
-      "lastSeen": "2026-12-06T01:33:15.097Z",
+      "lastSeenAt": "2026-12-07T01:47:34.261Z",
+      "firstSeen": "2026-12-07T01:47:34.261Z",
+      "lastSeen": "2026-12-07T01:47:34.261Z",
       "aiContext": "Baseus Power (chargers / power banks) (Baseus power bank, Baseus battery pack (mAh))",
       "ai": {
         "isTruePositive": true,
@@ -2058,9 +2058,9 @@
         "src-a-display-65"
       ],
       "firstSeenAt": "2026-10-28T14:34:34.629Z",
-      "lastSeenAt": "2026-12-06T01:33:15.097Z",
-      "firstSeen": "2026-12-06T01:33:15.097Z",
-      "lastSeen": "2026-12-06T01:33:15.097Z",
+      "lastSeenAt": "2026-12-07T01:47:34.261Z",
+      "firstSeen": "2026-12-07T01:47:34.261Z",
+      "lastSeen": "2026-12-07T01:47:34.261Z",
       "aiContext": "Displays 65\" / OLED (Ref 65\" Display Generic)",
       "ai": {
         "isTruePositive": true,
@@ -2225,9 +2225,9 @@
         "src-a-bluetti"
       ],
       "firstSeenAt": "2026-11-04T15:49:27.801Z",
-      "lastSeenAt": "2026-12-06T01:33:15.097Z",
-      "firstSeen": "2026-12-06T01:33:15.097Z",
-      "lastSeen": "2026-12-06T01:33:15.097Z",
+      "lastSeenAt": "2026-12-07T01:47:34.261Z",
+      "firstSeen": "2026-12-07T01:47:34.261Z",
+      "lastSeen": "2026-12-07T01:47:34.261Z",
       "aiContext": "Bluetti Power Stations (Bluetti AC power station, Bluetti Power Station power station, Any Bluetti item (solar panel, battery, accessory))",
       "ai": {
         "isTruePositive": true,
@@ -2258,9 +2258,9 @@
         "src-a-power-tools"
       ],
       "firstSeenAt": "2026-11-06T00:54:20.303Z",
-      "lastSeenAt": "2026-12-06T01:33:15.097Z",
-      "firstSeen": "2026-12-06T01:33:15.097Z",
-      "lastSeen": "2026-12-06T01:33:15.097Z",
+      "lastSeenAt": "2026-12-07T01:47:34.261Z",
+      "firstSeen": "2026-12-07T01:47:34.261Z",
+      "lastSeen": "2026-12-07T01:47:34.261Z",
       "aiContext": "Cordless Power Equipment (Arc Lithium Battery Pack, Any EGO 56V item)",
       "ai": {
         "isTruePositive": true,
@@ -2290,9 +2290,9 @@
         "src-a-baseus-blade"
       ],
       "firstSeenAt": "2026-11-06T00:54:20.303Z",
-      "lastSeenAt": "2026-12-06T01:33:15.097Z",
-      "firstSeen": "2026-12-06T01:33:15.097Z",
-      "lastSeen": "2026-12-06T01:33:15.097Z",
+      "lastSeenAt": "2026-12-07T01:47:34.261Z",
+      "firstSeen": "2026-12-07T01:47:34.261Z",
+      "lastSeen": "2026-12-07T01:47:34.261Z",
       "aiContext": "Baseus Power (chargers / power banks) (Baseus power bank)",
       "ai": {
         "isTruePositive": true,
@@ -2489,9 +2489,9 @@
         "src-b-baseus-blade"
       ],
       "firstSeenAt": "2026-11-11T00:29:01.801Z",
-      "lastSeenAt": "2026-12-06T01:33:15.097Z",
-      "firstSeen": "2026-12-06T01:33:15.097Z",
-      "lastSeen": "2026-12-06T01:33:15.097Z",
+      "lastSeenAt": "2026-12-07T01:47:34.261Z",
+      "firstSeen": "2026-12-07T01:47:34.261Z",
+      "lastSeen": "2026-12-07T01:47:34.261Z",
       "aiContext": "Baseus Power (chargers / power banks) (Baseus power bank, Baseus battery pack (mAh))",
       "ai": {
         "isTruePositive": true,
@@ -2521,9 +2521,9 @@
         "src-b-display-65"
       ],
       "firstSeenAt": "2026-11-12T01:50:55.901Z",
-      "lastSeenAt": "2026-12-06T01:33:15.097Z",
-      "firstSeen": "2026-12-06T01:33:15.097Z",
-      "lastSeen": "2026-12-06T01:33:15.097Z",
+      "lastSeenAt": "2026-12-07T01:47:34.261Z",
+      "firstSeen": "2026-12-07T01:47:34.261Z",
+      "lastSeen": "2026-12-07T01:47:34.261Z",
       "aiContext": "Displays 65\" / OLED (Ref 65\" Display Generic)",
       "ai": {
         "isTruePositive": true,
@@ -2580,9 +2580,9 @@
         "src-b-anker-nano"
       ],
       "firstSeenAt": "2026-11-20T16:27:36.908Z",
-      "lastSeenAt": "2026-12-06T01:33:15.097Z",
-      "firstSeen": "2026-12-06T01:33:15.097Z",
-      "lastSeen": "2026-12-06T01:33:15.097Z",
+      "lastSeenAt": "2026-12-07T01:47:34.261Z",
+      "firstSeen": "2026-12-07T01:47:34.261Z",
+      "lastSeen": "2026-12-07T01:47:34.261Z",
       "aiContext": "Anker Power (chargers / power banks) (Anker power bank)",
       "ai": {
         "isTruePositive": true,
@@ -2645,9 +2645,9 @@
         "src-a-baseus-blade"
       ],
       "firstSeenAt": "2026-11-21T01:12:43.075Z",
-      "lastSeenAt": "2026-12-06T01:33:15.097Z",
-      "firstSeen": "2026-12-06T01:33:15.097Z",
-      "lastSeen": "2026-12-06T01:33:15.097Z",
+      "lastSeenAt": "2026-12-07T01:47:34.261Z",
+      "firstSeen": "2026-12-07T01:47:34.261Z",
+      "lastSeen": "2026-12-07T01:47:34.261Z",
       "aiContext": "Baseus Power (chargers / power banks) (Baseus power bank)",
       "ai": {
         "isTruePositive": true,
@@ -2678,9 +2678,9 @@
         "src-a-power-tools"
       ],
       "firstSeenAt": "2026-11-22T00:10:52.113Z",
-      "lastSeenAt": "2026-12-06T01:33:15.097Z",
-      "firstSeen": "2026-12-06T01:33:15.097Z",
-      "lastSeen": "2026-12-06T01:33:15.097Z",
+      "lastSeenAt": "2026-12-07T01:47:34.261Z",
+      "firstSeen": "2026-12-07T01:47:34.261Z",
+      "lastSeen": "2026-12-07T01:47:34.261Z",
       "aiContext": "Cordless Power Equipment (Arc Lithium Battery Pack, Any EGO 56V item)",
       "ai": {
         "isTruePositive": true,
@@ -2710,9 +2710,9 @@
         "src-a-display-65"
       ],
       "firstSeenAt": "2026-11-22T15:44:20.813Z",
-      "lastSeenAt": "2026-12-06T01:33:15.097Z",
-      "firstSeen": "2026-12-06T01:33:15.097Z",
-      "lastSeen": "2026-12-06T01:33:15.097Z",
+      "lastSeenAt": "2026-12-07T01:47:34.261Z",
+      "firstSeen": "2026-12-07T01:47:34.261Z",
+      "lastSeen": "2026-12-07T01:47:34.261Z",
       "aiContext": "Displays 65\" / OLED (Ref 65\" Display Generic)",
       "ai": {
         "isTruePositive": true,
@@ -2743,9 +2743,9 @@
         "src-a-power-tools"
       ],
       "firstSeenAt": "2026-11-24T04:40:31.091Z",
-      "lastSeenAt": "2026-12-06T01:33:15.097Z",
-      "firstSeen": "2026-12-06T01:33:15.097Z",
-      "lastSeen": "2026-12-06T01:33:15.097Z",
+      "lastSeenAt": "2026-12-07T01:47:34.261Z",
+      "firstSeen": "2026-12-07T01:47:34.261Z",
+      "lastSeen": "2026-12-07T01:47:34.261Z",
       "aiContext": "Cordless Power Equipment (Line Trimmer / Brushcutter, Any EGO 56V item)",
       "ai": {
         "isTruePositive": true,
@@ -2775,9 +2775,9 @@
         "src-a-ecoflow"
       ],
       "firstSeenAt": "2026-11-24T04:40:31.091Z",
-      "lastSeenAt": "2026-12-06T01:33:15.097Z",
-      "firstSeen": "2026-12-06T01:33:15.097Z",
-      "lastSeen": "2026-12-06T01:33:15.097Z",
+      "lastSeenAt": "2026-12-07T01:47:34.261Z",
+      "firstSeen": "2026-12-07T01:47:34.261Z",
+      "lastSeen": "2026-12-07T01:47:34.261Z",
       "aiContext": "EcoFlow Power Stations (Any Ecoflow item (solar panel, battery, accessory))",
       "ai": {
         "isTruePositive": true,
@@ -2808,9 +2808,9 @@
         "src-a-power-tools"
       ],
       "firstSeenAt": "2026-12-02T15:59:42.741Z",
-      "lastSeenAt": "2026-12-06T01:33:15.097Z",
-      "firstSeen": "2026-12-06T01:33:15.097Z",
-      "lastSeen": "2026-12-06T01:33:15.097Z",
+      "lastSeenAt": "2026-12-07T01:47:34.261Z",
+      "firstSeen": "2026-12-07T01:47:34.261Z",
+      "lastSeen": "2026-12-07T01:47:34.261Z",
       "aiContext": "Cordless Power Equipment (Arc Lithium Battery Pack, Any EGO 56V item)",
       "ai": {
         "isTruePositive": true,
@@ -2840,9 +2840,9 @@
         "src-a-anker-nano"
       ],
       "firstSeenAt": "2026-12-04T16:28:56.923Z",
-      "lastSeenAt": "2026-12-06T01:33:15.097Z",
-      "firstSeen": "2026-12-06T01:33:15.097Z",
-      "lastSeen": "2026-12-06T01:33:15.097Z",
+      "lastSeenAt": "2026-12-07T01:47:34.261Z",
+      "firstSeen": "2026-12-07T01:47:34.261Z",
+      "lastSeen": "2026-12-07T01:47:34.261Z",
       "aiContext": "Anker Power (chargers / power banks) (Anker power bank)",
       "ai": {
         "isTruePositive": true,
@@ -2872,9 +2872,9 @@
         "src-a-anker-nano"
       ],
       "firstSeenAt": "2026-12-04T16:28:56.923Z",
-      "lastSeenAt": "2026-12-06T01:33:15.097Z",
-      "firstSeen": "2026-12-06T01:33:15.097Z",
-      "lastSeen": "2026-12-06T01:33:15.097Z",
+      "lastSeenAt": "2026-12-07T01:47:34.261Z",
+      "firstSeen": "2026-12-07T01:47:34.261Z",
+      "lastSeen": "2026-12-07T01:47:34.261Z",
       "aiContext": "Anker Power (chargers / power banks) (Anker power bank)",
       "ai": {
         "isTruePositive": true,
@@ -2905,9 +2905,9 @@
         "src-a-power-tools"
       ],
       "firstSeenAt": "2026-12-05T16:38:43.299Z",
-      "lastSeenAt": "2026-12-06T01:33:15.097Z",
-      "firstSeen": "2026-12-06T01:33:15.097Z",
-      "lastSeen": "2026-12-06T01:33:15.097Z",
+      "lastSeenAt": "2026-12-07T01:47:34.261Z",
+      "firstSeen": "2026-12-07T01:47:34.261Z",
+      "lastSeen": "2026-12-07T01:47:34.261Z",
       "aiContext": "Cordless Power Equipment (Arc Lithium Battery Pack, Any EGO 56V item)",
       "ai": {
         "isTruePositive": true,
@@ -2938,15 +2938,454 @@
         "src-a-bluetti"
       ],
       "firstSeenAt": "2026-12-06T01:33:15.097Z",
-      "lastSeenAt": "2026-12-06T01:33:15.097Z",
-      "firstSeen": "2026-12-06T01:33:15.097Z",
-      "lastSeen": "2026-12-06T01:33:15.097Z",
+      "lastSeenAt": "2026-12-07T01:47:34.261Z",
+      "firstSeen": "2026-12-07T01:47:34.261Z",
+      "lastSeen": "2026-12-07T01:47:34.261Z",
       "aiContext": "Bluetti Power Stations (Bluetti Power Station power station, Any Bluetti item (solar panel, battery, accessory))",
       "ai": {
         "isTruePositive": true,
         "score": 6,
         "verdict": "Fair Price",
         "reason": "Genuine Bluetti portable power station (likely EB3A or similar compact model) priced reasonably below new retail, though not heavily discounted."
+      }
+    },
+    "cashconverters:cc-178912346": {
+      "id": "cc-178912346",
+      "title": "Eufy Security Camera INDOOR CAM 2K PAN & TILT",
+      "url": "https://shop.cashconverters.co.nz/Listing/Details/178912346/Eufy-Security-Camera-INDOOR-CAM-2K-PAN-TILT",
+      "price": 49.5,
+      "priceText": "49.50",
+      "seller": "Seller: CCOtahuhu",
+      "rawText": "Ended Auction Eufy Security Camera INDOOR CAM 2K PAN & TILT Seller: CCOtahuhu Eufy Security Camera INDOOR CAM 2K PAN & TILT (178912346) $49.50 Quick Bid $49.50 remaining Sold $49.50 $49.50 0 Bid(s) View Details Eufy Security Camera INDOOR CAM 2K PAN & TILT Model: T8410C24 With: Used in box with power cord Stock Needed! Bring your unwanted quality items for instant cash!! Valid ID is required Store Contact Phone: (09) 973 4265 Address: 225 Great South Road Otahuhu 1062 Products must be paid within five days when auction is closed Online payments only - we are not accepting in-store payments ID is required upon collecting goods in-store For more information contact our stores and get in touch with one of our friendly staff",
+      "key": "cashconverters:cc-178912346",
+      "status": "active",
+      "siteId": "cashconverters",
+      "sourceListingId": "cc-178912346",
+      "canonicalUrl": "https://shop.cashconverters.co.nz/Listing/Details/178912346/Eufy-Security-Camera-INDOOR-CAM-2K-PAN-TILT",
+      "priority": "high",
+      "matchedRules": [
+        "rule-a-high-eufy-camera",
+        "rule-a-normal-eufy"
+      ],
+      "searchIds": [
+        "src-a-eufy"
+      ],
+      "firstSeenAt": "2026-12-07T01:47:34.261Z",
+      "lastSeenAt": "2026-12-07T01:47:34.261Z",
+      "firstSeen": "2026-12-07T01:47:34.261Z",
+      "lastSeen": "2026-12-07T01:47:34.261Z",
+      "aiContext": "eufy (eufy camera, Any eufy item)",
+      "ai": {
+        "isTruePositive": true,
+        "score": 6,
+        "verdict": "Fair Price",
+        "reason": "Genuine Eufy 2K Pan & Tilt indoor camera priced fairly against its typical NZ retail price of $80-$90."
+      }
+    },
+    "cashconverters:cc-186590159": {
+      "id": "cc-186590159",
+      "title": "Eufy 2K Doorbell Battery + Homebase 2 *Used* E8123C12",
+      "url": "https://shop.cashconverters.co.nz/Listing/Details/186590159/Eufy-2K-Doorbell-Battery-Homebase-2-Used-E8123C12",
+      "price": 199,
+      "priceText": "199.00",
+      "seller": "Seller: CCPanmure",
+      "rawText": "Ended Auction Eufy 2K Doorbell Battery + Homebase 2 *Used* E8123C12 Seller: CCPanmure Eufy 2K Doorbell Battery + Homebase 2 *Used* E8123C12 (186590159) $199.00 Quick Bid $199.00 remaining Sold $199.00 $199.00 0 Bid(s) View Details Eufy 2K Doorbell Battery + Homebase 2 *Used* E8123C12 *** Want to get rid of your old items/ unwanted presents or thinking to upgrade *** We can help with that *** Bring your good quality goods for instant cash on the spot! All you need is your item, mobile phone, and a valid photo ID. *** Looking to buy presents for friends and family with affordable prices *** Please come and visit us in our Panmure store for a wide range of products 7 days a week or alternatively you can shop online. If you need any help, please chat with one of our friendly staff. Goods are offered for sale under the following conditions: Goods must be paid for within 5 working days of the auction finishing. Goods have a 90-days warranty or longer as required by the Consumer Guarantees Act ID Required upon pick up. Online payments only - Credit and debit cards (MasterCard and Visa) and direct deposit. No instore payments accepted.",
+      "key": "cashconverters:cc-186590159",
+      "status": "active",
+      "siteId": "cashconverters",
+      "sourceListingId": "cc-186590159",
+      "canonicalUrl": "https://shop.cashconverters.co.nz/Listing/Details/186590159/Eufy-2K-Doorbell-Battery-Homebase-2-Used-E8123C12",
+      "priority": "high",
+      "matchedRules": [
+        "rule-a-high-eufy-doorbell",
+        "rule-a-high-eufy-homebase",
+        "rule-a-normal-eufy"
+      ],
+      "searchIds": [
+        "src-a-eufy"
+      ],
+      "firstSeenAt": "2026-12-07T01:47:34.261Z",
+      "lastSeenAt": "2026-12-07T01:47:34.261Z",
+      "firstSeen": "2026-12-07T01:47:34.261Z",
+      "lastSeen": "2026-12-07T01:47:34.261Z",
+      "aiContext": "eufy (eufy doorbell, eufy HomeBase, Any eufy item)",
+      "ai": {
+        "isTruePositive": true,
+        "score": 6,
+        "verdict": "Fair Price",
+        "reason": "Authentic Eufy 2K Battery Doorbell and HomeBase 2 bundle priced reasonably against typical retail of over $350 NZD new."
+      }
+    },
+    "cashconverters:cc-187444794": {
+      "id": "cc-187444794",
+      "title": "Eufy Security Camera S3 PRO CAMERA ADD ON",
+      "url": "https://shop.cashconverters.co.nz/Listing/Details/187444794/Eufy-Security-Camera-S3-PRO-CAMERA-ADD-ON",
+      "price": 210,
+      "priceText": "210.00",
+      "seller": "Seller: CCMountRoskill",
+      "rawText": "Ended Auction Eufy Security Camera S3 PRO CAMERA ADD ON Seller: CCMountRoskill Eufy Security Camera S3 PRO CAMERA ADD ON (187444794) $210.00 Quick Bid $210.00 remaining Sold $205.00 $205.00 3 Bid(s) View Details Eufy Security Camera Model - S3 PRO CAMERA ADD ON",
+      "key": "cashconverters:cc-187444794",
+      "status": "active",
+      "siteId": "cashconverters",
+      "sourceListingId": "cc-187444794",
+      "canonicalUrl": "https://shop.cashconverters.co.nz/Listing/Details/187444794/Eufy-Security-Camera-S3-PRO-CAMERA-ADD-ON",
+      "priority": "high",
+      "matchedRules": [
+        "rule-a-high-eufy-camera",
+        "rule-a-normal-eufy"
+      ],
+      "searchIds": [
+        "src-a-eufy"
+      ],
+      "firstSeenAt": "2026-12-07T01:47:34.261Z",
+      "lastSeenAt": "2026-12-07T01:47:34.261Z",
+      "firstSeen": "2026-12-07T01:47:34.261Z",
+      "lastSeen": "2026-12-07T01:47:34.261Z",
+      "aiContext": "eufy (eufy camera, Any eufy item)",
+      "ai": {
+        "isTruePositive": true,
+        "score": 8,
+        "verdict": "Great Deal",
+        "reason": "The EufyCam S3 Pro is Eufy's flagship 4K camera retailing over $400 NZD new, making $210 an excellent price for an add-on unit."
+      }
+    },
+    "cashconverters:cc-179162677": {
+      "id": "cc-179162677",
+      "title": "Eufy Security Camera Set 2X CAM 2C PRO + HOMEBASE 2 T8010",
+      "url": "https://shop.cashconverters.co.nz/Listing/Details/179162677/Eufy-Security-Camera-Set-2X-CAM-2C-PRO-HOMEBASE-2-T8010",
+      "price": 249.5,
+      "priceText": "249.50",
+      "seller": "Seller: CCMountRoskill",
+      "rawText": "Ended Auction Eufy Security Camera Set 2X CAM 2C PRO + HOMEBASE 2 T8010 Seller: CCMountRoskill Eufy Security Camera Set 2X CAM 2C PRO + HOMEBASE 2 T8010 (179162677) $249.50 Quick Bid $249.50 remaining Sold $249.50 $249.50 0 Bid(s) View Details Eufy Security Camera Set - 2X CAM 2C PRO + HOMEBASE 2 Model - T8010",
+      "key": "cashconverters:cc-179162677",
+      "status": "active",
+      "siteId": "cashconverters",
+      "sourceListingId": "cc-179162677",
+      "canonicalUrl": "https://shop.cashconverters.co.nz/Listing/Details/179162677/Eufy-Security-Camera-Set-2X-CAM-2C-PRO-HOMEBASE-2-T8010",
+      "priority": "high",
+      "matchedRules": [
+        "rule-a-high-eufy-camera",
+        "rule-a-high-eufy-homebase",
+        "rule-a-normal-eufy"
+      ],
+      "searchIds": [
+        "src-a-eufy"
+      ],
+      "firstSeenAt": "2026-12-07T01:47:34.261Z",
+      "lastSeenAt": "2026-12-07T01:47:34.261Z",
+      "firstSeen": "2026-12-07T01:47:34.261Z",
+      "lastSeen": "2026-12-07T01:47:34.261Z",
+      "aiContext": "eufy (eufy camera, eufy HomeBase, Any eufy item)",
+      "ai": {
+        "isTruePositive": true,
+        "score": 8,
+        "verdict": "Great Deal",
+        "reason": "A 2-camera 2K Eufy 2C Pro kit with HomeBase 2 typically retails over $500 new, making $249.50 an excellent price for a complete set."
+      }
+    },
+    "cashconverters:cc-185716964": {
+      "id": "cc-185716964",
+      "title": "Eufy Camera SOLARCAM 2K MAX COLOUR EUFYCAME40",
+      "url": "https://shop.cashconverters.co.nz/Listing/Details/185716964/Eufy-Camera-SOLARCAM-2K-MAX-COLOUR-EUFYCAME40",
+      "price": 114.5,
+      "priceText": "114.50",
+      "seller": "Seller: CCWhangarei",
+      "rawText": "Ended Auction Eufy Camera SOLARCAM 2K MAX COLOUR EUFYCAME40 Seller: CCWhangarei Eufy Camera SOLARCAM 2K MAX COLOUR EUFYCAME40 (185716964) $114.50 Quick Bid $114.50 remaining Sold $114.50 $114.50 0 Bid(s) View Details Eufy Camera SOLARCAM 2K MAX COLOUR EUFYCAME40 New in box",
+      "key": "cashconverters:cc-185716964",
+      "status": "active",
+      "siteId": "cashconverters",
+      "sourceListingId": "cc-185716964",
+      "canonicalUrl": "https://shop.cashconverters.co.nz/Listing/Details/185716964/Eufy-Camera-SOLARCAM-2K-MAX-COLOUR-EUFYCAME40",
+      "priority": "high",
+      "matchedRules": [
+        "rule-a-high-eufy-camera",
+        "rule-a-high-eufycam",
+        "rule-a-normal-eufy"
+      ],
+      "searchIds": [
+        "src-a-eufy"
+      ],
+      "firstSeenAt": "2026-12-07T01:47:34.261Z",
+      "lastSeenAt": "2026-12-07T01:47:34.261Z",
+      "firstSeen": "2026-12-07T01:47:34.261Z",
+      "lastSeen": "2026-12-07T01:47:34.261Z",
+      "aiContext": "eufy (eufy camera, EufyCam, Any eufy item)",
+      "ai": {
+        "isTruePositive": true,
+        "score": 9,
+        "verdict": "Steal",
+        "reason": "This is a genuine Eufy SolarCam 2K Max Colour camera offered at $114.50, which is significantly below its standard New Zealand retail value."
+      }
+    },
+    "cashconverters:cc-185716991": {
+      "id": "cc-185716991",
+      "title": "Eufy Camera SOLARCAM 2K MAX COLOUR EUFYCAME40",
+      "url": "https://shop.cashconverters.co.nz/Listing/Details/185716991/Eufy-Camera-SOLARCAM-2K-MAX-COLOUR-EUFYCAME40",
+      "price": 114.5,
+      "priceText": "114.50",
+      "seller": "Seller: CCWhangarei",
+      "rawText": "Ended Auction Eufy Camera SOLARCAM 2K MAX COLOUR EUFYCAME40 Seller: CCWhangarei Eufy Camera SOLARCAM 2K MAX COLOUR EUFYCAME40 (185716991) $114.50 Quick Bid $114.50 remaining Sold $114.50 $114.50 0 Bid(s) View Details Eufy Camera SOLARCAM 2K MAX COLOUR EUFYCAME40 New in box",
+      "key": "cashconverters:cc-185716991",
+      "status": "active",
+      "siteId": "cashconverters",
+      "sourceListingId": "cc-185716991",
+      "canonicalUrl": "https://shop.cashconverters.co.nz/Listing/Details/185716991/Eufy-Camera-SOLARCAM-2K-MAX-COLOUR-EUFYCAME40",
+      "priority": "high",
+      "matchedRules": [
+        "rule-a-high-eufy-camera",
+        "rule-a-high-eufycam",
+        "rule-a-normal-eufy"
+      ],
+      "searchIds": [
+        "src-a-eufy"
+      ],
+      "firstSeenAt": "2026-12-07T01:47:34.261Z",
+      "lastSeenAt": "2026-12-07T01:47:34.261Z",
+      "firstSeen": "2026-12-07T01:47:34.261Z",
+      "lastSeen": "2026-12-07T01:47:34.261Z",
+      "aiContext": "eufy (eufy camera, EufyCam, Any eufy item)",
+      "ai": {
+        "isTruePositive": true,
+        "score": 9,
+        "verdict": "Steal",
+        "reason": "This is a genuine Eufy SolarCam 2K Max Colour camera listed at a remarkably low second-hand price for a solar-powered security unit."
+      }
+    },
+    "cashconverters:cc-186694360": {
+      "id": "cc-186694360",
+      "title": "Eufy Security Camera Kit 2X E42 CAMS WITH HOMEBASE TB030",
+      "url": "https://shop.cashconverters.co.nz/Listing/Details/186694360/Eufy-Security-Camera-Kit-2X-E42-CAMS-WITH-HOMEBASE-TB030",
+      "price": 546.2,
+      "priceText": "546.20",
+      "seller": "Seller: CCLowerHutt",
+      "rawText": "Ended Auction Eufy Security Camera Kit 2X E42 CAMS WITH HOMEBASE TB030 Seller: CCLowerHutt Eufy Security Camera Kit 2X E42 CAMS WITH HOMEBASE TB030 (186694360) $546.20 Quick Bid $546.20 remaining Sold $546.20 $546.20 0 Bid(s) View Details Eufy Security Camera Kit 2X E42 CAMS WITH HOMEBASE TB030 2x cameras, base,mounts, power,usb",
+      "key": "cashconverters:cc-186694360",
+      "status": "active",
+      "siteId": "cashconverters",
+      "sourceListingId": "cc-186694360",
+      "canonicalUrl": "https://shop.cashconverters.co.nz/Listing/Details/186694360/Eufy-Security-Camera-Kit-2X-E42-CAMS-WITH-HOMEBASE-TB030",
+      "priority": "high",
+      "matchedRules": [
+        "rule-a-high-eufy-camera",
+        "rule-a-high-eufy-homebase",
+        "rule-a-normal-eufy"
+      ],
+      "searchIds": [
+        "src-a-eufy"
+      ],
+      "firstSeenAt": "2026-12-07T01:47:34.261Z",
+      "lastSeenAt": "2026-12-07T01:47:34.261Z",
+      "firstSeen": "2026-12-07T01:47:34.261Z",
+      "lastSeen": "2026-12-07T01:47:34.261Z",
+      "aiContext": "eufy (eufy camera, eufy HomeBase, Any eufy item)",
+      "ai": {
+        "isTruePositive": true,
+        "score": 4,
+        "verdict": "Fair Price",
+        "reason": "Authentic Eufy camera and HomeBase kit, but priced at $546.20 second-hand, which is close to retail sale prices for many 2-camera Eufy bundles."
+      }
+    },
+    "cashconverters:cc-186880948": {
+      "id": "cc-186880948",
+      "title": "Eufy Smart Home Security Hub",
+      "url": "https://shop.cashconverters.co.nz/Listing/Details/186880948/Eufy-Smart-Home-Security-Hub",
+      "price": 49.5,
+      "priceText": "49.50",
+      "seller": "Seller: CCOtahuhu",
+      "rawText": "Ended Auction Eufy Smart Home Security Hub Seller: CCOtahuhu Eufy Smart Home Security Hub (186880948) $49.50 Quick Bid $49.50 remaining Sold $49.50 $49.50 0 Bid(s) View Details",
+      "key": "cashconverters:cc-186880948",
+      "status": "active",
+      "siteId": "cashconverters",
+      "sourceListingId": "cc-186880948",
+      "canonicalUrl": "https://shop.cashconverters.co.nz/Listing/Details/186880948/Eufy-Smart-Home-Security-Hub",
+      "priority": "normal",
+      "matchedRules": [
+        "rule-a-normal-eufy"
+      ],
+      "searchIds": [
+        "src-a-eufy"
+      ],
+      "firstSeenAt": "2026-12-07T01:47:34.261Z",
+      "lastSeenAt": "2026-12-07T01:47:34.261Z",
+      "firstSeen": "2026-12-07T01:47:34.261Z",
+      "lastSeen": "2026-12-07T01:47:34.261Z",
+      "aiContext": "eufy (Any eufy item)",
+      "ai": {
+        "isTruePositive": true,
+        "score": 8,
+        "verdict": "Great Deal",
+        "reason": "This is a genuine Eufy smart home security hub priced at a fraction of its retail value, making it a great bargain."
+      }
+    },
+    "dollardealers:dd-3668023": {
+      "id": "dd-3668023",
+      "title": "EUFY T8210C DOORBELL CAMERA",
+      "url": "https://dollardealers.co.nz/product/eufy-t8210c-doorbell-camera/",
+      "priceText": "$199.00 incl. GST",
+      "price": 199,
+      "imageUrl": "https://i2.wp.com/pawnitstockimages.s3-ap-southeast-2.amazonaws.com/dollarprod/9c269cf4-369b-4a1b-a9bb-079b85261616.jpeg?resize=247&w=247",
+      "rawText": "Household Appliances EUFY T8210C DOORBELL CAMERA $199.00 incl. GST The Eufy T8210C is a wireless 2K video doorbell camera designed to improve home security. It allows users to see, hear and communicate with visitors through a smartphone, while providing motion detection and night vision. THIS ITEM COMES WITH A 30 DAY DOLLAR DEALERS STORE WARRANTY (OR EXTENDED WARRANTY, WHERE APPLICABLE) THIS IS IN ADDITION TO YOUR RIGHTS UNDER THE CONSUMER GUARANTEES ACT. 120 DAY PURCHASE PLAN CAN BE PURCHASED AT AN ADDITIONAL COST FOR EXTRA COVER AND PEACE OF MIND. THIS ITEM IS AVAILABLE FOR VIEWING AT NEW LYNN DOLLAR DEALERS, LOCATED AT 30 DELTA AVENUE. WE ARE OPEN 7 DAYS A WEEK FROM 9AM – 5PM. STOCK NUMBER: 385643",
+      "modelNumber": "385643",
+      "key": "dollardealers:dd-3668023",
+      "status": "active",
+      "siteId": "dollardealers",
+      "sourceListingId": "dd-3668023",
+      "canonicalUrl": "https://dollardealers.co.nz/product/eufy-t8210c-doorbell-camera/",
+      "priority": "high",
+      "matchedRules": [
+        "rule-b-high-eufy-doorbell",
+        "rule-b-high-eufy-camera",
+        "rule-b-normal-eufy"
+      ],
+      "searchIds": [
+        "src-b-eufy"
+      ],
+      "firstSeenAt": "2026-12-07T01:47:34.261Z",
+      "lastSeenAt": "2026-12-07T01:47:34.261Z",
+      "firstSeen": "2026-12-07T01:47:34.261Z",
+      "lastSeen": "2026-12-07T01:47:34.261Z",
+      "aiContext": "eufy (eufy doorbell, eufy camera, Any eufy item)",
+      "ai": {
+        "isTruePositive": true,
+        "score": 4,
+        "verdict": "Overpriced",
+        "reason": "The item is a genuine Eufy T8210C video doorbell, but at NZD $199 it is too close to retail price for a second-hand unit with unspecified condition."
+      }
+    },
+    "dollardealers:dd-3667988": {
+      "id": "dd-3667988",
+      "title": "EUFY E8530TY1 SECURITY CAMERA SET",
+      "url": "https://dollardealers.co.nz/product/eufy-e8530ty1-security-camera-set/",
+      "priceText": "$229.00 incl. GST",
+      "price": 229,
+      "imageUrl": "https://i0.wp.com/pawnitstockimages.s3-ap-southeast-2.amazonaws.com/dollarprod/dd7788ee-7e74-493b-95e4-8fe63c5a1608.jpeg?resize=247&w=247",
+      "rawText": "Household Appliances EUFY E8530TY1 SECURITY CAMERA SET $229.00 incl. GST The Eufy S330 is a smart video door lock that combines a 2K security camera, video doorbell and fingerprint access. It provides convenient keyless entry, real-time monitoring and enhanced home security through smartphone connectivity. THIS ITEM COMES WITH A 30 DAY DOLLAR DEALERS STORE WARRANTY (OR EXTENDED WARRANTY, WHERE APPLICABLE) THIS IS IN ADDITION TO YOUR RIGHTS UNDER THE CONSUMER GUARANTEES ACT. 120 DAY PURCHASE PLAN CAN BE PURCHASED AT AN ADDITIONAL COST FOR EXTRA COVER AND PEACE OF MIND. THIS ITEM IS AVAILABLE FOR VIEWING AT NEW LYNN DOLLAR DEALERS, LOCATED AT 30 DELTA AVENUE. WE ARE OPEN 7 DAYS A WEEK FROM 9AM – 5PM. STOCK NUMBER: 385642",
+      "modelNumber": "385642",
+      "key": "dollardealers:dd-3667988",
+      "status": "active",
+      "siteId": "dollardealers",
+      "sourceListingId": "dd-3667988",
+      "canonicalUrl": "https://dollardealers.co.nz/product/eufy-e8530ty1-security-camera-set/",
+      "priority": "high",
+      "matchedRules": [
+        "rule-b-high-eufy-camera",
+        "rule-b-normal-eufy"
+      ],
+      "searchIds": [
+        "src-b-eufy"
+      ],
+      "firstSeenAt": "2026-12-07T01:47:34.261Z",
+      "lastSeenAt": "2026-12-07T01:47:34.261Z",
+      "firstSeen": "2026-12-07T01:47:34.261Z",
+      "lastSeen": "2026-12-07T01:47:34.261Z",
+      "aiContext": "eufy (eufy camera, Any eufy item)",
+      "ai": {
+        "isTruePositive": true,
+        "score": 7,
+        "verdict": "Great Deal",
+        "reason": "This is a genuine Eufy security camera set priced reasonably below standard retail for a multi-camera security kit."
+      }
+    },
+    "dollardealers:dd-3665328": {
+      "id": "dd-3665328",
+      "title": "EUFY SECURITY CAMERA S330",
+      "url": "https://dollardealers.co.nz/product/eufy-security-camera-s330/",
+      "priceText": "$349.00 incl. GST",
+      "price": 349,
+      "imageUrl": "https://i3.wp.com/pawnitstockimages.s3-ap-southeast-2.amazonaws.com/dollarprod/02efed6c-c5e5-4215-9ad1-03edf0877ec4.jpeg?resize=247&w=247",
+      "rawText": "Electronics and gaming EUFY SECURITY CAMERA S330 $349.00 incl. GST The Eufy Security Camera S330 delivers sharp 4K Ultra HD video quality to help keep your home and property secure. Its integrated solar panel helps keep the rechargeable battery powered with minimal maintenance. AI-powered detection can recognise people, vehicles and pets, providing smarter motion alerts. It features colour night vision, two-way audio and a built-in spotlight for added security day and night. Its weather-resistant design, local storage and wireless connectivity make it an excellent choice for reliable outdoor home surveillance. This item comes with a 30-day Dollar Dealers store warranty (or extended warranty, where applicable). This is in addition to your rights under the Consumer Guarantees Act. We can offer a Dollar Dealers Purchase Protection Plan for extra coverage and peace of mind for only 10% extra of the sale price (Minimum $5, and to a maximum of $50)",
+      "modelNumber": "387791",
+      "key": "dollardealers:dd-3665328",
+      "status": "active",
+      "siteId": "dollardealers",
+      "sourceListingId": "dd-3665328",
+      "canonicalUrl": "https://dollardealers.co.nz/product/eufy-security-camera-s330/",
+      "priority": "high",
+      "matchedRules": [
+        "rule-b-high-eufy-camera",
+        "rule-b-normal-eufy"
+      ],
+      "searchIds": [
+        "src-b-eufy"
+      ],
+      "firstSeenAt": "2026-12-07T01:47:34.261Z",
+      "lastSeenAt": "2026-12-07T01:47:34.261Z",
+      "firstSeen": "2026-12-07T01:47:34.261Z",
+      "lastSeen": "2026-12-07T01:47:34.261Z",
+      "aiContext": "eufy (eufy camera, Any eufy item)",
+      "ai": {
+        "isTruePositive": true,
+        "score": 7,
+        "verdict": "Great Deal",
+        "reason": "The Eufy Security Camera S330 is a high-end model, making NZD $349 a solid secondhand deal compared to its typical retail price."
+      }
+    },
+    "dollardealers:dd-3657098": {
+      "id": "dd-3657098",
+      "title": "EUFY CAMERA 2K RESOLUTION CAM2C PRO3",
+      "url": "https://dollardealers.co.nz/product/eufy-camera-2k-resolution-cam2c-pro3/",
+      "priceText": "$399.00 incl. GST",
+      "price": 399,
+      "imageUrl": "https://i3.wp.com/pawnitstockimages.s3-ap-southeast-2.amazonaws.com/dollarprod/728ce057-01c2-4e37-af8d-fb71d9440abc.jpeg?resize=247&w=247",
+      "rawText": "Electronics and gaming EUFY CAMERA 2K RESOLUTION CAM2C PRO3 $399.00 incl. GST The Eufy Camera 2K Resolution CAM2C Pro 3 delivers clear, detailed video surveillance to help keep your home secure. Featuring 2K resolution, it captures sharp footage and allows you to monitor your surroundings with greater clarity. Ideal for home security, this camera offers convenient everyday monitoring and added peace of mind. This item comes with a 30 day warranty.120 day purchase protection plan is available for purchase on this item. SKU-384092",
+      "modelNumber": "384092",
+      "key": "dollardealers:dd-3657098",
+      "status": "active",
+      "siteId": "dollardealers",
+      "sourceListingId": "dd-3657098",
+      "canonicalUrl": "https://dollardealers.co.nz/product/eufy-camera-2k-resolution-cam2c-pro3/",
+      "priority": "high",
+      "matchedRules": [
+        "rule-b-high-eufy-camera",
+        "rule-b-normal-eufy"
+      ],
+      "searchIds": [
+        "src-b-eufy"
+      ],
+      "firstSeenAt": "2026-12-07T01:47:34.261Z",
+      "lastSeenAt": "2026-12-07T01:47:34.261Z",
+      "firstSeen": "2026-12-07T01:47:34.261Z",
+      "lastSeen": "2026-12-07T01:47:34.261Z",
+      "aiContext": "eufy (eufy camera, Any eufy item)",
+      "ai": {
+        "isTruePositive": true,
+        "score": 3,
+        "verdict": "Overpriced",
+        "reason": "At NZD $399, this Eufy camera listing is significantly overpriced compared to standard second-hand market values for this model."
+      }
+    },
+    "dollardealers:dd-3622399": {
+      "id": "dd-3622399",
+      "title": "EUFY SECURITY CAMERA E40",
+      "url": "https://dollardealers.co.nz/product/eufy-security-camera-e40/",
+      "priceText": "$249.00 incl. GST",
+      "price": 249,
+      "imageUrl": "https://i2.wp.com/pawnitstockimages.s3-ap-southeast-2.amazonaws.com/dollarprod/731913b7-9738-439d-bfec-dc064f289650.jpeg?resize=247&w=247",
+      "rawText": "Household Appliances EUFY SECURITY CAMERA E40 $249.00 incl. GST Eufy Security Camera E40, pre-owned and in good condition with no visible damage or functional issues. Comes in its original box with all accessories included. A great choice for reliable home security, offering convenience, peace of mind, and value. This item comes with a 30 day warranty (excluding battery). 120 day purchase protection plan can be purchased at an additional cost for extra cover and peace of mind. Shipping is available at buyer’s expense or local pick-up ois available from the store. SKU:384411",
+      "modelNumber": "384411",
+      "key": "dollardealers:dd-3622399",
+      "status": "active",
+      "siteId": "dollardealers",
+      "sourceListingId": "dd-3622399",
+      "canonicalUrl": "https://dollardealers.co.nz/product/eufy-security-camera-e40/",
+      "priority": "high",
+      "matchedRules": [
+        "rule-b-high-eufy-camera",
+        "rule-b-normal-eufy"
+      ],
+      "searchIds": [
+        "src-b-eufy"
+      ],
+      "firstSeenAt": "2026-12-07T01:47:34.261Z",
+      "lastSeenAt": "2026-12-07T01:47:34.261Z",
+      "firstSeen": "2026-12-07T01:47:34.261Z",
+      "lastSeen": "2026-12-07T01:47:34.261Z",
+      "aiContext": "eufy (eufy camera, Any eufy item)",
+      "ai": {
+        "isTruePositive": true,
+        "score": 4,
+        "verdict": "Overpriced",
+        "reason": "The item is a true eufy security camera match, but at NZD $249 it is priced higher than typical second-hand market value for this model."
       }
     }
   }
