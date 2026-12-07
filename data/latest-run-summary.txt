@@ -1,43 +1,3 @@
-Executing search: Source B - Tough Cameras (TG-6 / TG-7) (dollardealers)
-[DollarDealers] Fetching: https://dollardealers.co.nz/?s=olympus+tough&post_type=product
-[DollarDealers] Found 0 listings for /?s=olympus+tough&post_type=product
-Executing search: Source B - Anker Power (chargers / power banks) (dollardealers)
-[DollarDealers] Fetching: https://dollardealers.co.nz/?s=anker&post_type=product
-[DollarDealers] Found 6 listings for /?s=anker&post_type=product
-Executing search: Source B - Baseus Power (chargers / power banks) (dollardealers)
-[DollarDealers] Fetching: https://dollardealers.co.nz/?s=baseus&post_type=product
-[DollarDealers] Found 4 listings for /?s=baseus&post_type=product
-Executing search: Source A - Bluetti Power Stations (cashconverters)
-[CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=Bluetti&StatusFilter=active_only
-[CashConverters] Found 2 listings for /Browse?FullTextQuery=Bluetti&StatusFilter=active_only
-Executing search: Source B - Bluetti Power Stations (dollardealers)
-[DollarDealers] Fetching: https://dollardealers.co.nz/?s=bluetti&post_type=product
-[DollarDealers] Found 0 listings for /?s=bluetti&post_type=product
-Executing search: Source A - EcoFlow Power Stations (cashconverters)
-[CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=EcoFlow&StatusFilter=active_only
-[CashConverters] Found 2 listings for /Browse?FullTextQuery=EcoFlow&StatusFilter=active_only
-Executing search: Source B - EcoFlow Power Stations (dollardealers)
-[DollarDealers] Fetching: https://dollardealers.co.nz/?s=ecoflow&post_type=product
-[DollarDealers] Found 0 listings for /?s=ecoflow&post_type=product
-Executing search: Source A - FIMI Drones (all models) (cashconverters)
-[CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=FIMI&StatusFilter=active_only
-[CashConverters] Found 0 listings for /Browse?FullTextQuery=FIMI&StatusFilter=active_only
-Executing search: Source B - FIMI Drones (all models) (dollardealers)
-[DollarDealers] Fetching: https://dollardealers.co.nz/?s=fimi&post_type=product
-[DollarDealers] Found 0 listings for /?s=fimi&post_type=product
-Executing search: Source A - XMRC Drones (M9 and other models) (cashconverters)
-[CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=XMRC&StatusFilter=active_only
-[CashConverters] Found 0 listings for /Browse?FullTextQuery=XMRC&StatusFilter=active_only
-Executing search: Source B - XMRC Drones (M9 and other models) (dollardealers)
-[DollarDealers] Fetching: https://dollardealers.co.nz/?s=xmrc&post_type=product
-[DollarDealers] Found 0 listings for /?s=xmrc&post_type=product
-Executing search: Source A - XMR/C Drones (alternate spelling) (cashconverters)
-[CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=XMR%2FC&StatusFilter=active_only
-[CashConverters] Found 0 listings for /Browse?FullTextQuery=XMR%2FC&StatusFilter=active_only
-Executing search: Source B - XMR/C Drones (alternate spelling) (dollardealers)
-[DollarDealers] Fetching: https://dollardealers.co.nz/?s=xmr%2Fc&post_type=product
-[DollarDealers] Found 0 listings for /?s=xmr%2Fc&post_type=product
-Executing search: Source A - eufy (cashconverters)
 [CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=eufy&StatusFilter=active_only
 [CashConverters] Found 8 listings for /Browse?FullTextQuery=eufy&StatusFilter=active_only
 Executing search: Source B - eufy (dollardealers)
@@ -80,7 +40,7 @@ Total raw listings collected: 86
 [Details] Enriching high item: EUFY CAMERA 2K RESOLUTION CAM2C PRO3
 [Details] Enriching high item: EUFY SECURITY CAMERA E40
 Candidate listings passing keyword rules: 35
-[AI Evaluator] Available flash models: gemini-flash-latest, gemini-2.5-flash, gemini-flash-lite-latest, gemini-3.8-flash
+[AI Evaluator] Available flash models: gemini-flash-latest, gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash
 [AI Evaluator] Gemini (gemini-flash-latest) HTTP 503: {
   "error": {
     "code": 503,
@@ -93,8 +53,48 @@ Candidate listings passing keyword rules: 35
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
-[AI Evaluator] Gemini (gemini-2.5-flash) HTTP 404: {
+[AI Evaluator] Gemini (gemini-3.8-flash) HTTP 503: {
   "error": {
-    "code": 404,
-    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use
-[AI] "Lg Tv 65 INCH SMART 65UA7350PSB" -> Overpriced (score: 3/10, valid: true)
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
+[AI Evaluator] Gemini (gemini-3.7-flash) HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
+[AI Evaluator] Gemini (gemini-flash-latest) HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+[AI Evaluator] Gemini (gemini-flash-latest) HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
+[AI Evaluator] Error evaluating batch 2 (12 items) with gemini-flash-latest: TypeError: fetch failed
+    at node:internal/deps/undici/undici:14976:13
+    at async callGeminiJson (/home/runner/work/market-watch/market-watch/src/ai.ts:45:19)
+    at async evaluateListingsBatchWithGemini (/home/runner/work/market-watch/market-watch/src/ai.ts:183:20)
+    at async main (/home/runner/work/market-watch/market-watch/src/index.ts:78:46) {
+  [cause]: HeadersTimeoutError: Headers Timeout Error
+      at FastTimer.onParserTimeout [as _onTimeout] (/home/runner/work/market-watch/market-watch/node_modules/undici/lib/dispatcher/client-h1.js:811:28)
+      at Timeout.onTick [as _onTimeout] (/home/runner/work/market-watch/market-watch/node_modules/undici/lib/util/timers.js:162:13)
+      at listOnTimeout (node:internal/timers:581:17)
+      at process.processTimers (node:internal/timers:519:7) {
+    code: 'UND_ERR_HEADERS_TIMEOUT'
+  }
+}
+[AI Evaluator] Gemini (gemini-3.8-flash) HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+[AI Evaluator] Gemini (gemini-3.7-flash) HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+[AI Evaluator] Gemini (gemini-flash-latest) HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
+[AI Evaluator] Gemini (gemini-flash-latest) HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a

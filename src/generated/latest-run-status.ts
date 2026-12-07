@@ -12,8 +12,8 @@ export const latestRun = {
     "pipeline": "cancelled",
     "pagesOutput": "skipped"
   },
-  "commit": "5ddc8def9c9f88a3cc53e369e6280feba6e4edd2",
-  "runUrl": "https://github.com/Lukestaz/market-watch/actions/runs/47791900389",
-  "finishedAt": "2026-12-07T09:43:24.063Z",
-  "summary": "Candidate listings passing keyword rules: 35\n[AI Evaluator] Available flash models: gemini-flash-latest, gemini-2.5-flash, gemini-flash-lite-latest, gemini-3.8-flash\n[AI Evaluator] Gemini (gemini-flash-latest) HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a\n[AI Evaluator] Gemini (gemini-flash-latest) HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a\n[AI Evaluator] Gemini (gemini-flash-latest) HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a\n[AI Evaluator] Gemini (gemini-2.5-flash) HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use\n[AI] \"Lg Tv 65 INCH SMART 65UA7350PSB\" -> Overpriced (score: 3/10, valid: true)\n"
+  "commit": "13e5ab63d7a7f23e35a9499eff2378baabf8ed4c",
+  "runUrl": "https://github.com/Lukestaz/market-watch/actions/runs/47792818983",
+  "finishedAt": "2026-12-07T09:54:51.893Z",
+  "summary": "    code: 'UND_ERR_HEADERS_TIMEOUT'\n  }\n}\n[AI Evaluator] Gemini (gemini-3.8-flash) HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on t\n[AI Evaluator] Gemini (gemini-3.7-flash) HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on t\n[AI Evaluator] Gemini (gemini-flash-latest) HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a\n[AI Evaluator] Gemini (gemini-flash-latest) HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a\n"
 } as const;
