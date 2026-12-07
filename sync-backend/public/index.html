@@ -4,13 +4,12 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Market Watch — Watch / Hide</title>
 <style>
-:root{color-scheme:dark;--critical:#ef4444;--high:#f97316;--normal:#64748b}*{box-sizing:border-box}body{margin:0;background:#0f172a;color:#f8fafc;font:16px/1.5 system-ui,sans-serif}main{max-width:1280px;margin:auto;padding:24px}h1{margin:0;font-size:28px}p{color:#cbd5e1}header,.controls,.actions,.badges,.card-header,.stats{display:flex;gap:10px;flex-wrap:wrap;align-items:center}header{justify-content:space-between;border-bottom:1px solid #334155;padding-bottom:18px}.controls{margin:20px 0;padding:14px;background:#1e293b;border:1px solid #334155;border-radius:10px}input,select,button,.link{font:inherit;padding:9px 12px;border-radius:8px;border:1px solid #475569;background:#1e293b;color:#f8fafc}input{flex:1;min-width:180px}select{max-width:100%}button,.link{cursor:pointer}button:disabled{opacity:.45;cursor:wait}a{color:#93c5fd}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:20px}.card{padding:18px;border:1px solid #334155;border-left:4px solid var(--normal);border-radius:10px;background:#1e293b;display:flex;flex-direction:column;gap:12px;min-width:0;overflow-wrap:anywhere}.card[data-priority=critical]{border-left-color:var(--critical)}.card[data-priority=high]{border-left-color:var(--high)}.card h2{font-size:17px;line-height:1.35;margin:0}.card h2 a{color:#f8fafc;text-decoration:none}.card h2 a:hover{color:#93c5fd}.card p{margin:0}.card[data-decision=watch]{box-shadow:0 0 0 1px #fbbf24}.card[data-decision=hide]{border-style:dashed}.card-header{justify-content:space-between}.badges{gap:6px}.badge{font-size:11px;font-weight:700;padding:3px 7px;border-radius:4px;background:#334155}.badge-critical{background:var(--critical)}.badge-high{background:var(--high)}.badge-normal{background:var(--normal)}.badge-watch{background:#854d0e;color:#fde68a}.badge-hide{color:#cbd5e1}.actions{margin-top:auto;border-top:1px solid #334155;padding-top:12px}.actions button,.actions .link{font-size:13px}.link{text-decoration:none;display:inline-block}.primary{background:#2563eb;border-color:#3b82f6;color:white}.feedback{color:#fca5a5;font-size:12px}.price{color:#4ade80;font-weight:700;font-size:19px}.muted{font-size:13px;color:#94a3b8}.meta{font-size:13px;color:#94a3b8}.meta p{margin-bottom:4px;color:#94a3b8}.meta strong{color:#cbd5e1}.rules{font-size:11px}.ai-box{background:rgba(34,197,94,.1);border:1px solid rgba(34,197,94,.25);border-radius:6px;padding:10px;font-size:12px}.ai-box p{color:#86efac}.ai-box .ai-title{color:#4ade80;font-weight:600;margin-bottom:4px}.updated{display:inline-block;margin-top:8px;padding:4px 10px;border-radius:6px;background:rgba(59,130,246,.1);border:1px solid rgba(59,130,246,.25);color:#93c5fd;font-size:13px}.stats{margin-top:18px}.stat{background:#1e293b;border:1px solid #334155;border-radius:8px;padding:8px 14px;text-align:center;min-width:85px}.stat strong{display:block;font-size:20px}.stat span{font-size:11px;color:#94a3b8;text-transform:uppercase}.stat.critical strong{color:var(--critical)}.stat.high strong{color:var(--high)}.stat.watch strong{color:#fbbf24}#status{padding:10px 0;min-height:44px}#status[data-error=true]{color:#fca5a5}.active-choice{background:#854d0e}.empty{grid-column:1/-1;padding:30px;text-align:center}footer{margin-top:25px;color:#94a3b8;font-size:13px}@media(max-width:480px){main{padding:14px}.controls>*{width:100%}.card-header{align-items:flex-start}}
+:root{color-scheme:dark;--critical:#ef4444;--high:#f97316;--normal:#64748b}*{box-sizing:border-box}body{margin:0;background:#0f172a;color:#f8fafc;font:16px/1.5 system-ui,sans-serif}main{max-width:1280px;margin:auto;padding:20px}h1{margin:0;font-size:26px}p{color:#cbd5e1}header,.controls,.actions,.badges,.card-header{display:flex;gap:10px;flex-wrap:wrap;align-items:center}header{justify-content:space-between;border-bottom:1px solid #334155;padding-bottom:12px}.controls{margin:12px 0;padding:10px;gap:8px;background:#1e293b;border:1px solid #334155;border-radius:10px}input,select,button,.link{font:inherit;padding:8px 12px;border-radius:8px;border:1px solid #475569;background:#1e293b;color:#f8fafc}input{flex:1;min-width:180px}select{max-width:100%}button,.link{cursor:pointer}button:disabled{opacity:.45;cursor:wait}a{color:#93c5fd}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:20px}.card{padding:18px;border:1px solid #334155;border-left:4px solid var(--normal);border-radius:10px;background:#1e293b;display:flex;flex-direction:column;gap:12px;min-width:0;overflow-wrap:anywhere}.card[data-priority=critical]{border-left-color:var(--critical)}.card[data-priority=high]{border-left-color:var(--high)}.card h2{font-size:17px;line-height:1.35;margin:0}.card h2 a{color:#f8fafc;text-decoration:none}.card h2 a:hover{color:#93c5fd}.card p{margin:0}.card[data-decision=watch]{box-shadow:0 0 0 1px #fbbf24}.card[data-decision=hide]{border-style:dashed}.card-header{justify-content:space-between}.badges{gap:6px}.badge{font-size:11px;font-weight:700;padding:3px 7px;border-radius:4px;background:#334155}.badge-critical{background:var(--critical)}.badge-high{background:var(--high)}.badge-normal{background:var(--normal)}.badge-watch{background:#854d0e;color:#fde68a}.badge-hide{color:#cbd5e1}.actions{margin-top:auto;border-top:1px solid #334155;padding-top:12px}header .actions{margin-top:0;border-top:0;padding-top:0}.actions button,.actions .link{font-size:13px}.link{text-decoration:none;display:inline-block}.primary{background:#2563eb;border-color:#3b82f6;color:white}.feedback{color:#fca5a5;font-size:12px}.price{color:#4ade80;font-weight:700;font-size:19px}.muted{font-size:13px;color:#94a3b8}.meta{font-size:13px;color:#94a3b8}.meta p{margin-bottom:4px;color:#94a3b8}.meta strong{color:#cbd5e1}.rules{font-size:11px}.ai-box{background:rgba(34,197,94,.1);border:1px solid rgba(34,197,94,.25);border-radius:6px;padding:10px;font-size:12px}.ai-box p{color:#86efac}.ai-box .ai-title{color:#4ade80;font-weight:600;margin-bottom:4px}.updated{display:inline-block;margin-top:6px;padding:3px 9px;border-radius:6px;background:rgba(59,130,246,.1);border:1px solid rgba(59,130,246,.25);color:#93c5fd;font-size:12px}.stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-top:12px}.stat{background:#1e293b;border:1px solid #334155;border-radius:8px;padding:6px 4px;text-align:center;min-width:0}.stat strong{display:block;font-size:18px;line-height:1.2}.stat span{display:block;font-size:10px;color:#94a3b8;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.stat.critical strong{color:var(--critical)}.stat.high strong{color:var(--high)}.stat.watch strong{color:#fbbf24}#status{margin-top:8px;font-size:13px;color:#94a3b8}#status:empty{display:none}#status[data-error=true]{color:#fca5a5}#summary{margin:0 0 10px}.active-choice{background:#854d0e}.empty{grid-column:1/-1;padding:30px;text-align:center}footer{margin-top:25px;color:#94a3b8;font-size:12px;line-height:1.5}@media(max-width:480px){main{padding:12px}.controls>*{width:100%}.card-header{align-items:flex-start}.stat{padding:5px 2px}.stat strong{font-size:16px}.stat span{font-size:9px}}
 .card{touch-action:pan-y;transition:transform .15s ease}.card[data-swipe=watch]{outline:2px solid #fbbf24}.card[data-swipe=hide]{outline:2px solid #94a3b8}
 </style>
 </head>
 <body><main>
-<header><div><h1>Market Watch</h1><div id="updated" class="updated">Feed updated: loading…</div></div><div class="actions"><button id="refresh">Refresh</button><button id="undo" disabled>Undo last change</button></div></header>
-<p class="muted">Private Watch/Hide view. Decisions sync across devices. Hide does not suppress email alerts yet. On touch screens, swipe a card right to Watch or left to Hide.</p>
+<header><div><h1>Market Watch</h1><div id="updated" class="updated">Updated: loading…</div></div><div class="actions"><button id="refresh">Refresh</button><button id="undo" disabled>Undo</button></div></header>
 <div id="stats" class="stats" aria-label="Active listing totals"></div>
 <div id="status" role="status" aria-live="polite">Loading…</div>
 <div class="controls">
@@ -20,7 +19,7 @@
 <select id="store" aria-label="Store filter"><option value="all">Both stores</option><option value="cashconverters">Cash Converters</option><option value="dollardealers">Dollar Dealers</option></select>
 </div>
 <p id="summary" class="muted"></p><section id="items" class="grid" aria-label="Listings"></section>
-<footer>Totals count all active listings, including hidden items; “shown” reflects your filters. Listings come from the existing scheduled scraper. <a href="https://lukestaz.github.io/market-watch/" target="_blank" rel="noopener noreferrer">Original dashboard</a>. Refresh or reopen this page to load changes from another device.</footer>
+<footer>Swipe right to Watch, left to Hide. Decisions sync across devices; Hide applies to this view only (not email alerts). Totals include hidden items. <a href="https://lukestaz.github.io/market-watch/" target="_blank" rel="noopener noreferrer">Original dashboard</a>.</footer>
 </main>
 <script>
 'use strict';
@@ -88,12 +87,12 @@ function render() {
   const counts = { critical: 0, high: 0, normal: 0, watch: 0, hide: 0, cashconverters: 0, dollardealers: 0 };
   for (const listing of listings) { if (['critical','high','normal'].includes(listing.priority)) counts[listing.priority]++; if (['cashconverters','dollardealers'].includes(listing.siteId)) counts[listing.siteId]++; const decision = record(canonical(listing.canonicalUrl || listing.url)).decision; if (decision === 'watch' || decision === 'hide') counts[decision]++; }
   const stats = document.createDocumentFragment();
-  for (const [label, count, className] of [['Active', listings.length, ''], ['Critical', counts.critical, 'critical'], ['High priority', counts.high, 'high'], ['Watching', counts.watch, 'watch'], ['Hidden', counts.hide, '']]) { const box = element('div', undefined, 'stat ' + className); box.append(element('strong', loaded ? count : '—'), element('span', label)); stats.append(box); }
+  for (const [label, count, className] of [['Active', listings.length, ''], ['Critical', counts.critical, 'critical'], ['High', counts.high, 'high'], ['Watching', counts.watch, 'watch'], ['Hidden', counts.hide, '']]) { const box = element('div', undefined, 'stat ' + className); box.append(element('strong', loaded ? count : '—'), element('span', label)); stats.append(box); }
   $('stats').replaceChildren(stats);
   for (const value of ['critical','high','normal']) $('priority').querySelector('option[value="' + value + '"]').textContent = ({critical:'Critical',high:'High',normal:'Normal'})[value] + (loaded ? ' (' + counts[value] + ')' : '');
   for (const [value, label] of [['cashconverters','Cash Converters'],['dollardealers','Dollar Dealers']]) $('store').querySelector('option[value="' + value + '"]').textContent = label + (loaded ? ' (' + counts[value] + ')' : '');
   const timestamp = new Date(updatedAt);
-  $('updated').textContent = 'Feed updated: ' + (updatedAt && Number.isFinite(timestamp.getTime()) ? timestamp.toLocaleString('en-NZ', {timeZone:'Pacific/Auckland'}) + ' NZ time' : 'unknown');
+  $('updated').textContent = 'Updated ' + (updatedAt && Number.isFinite(timestamp.getTime()) ? timestamp.toLocaleString('en-NZ', {timeZone:'Pacific/Auckland', day:'numeric', month:'numeric', year:'numeric', hour:'numeric', minute:'2-digit'}) + ' NZ' : 'unknown');
   const query = $('search').value.toLowerCase().trim(), view = $('view').value;
   const visible = listings.filter(listing => {
     const id = canonical(listing.canonicalUrl || listing.url); if (!id) return false;
@@ -131,18 +130,18 @@ function render() {
   }
   if (!visible.length) fragment.append(element('p', loaded ? 'No listings match this view.' : 'Listings unavailable until Refresh succeeds.', 'empty'));
   $('items').replaceChildren(fragment);
-  $('summary').textContent = visible.length + ' shown · ' + listings.length + ' active listings' + (!loaded ? ' · Not synced; displayed data may be stale' : '');
+  $('summary').textContent = visible.length + ' shown · ' + listings.length + ' active' + (!loaded ? ' · Not synced' : '');
 }
 async function load() {
-  if (busy) return; busy = true; loaded = false; render(); status('Loading listings and shared decisions…');
+  if (busy) return; busy = true; loaded = false; render(); status('Loading…');
   try {
     const [feed, state] = await Promise.all([jsonRequest('/api/feed'), jsonRequest('/api/decisions')]);
     if (!Array.isArray(feed.listings) || !Array.isArray(state.decisions) || !state.decisions.every(validRow)) throw new Error('Invalid API response.');
     listings = feed.listings.filter(listing => listing && listing.status === 'active' && listing.priority !== 'ignore' && canonical(listing.canonicalUrl || listing.url));
     decisions = new Map(state.decisions.map(row => [row.identity, row])); updatedAt = feed.updatedAt || ''; loaded = true;
     if (lastChange && record(lastChange.identity).version !== lastChange.version) lastChange = null;
-    status('Synced. Watch/Hide changes are saved across devices.');
-  } catch (error) { status(error.message + ' Changes are disabled until Refresh succeeds.', true); }
+    status('');
+  } catch (error) { status(error.message + ' Refresh to retry.', true); }
   finally { busy = false; render(); }
 }
 async function save(id, decision, undo = false) {
@@ -154,8 +153,8 @@ async function save(id, decision, undo = false) {
     const row = await jsonRequest('/api/decisions', { method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ identity: id, decision, version: previous.version }) });
     if (!validRow(row) || row.identity !== id || row.decision !== decision || row.version !== previous.version + 1) throw new Error('Could not confirm the saved decision.');
     decisions.set(id, row); lastChange = undo ? null : { identity: id, decision: previous.decision, version: row.version };
-    status('Saved: ' + decision + '. Hide affects this dashboard only; email suppression is not connected yet.');
-  } catch (error) { loaded = false; status(error.message + ' Save outcome may be unknown; Refresh before changing anything else.', true); }
+    status('Saved: ' + decision);
+  } catch (error) { loaded = false; status(error.message + ' Refresh before making more changes.', true); }
   finally { busy = false; render(); }
 }
 $('refresh').addEventListener('click', load);
