@@ -9,8 +9,8 @@ export const latestRun = {
     "pipeline": "success",
     "pagesOutput": "success"
   },
-  "commit": "540ca3fe98c68d050c97c741e6b8bd60b521d4f9",
-  "runUrl": "https://github.com/Lukestaz/market-watch/actions/runs/48015413316",
-  "finishedAt": "2026-12-08T08:03:45.156Z",
+  "commit": "f95040541ca583fb0f75db39bb2e010cc0110278",
+  "runUrl": "https://github.com/Lukestaz/market-watch/actions/runs/48078230742",
+  "finishedAt": "2026-12-08T14:13:32.266Z",
   "summary": "[AI] \"Bluetti Portable Power Station AC180P\" -> Steal (score: 9/10, valid: true)\n[AI] \"Ecoflow Inverter 245WH EFR705\" -> Great Deal (score: 8/10, valid: true)\n[AI] \"Eufy Security Camera INDOOR CAM 2K PAN & TILT\" -> Fair Price (score: 6/10, valid: true)\n[AI] \"Eufy 2K Doorbell Battery + Homebase 2 *Used* E8123C12\" -> Fair Price (score: 6/10, valid: true)\n[AI] \"Eufy Security Camera S3 PRO CAMERA ADD ON\" -> Great Deal (score: 8/10, valid: true)\n[AI] \"Eufy Security Camera Set 2X CAM 2C PRO + HOMEBASE 2 T8010\" -> Great Deal (score: 8/10, valid: true)\n[AI] \"Eufy Security Camera Kit 2X E42 CAMS WITH HOMEBASE TB030\" -> Fair Price (score: 4/10, valid: true)\n[AI] \"Eufy Smart Home Security Hub\" -> Great Deal (score: 8/10, valid: true)\n[AI] \"Eufy Camera SOLARCAM 2K MAX COLOUR EUFYCAME40\" -> Great Deal (score: 7/10, valid: true)\n[AI] \"Eufy Camera SOLARCAM 2K MAX COLOUR EUFYCAME40\" -> Great Deal (score: 7/10, valid: true)\n[AI] \"EUFY T8210C DOORBELL CAMERA\" -> Overpriced (score: 4/10, valid: true)\n[AI] \"EUFY E8530TY1 SECURITY CAMERA SET\" -> Great Deal (score: 7/10, valid: true)\n[AI] \"EUFY SECURITY CAMERA S330\" -> Great Deal (score: 7/10, valid: true)\n[AI] \"EUFY CAMERA 2K RESOLUTION CAM2C PRO3\" -> Overpriced (score: 3/10, valid: true)\n[AI] \"EUFY SECURITY CAMERA E40\" -> Overpriced (score: 4/10, valid: true)\nListings verified after AI assessment: 34\nListing events detected: 34\n[UI] Generated index.html and feed.json in ./dist\nMarket Watch run complete.\n"
 } as const;
