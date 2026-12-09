@@ -5,7 +5,7 @@
 Starting Market Watch run...
 Executing search: Source A - Displays 65" / OLED (cashconverters)
 [CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=LG%20tv
-[CashConverters] Found 29 listings for /Browse?FullTextQuery=LG%20tv
+[CashConverters] Found 27 listings for /Browse?FullTextQuery=LG%20tv
 Executing search: Source A - Cordless Power Equipment (cashconverters)
 [CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=EGO%2056V
 [CashConverters] Found 6 listings for /Browse?FullTextQuery=EGO%2056V
@@ -17,7 +17,7 @@ Executing search: Source A - Anker Power (chargers / power banks) (cashconverter
 [CashConverters] Found 4 listings for /Browse?FullTextQuery=Anker&StatusFilter=active_only
 Executing search: Source A - Baseus Power (chargers / power banks) (cashconverters)
 [CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=Baseus&StatusFilter=active_only
-[CashConverters] Found 6 listings for /Browse?FullTextQuery=Baseus&StatusFilter=active_only
+[CashConverters] Found 5 listings for /Browse?FullTextQuery=Baseus&StatusFilter=active_only
 Executing search: Source B - Displays 65" / OLED (dollardealers)
 [DollarDealers] Fetching: https://dollardealers.co.nz/?s=lg+tv&post_type=product
 [DollarDealers] Found 20 listings for /?s=lg+tv&post_type=product
@@ -75,7 +75,7 @@ Executing search: Source A - Schlage (cashconverters)
 Executing search: Source B - Schlage (dollardealers)
 [DollarDealers] Fetching: https://dollardealers.co.nz/?s=schlage&post_type=product
 [DollarDealers] Found 0 listings for /?s=schlage&post_type=product
-Total raw listings collected: 85
+Total raw listings collected: 82
 [Details] Enriching high item: Ego Lithium Ion Battery**56V BA2240E
 [Details] Enriching high item: Ego Tool Battery - 56V 4.0Ah BA2240E**Faulty - Parts Only**
 [Details] Enriching high item: Ego Battery 2.5AH 56V 2023 BA1400T

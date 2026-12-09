@@ -30,7 +30,7 @@ Executing search: Source A - Schlage (cashconverters)
 Executing search: Source B - Schlage (dollardealers)
 [DollarDealers] Fetching: https://dollardealers.co.nz/?s=schlage&post_type=product
 [DollarDealers] Found 0 listings for /?s=schlage&post_type=product
-Total raw listings collected: 85
+Total raw listings collected: 82
 [Details] Enriching high item: Ego Lithium Ion Battery**56V BA2240E
 [Details] Enriching high item: Ego Tool Battery - 56V 4.0Ah BA2240E**Faulty - Parts Only**
 [Details] Enriching high item: Ego Battery 2.5AH 56V 2023 BA1400T
