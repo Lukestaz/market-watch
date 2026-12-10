@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T16:19:56.380Z",
+  "updatedAt": "2026-12-10T09:12:31.601Z",
   "listings": {
     "dollardealers:dd-samsung-43-smart-tv-2": {
       "key": "dollardealers:dd-samsung-43-smart-tv-2",
@@ -1595,9 +1595,9 @@
         "src-a-baseus-blade"
       ],
       "firstSeenAt": "2026-10-06T01:13:27.461Z",
-      "lastSeenAt": "2026-12-09T16:19:56.380Z",
-      "firstSeen": "2026-12-09T16:19:56.380Z",
-      "lastSeen": "2026-12-09T16:19:56.380Z",
+      "lastSeenAt": "2026-12-10T09:12:31.601Z",
+      "firstSeen": "2026-12-10T09:12:31.601Z",
+      "lastSeen": "2026-12-10T09:12:31.601Z",
       "aiContext": "Baseus Power (chargers / power banks) (Baseus charger (GaN / USB-C), Baseus battery pack (mAh))",
       "ai": {
         "isTruePositive": true,
@@ -1611,7 +1611,7 @@
       "currentBid": 30,
       "minimumBid": 30,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-09T16:21:11.820Z",
+      "auctionFetchedAt": "2026-12-10T09:13:49.223Z",
       "bidIncrease": 0
     },
     "dollardealers:dd-3532010": {
@@ -1897,9 +1897,9 @@
         "src-a-baseus-blade"
       ],
       "firstSeenAt": "2026-10-19T15:02:45.254Z",
-      "lastSeenAt": "2026-12-09T16:19:56.380Z",
-      "firstSeen": "2026-12-09T16:19:56.380Z",
-      "lastSeen": "2026-12-09T16:19:56.380Z",
+      "lastSeenAt": "2026-12-10T09:12:31.601Z",
+      "firstSeen": "2026-12-10T09:12:31.601Z",
+      "lastSeen": "2026-12-10T09:12:31.601Z",
       "aiContext": "Baseus Power (chargers / power banks) (Baseus power bank, Baseus battery pack (mAh))",
       "ai": {
         "isTruePositive": true,
@@ -1911,7 +1911,7 @@
       "currentBid": 24.5,
       "minimumBid": 24.5,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-09T16:21:00.743Z",
+      "auctionFetchedAt": "2026-12-10T09:13:37.765Z",
       "bidIncrease": 0
     },
     "cashconverters:cc-184977140": {
@@ -2070,9 +2070,9 @@
         "src-a-display-65"
       ],
       "firstSeenAt": "2026-10-28T14:34:34.629Z",
-      "lastSeenAt": "2026-12-09T16:19:56.380Z",
-      "firstSeen": "2026-12-09T16:19:56.380Z",
-      "lastSeen": "2026-12-09T16:19:56.380Z",
+      "lastSeenAt": "2026-12-10T09:12:31.601Z",
+      "firstSeen": "2026-12-10T09:12:31.601Z",
+      "lastSeen": "2026-12-10T09:12:31.601Z",
       "aiContext": "Displays 65\" / OLED (Ref 65\" Display Generic)",
       "ai": {
         "isTruePositive": true,
@@ -2084,7 +2084,7 @@
       "currentBid": 450,
       "minimumBid": 450,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-09T16:20:06.019Z",
+      "auctionFetchedAt": "2026-12-10T09:12:41.479Z",
       "bidIncrease": 0
     },
     "dollardealers:dd-3584638": {
@@ -2243,9 +2243,9 @@
         "src-a-bluetti"
       ],
       "firstSeenAt": "2026-11-04T15:49:27.801Z",
-      "lastSeenAt": "2026-12-09T16:19:56.380Z",
-      "firstSeen": "2026-12-09T16:19:56.380Z",
-      "lastSeen": "2026-12-09T16:19:56.380Z",
+      "lastSeenAt": "2026-12-10T09:12:31.601Z",
+      "firstSeen": "2026-12-10T09:12:31.601Z",
+      "lastSeen": "2026-12-10T09:12:31.601Z",
       "aiContext": "Bluetti Power Stations (Bluetti AC power station, Bluetti Power Station power station, Any Bluetti item (solar panel, battery, accessory))",
       "ai": {
         "isTruePositive": true,
@@ -2257,7 +2257,7 @@
       "currentBid": 849,
       "minimumBid": 854,
       "bidCount": 4,
-      "auctionFetchedAt": "2026-12-09T16:21:30.066Z",
+      "auctionFetchedAt": "2026-12-10T09:14:08.253Z",
       "bidIncrease": 0
     },
     "cashconverters:cc-185864783": {
@@ -2282,9 +2282,9 @@
         "src-a-power-tools"
       ],
       "firstSeenAt": "2026-11-06T00:54:20.303Z",
-      "lastSeenAt": "2026-12-09T16:19:56.380Z",
-      "firstSeen": "2026-12-09T16:19:56.380Z",
-      "lastSeen": "2026-12-09T16:19:56.380Z",
+      "lastSeenAt": "2026-12-10T09:12:31.601Z",
+      "firstSeen": "2026-12-10T09:12:31.601Z",
+      "lastSeen": "2026-12-10T09:12:31.601Z",
       "aiContext": "Cordless Power Equipment (Arc Lithium Battery Pack, Any EGO 56V item)",
       "ai": {
         "isTruePositive": true,
@@ -2296,7 +2296,7 @@
       "currentBid": 149.5,
       "minimumBid": 149.5,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-09T16:20:21.937Z",
+      "auctionFetchedAt": "2026-12-10T09:12:57.816Z",
       "bidIncrease": 0
     },
     "cashconverters:cc-185832937": {
@@ -2320,9 +2320,9 @@
         "src-a-baseus-blade"
       ],
       "firstSeenAt": "2026-11-06T00:54:20.303Z",
-      "lastSeenAt": "2026-12-09T16:19:56.380Z",
-      "firstSeen": "2026-12-09T16:19:56.380Z",
-      "lastSeen": "2026-12-09T16:19:56.380Z",
+      "lastSeenAt": "2026-12-10T09:12:31.601Z",
+      "firstSeen": "2026-12-10T09:12:31.601Z",
+      "lastSeen": "2026-12-10T09:12:31.601Z",
       "aiContext": "Baseus Power (chargers / power banks) (Baseus power bank)",
       "ai": {
         "isTruePositive": true,
@@ -2334,7 +2334,7 @@
       "currentBid": 34.5,
       "minimumBid": 34.5,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-09T16:21:16.632Z",
+      "auctionFetchedAt": "2026-12-10T09:13:54.327Z",
       "bidIncrease": 0
     },
     "cashconverters:cc-185954140": {
@@ -2509,7 +2509,7 @@
       "priceText": "$99.00 incl. GST",
       "price": 99,
       "imageUrl": "https://i2.wp.com/pawnitstockimages.s3-ap-southeast-2.amazonaws.com/dollarprod/e87691bf-e1de-4890-8fdd-fe42d30c0cb2.jpeg?resize=247&w=247",
-      "rawText": "Electronics and gaming Baseus 20,800mAh Portable Power Bank $99.00 incl. GST Keep your devices powered wherever you go with the Baseus 20,800mAh Power Bank! Featuring a high-capacity battery for convenient portable charging, it’s ideal for smartphones, tablets, and other compatible USB devices. Perfect for travel, work, and everyday use. This item has no warranty. 120-Day Purchase Protection Plan is available at an additional cost for extra cover and peace of mind. This item is available to view at our Birkenhead location. Stock Number: 379480",
+      "rawText": "Electronics Baseus 20,800mAh Portable Power Bank $99.00 incl. GST Keep your devices powered wherever you go with the Baseus 20,800mAh Power Bank! Featuring a high-capacity battery for convenient portable charging, it’s ideal for smartphones, tablets, and other compatible USB devices. Perfect for travel, work, and everyday use. This item has no warranty. 120-Day Purchase Protection Plan is available at an additional cost for extra cover and peace of mind. This item is available to view at our Birkenhead location. Stock Number: 379480",
       "modelNumber": "379480",
       "key": "dollardealers:dd-3610937",
       "status": "active",
@@ -2525,9 +2525,9 @@
         "src-b-baseus-blade"
       ],
       "firstSeenAt": "2026-11-11T00:29:01.801Z",
-      "lastSeenAt": "2026-12-09T16:19:56.380Z",
-      "firstSeen": "2026-12-09T16:19:56.380Z",
-      "lastSeen": "2026-12-09T16:19:56.380Z",
+      "lastSeenAt": "2026-12-10T09:12:31.601Z",
+      "firstSeen": "2026-12-10T09:12:31.601Z",
+      "lastSeen": "2026-12-10T09:12:31.601Z",
       "aiContext": "Baseus Power (chargers / power banks) (Baseus power bank, Baseus battery pack (mAh))",
       "ai": {
         "isTruePositive": true,
@@ -2543,7 +2543,7 @@
       "priceText": "$629.00 incl. GST",
       "price": 629,
       "imageUrl": "https://i0.wp.com/pawnitstockimages.s3-ap-southeast-2.amazonaws.com/dollarprod/995c3069-c8ac-4429-91b9-34bcdd8dff5b.jpeg?resize=247&w=247",
-      "rawText": "Electronics and gaming LG TV 65 $629.00 incl. GST",
+      "rawText": "Electronics LG TV 65 $629.00 incl. GST",
       "key": "dollardealers:dd-3614881",
       "status": "active",
       "siteId": "dollardealers",
@@ -2557,9 +2557,9 @@
         "src-b-display-65"
       ],
       "firstSeenAt": "2026-11-12T01:50:55.901Z",
-      "lastSeenAt": "2026-12-09T16:19:56.380Z",
-      "firstSeen": "2026-12-09T16:19:56.380Z",
-      "lastSeen": "2026-12-09T16:19:56.380Z",
+      "lastSeenAt": "2026-12-10T09:12:31.601Z",
+      "firstSeen": "2026-12-10T09:12:31.601Z",
+      "lastSeen": "2026-12-10T09:12:31.601Z",
       "aiContext": "Displays 65\" / OLED (Ref 65\" Display Generic)",
       "ai": {
         "isTruePositive": true,
@@ -2601,7 +2601,7 @@
       "priceText": "$59.00 incl. GST",
       "price": 59,
       "imageUrl": "https://i0.wp.com/pawnitstockimages.s3-ap-southeast-2.amazonaws.com/dollarprod/e1fc684a-caae-4ae2-9189-c90806919d98.jpeg?resize=247&w=247",
-      "rawText": "Electronics and gaming ANKER POWERBANK $59.00 incl. GST Keep your devices powered wherever you go with the Anker Nano Power Bank A1259! Featuring a 5,000mAh high-capacity battery and 30W fast charging, this compact and portable power bank comes with a convenient built-in USB-C cable for effortless charging on the go. THIS ITEM HAS A 30 DAY WARRANTY EXCLUDING BATTERY. 120 DAY PURCHASE PROTECTION PLAN CAN BE PURCHASED AT AN ADDITIONAL COST FOR EXTRA COVER AND PEACE OF MIND. THIS ITEM CAN BE VIEWED AT NEW LYNN DOLLAR DEALERS, OPEN FROM 9AM-5PM. STOCK NUMBER: 382463",
+      "rawText": "Electronics ANKER POWERBANK $59.00 incl. GST Keep your devices powered wherever you go with the Anker Nano Power Bank A1259! Featuring a 5,000mAh high-capacity battery and 30W fast charging, this compact and portable power bank comes with a convenient built-in USB-C cable for effortless charging on the go. THIS ITEM HAS A 30 DAY WARRANTY EXCLUDING BATTERY. 120 DAY PURCHASE PROTECTION PLAN CAN BE PURCHASED AT AN ADDITIONAL COST FOR EXTRA COVER AND PEACE OF MIND. THIS ITEM CAN BE VIEWED AT NEW LYNN DOLLAR DEALERS, OPEN FROM 9AM-5PM. STOCK NUMBER: 382463",
       "modelNumber": "382463",
       "key": "dollardealers:dd-3633780",
       "status": "active",
@@ -2616,9 +2616,9 @@
         "src-b-anker-nano"
       ],
       "firstSeenAt": "2026-11-20T16:27:36.908Z",
-      "lastSeenAt": "2026-12-09T16:19:56.380Z",
-      "firstSeen": "2026-12-09T16:19:56.380Z",
-      "lastSeen": "2026-12-09T16:19:56.380Z",
+      "lastSeenAt": "2026-12-10T09:12:31.601Z",
+      "firstSeen": "2026-12-10T09:12:31.601Z",
+      "lastSeen": "2026-12-10T09:12:31.601Z",
       "aiContext": "Anker Power (chargers / power banks) (Anker power bank)",
       "ai": {
         "isTruePositive": true,
@@ -2681,9 +2681,9 @@
         "src-a-baseus-blade"
       ],
       "firstSeenAt": "2026-11-21T01:12:43.075Z",
-      "lastSeenAt": "2026-12-09T16:19:56.380Z",
-      "firstSeen": "2026-12-09T16:19:56.380Z",
-      "lastSeen": "2026-12-09T16:19:56.380Z",
+      "lastSeenAt": "2026-12-10T09:12:31.601Z",
+      "firstSeen": "2026-12-10T09:12:31.601Z",
+      "lastSeen": "2026-12-10T09:12:31.601Z",
       "aiContext": "Baseus Power (chargers / power banks) (Baseus power bank)",
       "ai": {
         "isTruePositive": true,
@@ -2695,7 +2695,7 @@
       "currentBid": 19.5,
       "minimumBid": 19.5,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-09T16:21:06.261Z",
+      "auctionFetchedAt": "2026-12-10T09:13:43.588Z",
       "bidIncrease": 0
     },
     "cashconverters:cc-186760769": {
@@ -2720,9 +2720,9 @@
         "src-a-power-tools"
       ],
       "firstSeenAt": "2026-11-22T00:10:52.113Z",
-      "lastSeenAt": "2026-12-09T16:19:56.380Z",
-      "firstSeen": "2026-12-09T16:19:56.380Z",
-      "lastSeen": "2026-12-09T16:19:56.380Z",
+      "lastSeenAt": "2026-12-10T09:12:31.601Z",
+      "firstSeen": "2026-12-10T09:12:31.601Z",
+      "lastSeen": "2026-12-10T09:12:31.601Z",
       "aiContext": "Cordless Power Equipment (Arc Lithium Battery Pack, Any EGO 56V item)",
       "ai": {
         "isTruePositive": true,
@@ -2735,7 +2735,7 @@
       "currentBid": 50,
       "minimumBid": 50,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-09T16:20:33.012Z",
+      "auctionFetchedAt": "2026-12-10T09:13:09.103Z",
       "bidIncrease": 0
     },
     "cashconverters:cc-186775743": {
@@ -2759,9 +2759,9 @@
         "src-a-display-65"
       ],
       "firstSeenAt": "2026-11-22T15:44:20.813Z",
-      "lastSeenAt": "2026-12-09T16:19:56.380Z",
-      "firstSeen": "2026-12-09T16:19:56.380Z",
-      "lastSeen": "2026-12-09T16:19:56.380Z",
+      "lastSeenAt": "2026-12-10T09:12:31.601Z",
+      "firstSeen": "2026-12-10T09:12:31.601Z",
+      "lastSeen": "2026-12-10T09:12:31.601Z",
       "aiContext": "Displays 65\" / OLED (Ref 65\" Display Generic)",
       "ai": {
         "isTruePositive": true,
@@ -2773,7 +2773,7 @@
       "currentBid": 324.5,
       "minimumBid": 324.5,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-09T16:20:01.187Z",
+      "auctionFetchedAt": "2026-12-10T09:12:36.545Z",
       "bidIncrease": 0
     },
     "cashconverters:cc-186878975": {
@@ -2798,9 +2798,9 @@
         "src-a-power-tools"
       ],
       "firstSeenAt": "2026-11-24T04:40:31.091Z",
-      "lastSeenAt": "2026-12-09T16:19:56.380Z",
-      "firstSeen": "2026-12-09T16:19:56.380Z",
-      "lastSeen": "2026-12-09T16:19:56.380Z",
+      "lastSeenAt": "2026-12-10T09:12:31.601Z",
+      "firstSeen": "2026-12-10T09:12:31.601Z",
+      "lastSeen": "2026-12-10T09:12:31.601Z",
       "aiContext": "Cordless Power Equipment (Line Trimmer / Brushcutter, Any EGO 56V item)",
       "ai": {
         "isTruePositive": true,
@@ -2812,7 +2812,7 @@
       "currentBid": 29.5,
       "minimumBid": 29.5,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-09T16:20:27.483Z",
+      "auctionFetchedAt": "2026-12-10T09:13:03.461Z",
       "bidIncrease": 0
     },
     "cashconverters:cc-186852109": {
@@ -2836,9 +2836,9 @@
         "src-a-ecoflow"
       ],
       "firstSeenAt": "2026-11-24T04:40:31.091Z",
-      "lastSeenAt": "2026-12-09T16:19:56.380Z",
-      "firstSeen": "2026-12-09T16:19:56.380Z",
-      "lastSeen": "2026-12-09T16:19:56.380Z",
+      "lastSeenAt": "2026-12-10T09:12:31.601Z",
+      "firstSeen": "2026-12-10T09:12:31.601Z",
+      "lastSeen": "2026-12-10T09:12:31.601Z",
       "aiContext": "EcoFlow Power Stations (Any Ecoflow item (solar panel, battery, accessory))",
       "ai": {
         "isTruePositive": true,
@@ -2850,7 +2850,7 @@
       "currentBid": 130,
       "minimumBid": 130,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-09T16:21:35.607Z",
+      "auctionFetchedAt": "2026-12-10T09:14:13.942Z",
       "bidIncrease": 0
     },
     "cashconverters:cc-187382731": {
@@ -2875,9 +2875,9 @@
         "src-a-power-tools"
       ],
       "firstSeenAt": "2026-12-02T15:59:42.741Z",
-      "lastSeenAt": "2026-12-09T16:19:56.380Z",
-      "firstSeen": "2026-12-09T16:19:56.380Z",
-      "lastSeen": "2026-12-09T16:19:56.380Z",
+      "lastSeenAt": "2026-12-10T09:12:31.601Z",
+      "firstSeen": "2026-12-10T09:12:31.601Z",
+      "lastSeen": "2026-12-10T09:12:31.601Z",
       "aiContext": "Cordless Power Equipment (Arc Lithium Battery Pack, Any EGO 56V item)",
       "ai": {
         "isTruePositive": true,
@@ -2889,7 +2889,7 @@
       "currentBid": 74.5,
       "minimumBid": 74.5,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-09T16:20:38.590Z",
+      "auctionFetchedAt": "2026-12-10T09:13:14.775Z",
       "bidIncrease": 0
     },
     "cashconverters:cc-187470354": {
@@ -2913,9 +2913,9 @@
         "src-a-anker-nano"
       ],
       "firstSeenAt": "2026-12-04T16:28:56.923Z",
-      "lastSeenAt": "2026-12-09T16:19:56.380Z",
-      "firstSeen": "2026-12-09T16:19:56.380Z",
-      "lastSeen": "2026-12-09T16:19:56.380Z",
+      "lastSeenAt": "2026-12-10T09:12:31.601Z",
+      "firstSeen": "2026-12-10T09:12:31.601Z",
+      "lastSeen": "2026-12-10T09:12:31.601Z",
       "aiContext": "Anker Power (chargers / power banks) (Anker power bank)",
       "ai": {
         "isTruePositive": true,
@@ -2927,7 +2927,7 @@
       "currentBid": 64.5,
       "minimumBid": 64.5,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-09T16:20:44.138Z",
+      "auctionFetchedAt": "2026-12-10T09:13:20.416Z",
       "bidIncrease": 0
     },
     "cashconverters:cc-187470404": {
@@ -2951,9 +2951,9 @@
         "src-a-anker-nano"
       ],
       "firstSeenAt": "2026-12-04T16:28:56.923Z",
-      "lastSeenAt": "2026-12-09T16:19:56.380Z",
-      "firstSeen": "2026-12-09T16:19:56.380Z",
-      "lastSeen": "2026-12-09T16:19:56.380Z",
+      "lastSeenAt": "2026-12-10T09:12:31.601Z",
+      "firstSeen": "2026-12-10T09:12:31.601Z",
+      "lastSeen": "2026-12-10T09:12:31.601Z",
       "aiContext": "Anker Power (chargers / power banks) (Anker power bank)",
       "ai": {
         "isTruePositive": true,
@@ -2965,7 +2965,7 @@
       "currentBid": 65,
       "minimumBid": 66,
       "bidCount": 1,
-      "auctionFetchedAt": "2026-12-09T16:20:49.674Z",
+      "auctionFetchedAt": "2026-12-10T09:13:26.227Z",
       "bidIncrease": 0
     },
     "cashconverters:cc-187580224": {
@@ -2990,9 +2990,9 @@
         "src-a-power-tools"
       ],
       "firstSeenAt": "2026-12-05T16:38:43.299Z",
-      "lastSeenAt": "2026-12-09T16:19:56.380Z",
-      "firstSeen": "2026-12-09T16:19:56.380Z",
-      "lastSeen": "2026-12-09T16:19:56.380Z",
+      "lastSeenAt": "2026-12-10T09:12:31.601Z",
+      "firstSeen": "2026-12-10T09:12:31.601Z",
+      "lastSeen": "2026-12-10T09:12:31.601Z",
       "aiContext": "Cordless Power Equipment (Arc Lithium Battery Pack, Any EGO 56V item)",
       "ai": {
         "isTruePositive": true,
@@ -3004,7 +3004,7 @@
       "currentBid": 69.5,
       "minimumBid": 69.5,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-09T16:20:10.838Z",
+      "auctionFetchedAt": "2026-12-10T09:12:46.432Z",
       "bidIncrease": 0
     },
     "cashconverters:cc-187593227": {
@@ -3029,9 +3029,9 @@
         "src-a-bluetti"
       ],
       "firstSeenAt": "2026-12-06T01:33:15.097Z",
-      "lastSeenAt": "2026-12-09T16:19:56.380Z",
-      "firstSeen": "2026-12-09T16:19:56.380Z",
-      "lastSeen": "2026-12-09T16:19:56.380Z",
+      "lastSeenAt": "2026-12-10T09:12:31.601Z",
+      "firstSeen": "2026-12-10T09:12:31.601Z",
+      "lastSeen": "2026-12-10T09:12:31.601Z",
       "aiContext": "Bluetti Power Stations (Bluetti Power Station power station, Any Bluetti item (solar panel, battery, accessory))",
       "ai": {
         "isTruePositive": true,
@@ -3043,7 +3043,7 @@
       "currentBid": 279,
       "minimumBid": 279,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-09T16:21:24.515Z",
+      "auctionFetchedAt": "2026-12-10T09:14:02.610Z",
       "bidIncrease": 0
     },
     "cashconverters:cc-178912346": {
@@ -3053,7 +3053,7 @@
       "price": 99,
       "priceText": "$99.00",
       "seller": "Seller: CCOtahuhu",
-      "rawText": "Ended Auction Eufy Security Camera INDOOR CAM 2K PAN & TILT Seller: CCOtahuhu Eufy Security Camera INDOOR CAM 2K PAN & TILT (178912346) $50.50 Quick Bid $50.50 remaining Sold $49.50 $49.50 1 Bid(s) View Details Eufy Security Camera INDOOR CAM 2K PAN & TILT Model: T8410C24 With: Used in box with power cord Stock Needed! Bring your unwanted quality items for instant cash!! Valid ID is required Store Contact Phone: (09) 973 4265 Address: 225 Great South Road Otahuhu 1062 Products must be paid within five days when auction is closed Online payments only - we are not accepting in-store payments ID is required upon collecting goods in-store For more information contact our stores and get in touch with one of our friendly staff",
+      "rawText": "Ended Auction Eufy Security Camera INDOOR CAM 2K PAN & TILT Seller: CCOtahuhu Eufy Security Camera INDOOR CAM 2K PAN & TILT (178912346) $49.50 Quick Bid $49.50 remaining Sold $49.50 $49.50 0 Bid(s) View Details Eufy Security Camera INDOOR CAM 2K PAN & TILT Model: T8410C24 With: Used in box with power cord Stock Needed! Bring your unwanted quality items for instant cash!! Valid ID is required Store Contact Phone: (09) 973 4265 Address: 225 Great South Road Otahuhu 1062 Products must be paid within five days when auction is closed Online payments only - we are not accepting in-store payments ID is required upon collecting goods in-store For more information contact our stores and get in touch with one of our friendly staff",
       "key": "cashconverters:cc-178912346",
       "status": "active",
       "siteId": "cashconverters",
@@ -3068,9 +3068,9 @@
         "src-a-eufy"
       ],
       "firstSeenAt": "2026-12-07T01:47:34.261Z",
-      "lastSeenAt": "2026-12-09T16:19:56.380Z",
-      "firstSeen": "2026-12-09T16:19:56.380Z",
-      "lastSeen": "2026-12-09T16:19:56.380Z",
+      "lastSeenAt": "2026-12-10T09:12:31.601Z",
+      "firstSeen": "2026-12-10T09:12:31.601Z",
+      "lastSeen": "2026-12-10T09:12:31.601Z",
       "aiContext": "eufy (eufy camera, Any eufy item)",
       "ai": {
         "isTruePositive": true,
@@ -3080,10 +3080,9 @@
       },
       "buyNowPrice": 99,
       "currentBid": 49.5,
-      "minimumBid": 50.5,
-      "bidCount": 1,
-      "auctionFetchedAt": "2026-12-09T16:21:40.411Z",
-      "bidIncrease": 0
+      "minimumBid": 49.5,
+      "bidCount": 0,
+      "auctionFetchedAt": "2026-12-10T09:14:56.438Z"
     },
     "cashconverters:cc-186590159": {
       "id": "cc-186590159",
@@ -3108,9 +3107,9 @@
         "src-a-eufy"
       ],
       "firstSeenAt": "2026-12-07T01:47:34.261Z",
-      "lastSeenAt": "2026-12-09T16:19:56.380Z",
-      "firstSeen": "2026-12-09T16:19:56.380Z",
-      "lastSeen": "2026-12-09T16:19:56.380Z",
+      "lastSeenAt": "2026-12-10T09:12:31.601Z",
+      "firstSeen": "2026-12-10T09:12:31.601Z",
+      "lastSeen": "2026-12-10T09:12:31.601Z",
       "aiContext": "eufy (eufy doorbell, eufy HomeBase, Any eufy item)",
       "ai": {
         "isTruePositive": true,
@@ -3122,7 +3121,7 @@
       "currentBid": 199,
       "minimumBid": 199,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-09T16:21:45.971Z",
+      "auctionFetchedAt": "2026-12-10T09:15:06.205Z",
       "bidIncrease": 0
     },
     "cashconverters:cc-187444794": {
@@ -3132,7 +3131,7 @@
       "price": 349,
       "priceText": "$349.00",
       "seller": "Seller: CCMountRoskill",
-      "rawText": "Ended Auction Eufy Security Camera S3 PRO CAMERA ADD ON Seller: CCMountRoskill Eufy Security Camera S3 PRO CAMERA ADD ON (187444794) $210.00 Quick Bid $210.00 remaining Sold $205.00 $205.00 3 Bid(s) View Details Eufy Security Camera Model - S3 PRO CAMERA ADD ON",
+      "rawText": "Ended Auction Eufy Security Camera S3 PRO CAMERA ADD ON Seller: CCMountRoskill Eufy Security Camera S3 PRO CAMERA ADD ON (187444794) $174.50 Quick Bid $174.50 remaining Sold $174.50 $174.50 0 Bid(s) View Details Eufy Security Camera Model - S3 PRO CAMERA ADD ON",
       "key": "cashconverters:cc-187444794",
       "status": "active",
       "siteId": "cashconverters",
@@ -3147,9 +3146,9 @@
         "src-a-eufy"
       ],
       "firstSeenAt": "2026-12-07T01:47:34.261Z",
-      "lastSeenAt": "2026-12-09T16:19:56.380Z",
-      "firstSeen": "2026-12-09T16:19:56.380Z",
-      "lastSeen": "2026-12-09T16:19:56.380Z",
+      "lastSeenAt": "2026-12-10T09:12:31.601Z",
+      "firstSeen": "2026-12-10T09:12:31.601Z",
+      "lastSeen": "2026-12-10T09:12:31.601Z",
       "aiContext": "eufy (eufy camera, Any eufy item)",
       "ai": {
         "isTruePositive": true,
@@ -3158,11 +3157,10 @@
         "reason": "The EufyCam S3 Pro is Eufy's flagship 4K camera retailing over $400 NZD new, making $210 an excellent price for an add-on unit."
       },
       "buyNowPrice": 349,
-      "currentBid": 205,
-      "minimumBid": 210,
-      "bidCount": 3,
-      "auctionFetchedAt": "2026-12-09T16:21:51.527Z",
-      "bidIncrease": 0
+      "currentBid": 174.5,
+      "minimumBid": 174.5,
+      "bidCount": 0,
+      "auctionFetchedAt": "2026-12-10T09:14:48.097Z"
     },
     "cashconverters:cc-179162677": {
       "id": "cc-179162677",
@@ -3187,9 +3185,9 @@
         "src-a-eufy"
       ],
       "firstSeenAt": "2026-12-07T01:47:34.261Z",
-      "lastSeenAt": "2026-12-09T16:19:56.380Z",
-      "firstSeen": "2026-12-09T16:19:56.380Z",
-      "lastSeen": "2026-12-09T16:19:56.380Z",
+      "lastSeenAt": "2026-12-10T09:12:31.601Z",
+      "firstSeen": "2026-12-10T09:12:31.601Z",
+      "lastSeen": "2026-12-10T09:12:31.601Z",
       "aiContext": "eufy (eufy camera, eufy HomeBase, Any eufy item)",
       "ai": {
         "isTruePositive": true,
@@ -3201,7 +3199,7 @@
       "currentBid": 449.1,
       "minimumBid": 454.1,
       "bidCount": 3,
-      "auctionFetchedAt": "2026-12-09T16:21:57.107Z",
+      "auctionFetchedAt": "2026-12-10T09:14:18.839Z",
       "bidIncrease": 0
     },
     "cashconverters:cc-185716964": {
@@ -3307,9 +3305,9 @@
         "src-a-eufy"
       ],
       "firstSeenAt": "2026-12-07T01:47:34.261Z",
-      "lastSeenAt": "2026-12-09T16:19:56.380Z",
-      "firstSeen": "2026-12-09T16:19:56.380Z",
-      "lastSeen": "2026-12-09T16:19:56.380Z",
+      "lastSeenAt": "2026-12-10T09:12:31.601Z",
+      "firstSeen": "2026-12-10T09:12:31.601Z",
+      "lastSeen": "2026-12-10T09:12:31.601Z",
       "aiContext": "eufy (eufy camera, eufy HomeBase, Any eufy item)",
       "ai": {
         "isTruePositive": true,
@@ -3321,7 +3319,7 @@
       "currentBid": 546.2,
       "minimumBid": 546.2,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-09T16:22:02.643Z",
+      "auctionFetchedAt": "2026-12-10T09:14:24.659Z",
       "bidIncrease": 0
     },
     "cashconverters:cc-186880948": {
@@ -3345,9 +3343,9 @@
         "src-a-eufy"
       ],
       "firstSeenAt": "2026-12-07T01:47:34.261Z",
-      "lastSeenAt": "2026-12-09T16:19:56.380Z",
-      "firstSeen": "2026-12-09T16:19:56.380Z",
-      "lastSeen": "2026-12-09T16:19:56.380Z",
+      "lastSeenAt": "2026-12-10T09:12:31.601Z",
+      "firstSeen": "2026-12-10T09:12:31.601Z",
+      "lastSeen": "2026-12-10T09:12:31.601Z",
       "aiContext": "eufy (Any eufy item)",
       "ai": {
         "isTruePositive": true,
@@ -3359,7 +3357,7 @@
       "currentBid": 49.5,
       "minimumBid": 49.5,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-09T16:22:08.222Z",
+      "auctionFetchedAt": "2026-12-10T09:14:30.285Z",
       "bidIncrease": 0
     },
     "dollardealers:dd-3668023": {
@@ -3386,9 +3384,9 @@
         "src-b-eufy"
       ],
       "firstSeenAt": "2026-12-07T01:47:34.261Z",
-      "lastSeenAt": "2026-12-09T16:19:56.380Z",
-      "firstSeen": "2026-12-09T16:19:56.380Z",
-      "lastSeen": "2026-12-09T16:19:56.380Z",
+      "lastSeenAt": "2026-12-10T09:12:31.601Z",
+      "firstSeen": "2026-12-10T09:12:31.601Z",
+      "lastSeen": "2026-12-10T09:12:31.601Z",
       "aiContext": "eufy (eufy doorbell, eufy camera, Any eufy item)",
       "ai": {
         "isTruePositive": true,
@@ -3407,7 +3405,7 @@
       "rawText": "Household Appliances EUFY E8530TY1 SECURITY CAMERA SET $229.00 incl. GST The Eufy S330 is a smart video door lock that combines a 2K security camera, video doorbell and fingerprint access. It provides convenient keyless entry, real-time monitoring and enhanced home security through smartphone connectivity. THIS ITEM COMES WITH A 30 DAY DOLLAR DEALERS STORE WARRANTY (OR EXTENDED WARRANTY, WHERE APPLICABLE) THIS IS IN ADDITION TO YOUR RIGHTS UNDER THE CONSUMER GUARANTEES ACT. 120 DAY PURCHASE PLAN CAN BE PURCHASED AT AN ADDITIONAL COST FOR EXTRA COVER AND PEACE OF MIND. THIS ITEM IS AVAILABLE FOR VIEWING AT NEW LYNN DOLLAR DEALERS, LOCATED AT 30 DELTA AVENUE. WE ARE OPEN 7 DAYS A WEEK FROM 9AM – 5PM. STOCK NUMBER: 385642",
       "modelNumber": "385642",
       "key": "dollardealers:dd-3667988",
-      "status": "active",
+      "status": "removed",
       "siteId": "dollardealers",
       "sourceListingId": "dd-3667988",
       "canonicalUrl": "https://dollardealers.co.nz/product/eufy-e8530ty1-security-camera-set/",
@@ -3438,7 +3436,7 @@
       "priceText": "$349.00 incl. GST",
       "price": 349,
       "imageUrl": "https://i3.wp.com/pawnitstockimages.s3-ap-southeast-2.amazonaws.com/dollarprod/02efed6c-c5e5-4215-9ad1-03edf0877ec4.jpeg?resize=247&w=247",
-      "rawText": "Electronics and gaming EUFY SECURITY CAMERA S330 $349.00 incl. GST The Eufy Security Camera S330 delivers sharp 4K Ultra HD video quality to help keep your home and property secure. Its integrated solar panel helps keep the rechargeable battery powered with minimal maintenance. AI-powered detection can recognise people, vehicles and pets, providing smarter motion alerts. It features colour night vision, two-way audio and a built-in spotlight for added security day and night. Its weather-resistant design, local storage and wireless connectivity make it an excellent choice for reliable outdoor home surveillance. This item comes with a 30-day Dollar Dealers store warranty with an optional 120 day purchase protection plan that can be purchased for an additional 10% of the price for extra cover and piece of mind (minimum $5 and to a maximum of $50) This is in addition to your rights under the Consumer Guarantees Act. Stock no 387791",
+      "rawText": "Electronics EUFY SECURITY CAMERA S330 $349.00 incl. GST The Eufy Security Camera S330 delivers sharp 4K Ultra HD video quality to help keep your home and property secure. Its integrated solar panel helps keep the rechargeable battery powered with minimal maintenance. AI-powered detection can recognise people, vehicles and pets, providing smarter motion alerts. It features colour night vision, two-way audio and a built-in spotlight for added security day and night. Its weather-resistant design, local storage and wireless connectivity make it an excellent choice for reliable outdoor home surveillance. This item comes with a 30-day Dollar Dealers store warranty with an optional 120 day purchase protection plan that can be purchased for an additional 10% of the price for extra cover and piece of mind (minimum $5 and to a maximum of $50) This is in addition to your rights under the Consumer Guarantees Act. Stock no 387791",
       "modelNumber": "387791",
       "key": "dollardealers:dd-3665328",
       "status": "active",
@@ -3454,9 +3452,9 @@
         "src-b-eufy"
       ],
       "firstSeenAt": "2026-12-07T01:47:34.261Z",
-      "lastSeenAt": "2026-12-09T16:19:56.380Z",
-      "firstSeen": "2026-12-09T16:19:56.380Z",
-      "lastSeen": "2026-12-09T16:19:56.380Z",
+      "lastSeenAt": "2026-12-10T09:12:31.601Z",
+      "firstSeen": "2026-12-10T09:12:31.601Z",
+      "lastSeen": "2026-12-10T09:12:31.601Z",
       "aiContext": "eufy (eufy camera, Any eufy item)",
       "ai": {
         "isTruePositive": true,
@@ -3472,7 +3470,7 @@
       "priceText": "$399.00 incl. GST",
       "price": 399,
       "imageUrl": "https://i3.wp.com/pawnitstockimages.s3-ap-southeast-2.amazonaws.com/dollarprod/728ce057-01c2-4e37-af8d-fb71d9440abc.jpeg?resize=247&w=247",
-      "rawText": "Electronics and gaming EUFY CAMERA 2K RESOLUTION CAM2C PRO3 $399.00 incl. GST The Eufy Camera 2K Resolution CAM2C Pro 3 delivers clear, detailed video surveillance to help keep your home secure. Featuring 2K resolution, it captures sharp footage and allows you to monitor your surroundings with greater clarity. Ideal for home security, this camera offers convenient everyday monitoring and added peace of mind. This item comes with a 30 day warranty.120 day purchase protection plan is available for purchase on this item. SKU-384092",
+      "rawText": "Electronics EUFY CAMERA 2K RESOLUTION CAM2C PRO3 $399.00 incl. GST The Eufy Camera 2K Resolution CAM2C Pro 3 delivers clear, detailed video surveillance to help keep your home secure. Featuring 2K resolution, it captures sharp footage and allows you to monitor your surroundings with greater clarity. Ideal for home security, this camera offers convenient everyday monitoring and added peace of mind. This item comes with a 30 day warranty.120 day purchase protection plan is available for purchase on this item. SKU-384092",
       "modelNumber": "384092",
       "key": "dollardealers:dd-3657098",
       "status": "active",
@@ -3488,9 +3486,9 @@
         "src-b-eufy"
       ],
       "firstSeenAt": "2026-12-07T01:47:34.261Z",
-      "lastSeenAt": "2026-12-09T16:19:56.380Z",
-      "firstSeen": "2026-12-09T16:19:56.380Z",
-      "lastSeen": "2026-12-09T16:19:56.380Z",
+      "lastSeenAt": "2026-12-10T09:12:31.601Z",
+      "firstSeen": "2026-12-10T09:12:31.601Z",
+      "lastSeen": "2026-12-10T09:12:31.601Z",
       "aiContext": "eufy (eufy camera, Any eufy item)",
       "ai": {
         "isTruePositive": true,
@@ -3522,9 +3520,9 @@
         "src-b-eufy"
       ],
       "firstSeenAt": "2026-12-07T01:47:34.261Z",
-      "lastSeenAt": "2026-12-09T16:19:56.380Z",
-      "firstSeen": "2026-12-09T16:19:56.380Z",
-      "lastSeen": "2026-12-09T16:19:56.380Z",
+      "lastSeenAt": "2026-12-10T09:12:31.601Z",
+      "firstSeen": "2026-12-10T09:12:31.601Z",
+      "lastSeen": "2026-12-10T09:12:31.601Z",
       "aiContext": "eufy (eufy camera, Any eufy item)",
       "ai": {
         "isTruePositive": true,
@@ -3580,7 +3578,7 @@
       "currentBid": 134.5,
       "minimumBid": 134.5,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-09T16:20:16.391Z",
+      "auctionFetchedAt": "2026-12-10T09:12:52.130Z",
       "key": "cashconverters:cc-187662099",
       "status": "active",
       "siteId": "cashconverters",
@@ -3595,9 +3593,9 @@
         "src-a-power-tools"
       ],
       "firstSeenAt": "2026-12-07T10:00:49.565Z",
-      "lastSeenAt": "2026-12-09T16:19:56.380Z",
-      "firstSeen": "2026-12-09T16:19:56.380Z",
-      "lastSeen": "2026-12-09T16:19:56.380Z",
+      "lastSeenAt": "2026-12-10T09:12:31.601Z",
+      "firstSeen": "2026-12-10T09:12:31.601Z",
+      "lastSeen": "2026-12-10T09:12:31.601Z",
       "aiContext": "Cordless Power Equipment (Power Equipment Bare Tool, Any EGO 56V item)",
       "bidIncrease": 0,
       "ai": {
@@ -3620,7 +3618,7 @@
       "currentBid": 49.5,
       "minimumBid": 49.5,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-09T16:20:55.207Z",
+      "auctionFetchedAt": "2026-12-10T09:13:32.073Z",
       "key": "cashconverters:cc-187656313",
       "status": "active",
       "siteId": "cashconverters",
@@ -3634,9 +3632,9 @@
         "src-a-anker-nano"
       ],
       "firstSeenAt": "2026-12-07T10:00:49.565Z",
-      "lastSeenAt": "2026-12-09T16:19:56.380Z",
-      "firstSeen": "2026-12-09T16:19:56.380Z",
-      "lastSeen": "2026-12-09T16:19:56.380Z",
+      "lastSeenAt": "2026-12-10T09:12:31.601Z",
+      "firstSeen": "2026-12-10T09:12:31.601Z",
+      "lastSeen": "2026-12-10T09:12:31.601Z",
       "aiContext": "Anker Power (chargers / power banks) (Anker power bank)",
       "bidIncrease": 0,
       "ai": {
@@ -3687,7 +3685,7 @@
       "currentBid": 112.5,
       "minimumBid": 112.5,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-09T16:22:13.045Z",
+      "auctionFetchedAt": "2026-12-10T09:14:35.183Z",
       "key": "cashconverters:cc-187664875",
       "status": "active",
       "siteId": "cashconverters",
@@ -3703,9 +3701,9 @@
         "src-a-eufy"
       ],
       "firstSeenAt": "2026-12-08T06:59:37.909Z",
-      "lastSeenAt": "2026-12-09T16:19:56.380Z",
-      "firstSeen": "2026-12-09T16:19:56.380Z",
-      "lastSeen": "2026-12-09T16:19:56.380Z",
+      "lastSeenAt": "2026-12-10T09:12:31.601Z",
+      "firstSeen": "2026-12-10T09:12:31.601Z",
+      "lastSeen": "2026-12-10T09:12:31.601Z",
       "aiContext": "eufy (eufy camera, EufyCam, Any eufy item)",
       "ai": {
         "isTruePositive": true,
@@ -3728,7 +3726,7 @@
       "currentBid": 112.5,
       "minimumBid": 112.5,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-09T16:22:18.592Z",
+      "auctionFetchedAt": "2026-12-10T09:14:41.182Z",
       "key": "cashconverters:cc-187664926",
       "status": "active",
       "siteId": "cashconverters",
@@ -3744,9 +3742,9 @@
         "src-a-eufy"
       ],
       "firstSeenAt": "2026-12-08T06:59:37.909Z",
-      "lastSeenAt": "2026-12-09T16:19:56.380Z",
-      "firstSeen": "2026-12-09T16:19:56.380Z",
-      "lastSeen": "2026-12-09T16:19:56.380Z",
+      "lastSeenAt": "2026-12-10T09:12:31.601Z",
+      "firstSeen": "2026-12-10T09:12:31.601Z",
+      "lastSeen": "2026-12-10T09:12:31.601Z",
       "aiContext": "eufy (eufy camera, EufyCam, Any eufy item)",
       "ai": {
         "isTruePositive": true,
