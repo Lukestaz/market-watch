@@ -104,11 +104,6 @@ Total raw listings collected: 85
 [Details] Enriching high item: EUFY CAMERA 2K RESOLUTION CAM2C PRO3
 [Details] Enriching high item: EUFY SECURITY CAMERA E40
 Candidate listings passing keyword rules: 33
-[AI Evaluator] Available flash models: gemini-flash-latest, gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash
-[AI Evaluator] Gemini (gemini-flash-latest) HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
 [AI] "Lg Tv - 65 Inch 4K Uhd Smart Led 65UP7550PVG" -> Great Deal (score: 8/10, valid: true)
 [AI] "Lg Tv 65 INCH SMART 65UA7350PSB" -> Great Deal (score: 8/10, valid: true)
 [AI] "Ego Battery 2.5AH 56V 2023 BA1400T" -> Steal (score: 9/10, valid: true)
@@ -144,7 +139,5 @@ Candidate listings passing keyword rules: 33
 [AI] "EUFY SECURITY CAMERA E40" -> Overpriced (score: 4/10, valid: true)
 Listings verified after AI assessment: 33
 Listing events detected: 33
-Sending email alert for 1 event(s) to [REDACTED_EMAIL]...
-Email alert sent successfully.
 [UI] Generated index.html and feed.json in ./dist
 Market Watch run complete.
