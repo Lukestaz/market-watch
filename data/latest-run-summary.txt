@@ -1,3 +1,5 @@
+[CashConverters] Found 2 listings for /Browse?FullTextQuery=EcoFlow&StatusFilter=active_only
+Executing search: Source B - EcoFlow Power Stations (dollardealers)
 [DollarDealers] Fetching: https://dollardealers.co.nz/?s=ecoflow&post_type=product
 [DollarDealers] Found 0 listings for /?s=ecoflow&post_type=product
 Executing search: Source A - FIMI Drones (all models) (cashconverters)
@@ -20,7 +22,7 @@ Executing search: Source B - XMR/C Drones (alternate spelling) (dollardealers)
 [DollarDealers] Found 0 listings for /?s=xmr%2Fc&post_type=product
 Executing search: Source A - eufy (cashconverters)
 [CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=eufy&StatusFilter=active_only
-[CashConverters] Found 9 listings for /Browse?FullTextQuery=eufy&StatusFilter=active_only
+[CashConverters] Found 8 listings for /Browse?FullTextQuery=eufy&StatusFilter=active_only
 Executing search: Source B - eufy (dollardealers)
 [DollarDealers] Fetching: https://dollardealers.co.nz/?s=eufy&post_type=product
 [DollarDealers] Found 8 listings for /?s=eufy&post_type=product
@@ -30,7 +32,7 @@ Executing search: Source A - Schlage (cashconverters)
 Executing search: Source B - Schlage (dollardealers)
 [DollarDealers] Fetching: https://dollardealers.co.nz/?s=schlage&post_type=product
 [DollarDealers] Found 0 listings for /?s=schlage&post_type=product
-Total raw listings collected: 85
+Total raw listings collected: 83
 [Details] Enriching high item: Ego 5Ah Rechargeable Battery 56V BA2800T
 [Details] Enriching high item: Ego 56V Cordless Line Trimmer ST1400E- ST
 [Details] Enriching high item: Ego Tool Battery - 56V 4.0Ah BA2240E**Faulty - Parts Only**
@@ -52,14 +54,13 @@ Total raw listings collected: 85
 [Details] Enriching high item: Eufy 2K Doorbell Battery + Homebase 2 *Used* E8123C12
 [Details] Enriching high item: Eufy Security Camera EUFYCAM C35 T8110
 [Details] Enriching high item: Eufy Security Camera EUFYCAM C35 T8110
-[Details] Enriching high item: Eufy Security Camera EUFY CAM 2C T8113V
 [Details] Enriching high item: Eufy Security Camera EUFYCAM 2C T8113V
 [Details] Enriching high item: Eufy Security Camera INDOOR CAM 2K PAN & TILT
 [Details] Enriching high item: EUFY T8210C DOORBELL CAMERA
 [Details] Enriching high item: EUFY SECURITY CAMERA S330
 [Details] Enriching high item: EUFY CAMERA 2K RESOLUTION CAM2C PRO3
 [Details] Enriching high item: EUFY SECURITY CAMERA E40
-Candidate listings passing keyword rules: 34
+Candidate listings passing keyword rules: 33
 [AI] "Lg Tv - 65 Inch 4K Uhd Smart Led 65UP7550PVG" -> Great Deal (score: 8/10, valid: true)
 [AI] "Lg Tv 65 INCH SMART 65UA7350PSB" -> Great Deal (score: 8/10, valid: true)
 [AI] "Ego 5Ah Rechargeable Battery 56V BA2800T" -> Great Deal (score: 8/10, valid: true)
@@ -87,14 +88,13 @@ Candidate listings passing keyword rules: 34
 [AI] "Eufy 2K Doorbell Battery + Homebase 2 *Used* E8123C12" -> Fair Price (score: 6/10, valid: true)
 [AI] "Eufy Security Camera EUFYCAM C35 T8110" -> Fair Price (score: 5/10, valid: true)
 [AI] "Eufy Security Camera EUFYCAM C35 T8110" -> Fair Price (score: 5/10, valid: true)
-[AI] "Eufy Security Camera EUFY CAM 2C T8113V" -> Great Deal (score: 7/10, valid: true)
 [AI] "Eufy Security Camera EUFYCAM 2C T8113V" -> Fair Price (score: 6/10, valid: true)
 [AI] "Eufy Security Camera INDOOR CAM 2K PAN & TILT" -> Overpriced (score: 3/10, valid: true)
 [AI] "EUFY T8210C DOORBELL CAMERA" -> Overpriced (score: 4/10, valid: true)
 [AI] "EUFY SECURITY CAMERA S330" -> Great Deal (score: 7/10, valid: true)
 [AI] "EUFY CAMERA 2K RESOLUTION CAM2C PRO3" -> Overpriced (score: 3/10, valid: true)
 [AI] "EUFY SECURITY CAMERA E40" -> Overpriced (score: 4/10, valid: true)
-Listings verified after AI assessment: 34
-Listing events detected: 34
+Listings verified after AI assessment: 33
+Listing events detected: 33
 [UI] Generated index.html and feed.json in ./dist
 Market Watch run complete.
