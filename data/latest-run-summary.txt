@@ -1,3 +1,6 @@
+[DollarDealers] Fetching: https://dollardealers.co.nz/?s=ecoflow&post_type=product
+[DollarDealers] Found 0 listings for /?s=ecoflow&post_type=product
+Executing search: Source A - FIMI Drones (all models) (cashconverters)
 [CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=FIMI&StatusFilter=active_only
 [CashConverters] Found 0 listings for /Browse?FullTextQuery=FIMI&StatusFilter=active_only
 Executing search: Source B - FIMI Drones (all models) (dollardealers)
@@ -57,7 +60,6 @@ Total raw listings collected: 85
 [Details] Enriching high item: EUFY CAMERA 2K RESOLUTION CAM2C PRO3
 [Details] Enriching high item: EUFY SECURITY CAMERA E40
 Candidate listings passing keyword rules: 34
-[AI Evaluator] Available flash models: gemini-flash-latest, gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash
 [AI] "Lg Tv - 65 Inch 4K Uhd Smart Led 65UP7550PVG" -> Great Deal (score: 8/10, valid: true)
 [AI] "Lg Tv 65 INCH SMART 65UA7350PSB" -> Great Deal (score: 8/10, valid: true)
 [AI] "Ego 5Ah Rechargeable Battery 56V BA2800T" -> Great Deal (score: 8/10, valid: true)
@@ -94,7 +96,5 @@ Candidate listings passing keyword rules: 34
 [AI] "EUFY SECURITY CAMERA E40" -> Overpriced (score: 4/10, valid: true)
 Listings verified after AI assessment: 34
 Listing events detected: 34
-Sending email alert for 4 event(s) to [REDACTED_EMAIL]...
-Email alert sent successfully.
 [UI] Generated index.html and feed.json in ./dist
 Market Watch run complete.
