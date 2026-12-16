@@ -1,18 +1,15 @@
 {
-  "status": "failed",
-  "failedSteps": [
-    "pipeline",
-    "pagesOutput"
-  ],
+  "status": "success",
+  "failedSteps": [],
   "steps": {
     "setup": "success",
     "install": "success",
     "typecheck": "success",
-    "pipeline": "cancelled",
-    "pagesOutput": "skipped"
+    "pipeline": "success",
+    "pagesOutput": "success"
   },
-  "commit": "694c29b6bb0fe1d9e755e9d9e82a298ccc7ed0ad",
-  "runUrl": "https://github.com/Lukestaz/market-watch/actions/runs/49667988684",
-  "finishedAt": "2026-12-15T23:13:42.511Z",
-  "summary": "Executing search: Source B - Cordless Power Equipment (dollardealers)\n[DollarDealers] Fetching: https://dollardealers.co.nz/?s=ego+56v&post_type=product\n[DollarDealers] Found 16 listings for /?s=ego+56v&post_type=product\nExecuting search: Source B - Tough Cameras (TG-6 / TG-7) (dollardealers)\n[DollarDealers] Fetching: https://dollardealers.co.nz/?s=olympus+tough&post_type=product\n[DollarDealers] HTTP 504 for https://dollardealers.co.nz/?s=olympus+tough&post_type=product\n[src-b-tough-cameras] Scrape error: HTTP 504\nExecuting search: Source B - Anker Power (chargers / power banks) (dollardealers)\n[DollarDealers] Fetching: https://dollardealers.co.nz/?s=anker&post_type=product\n[DollarDealers] Found 6 listings for /?s=anker&post_type=product\nExecuting search: Source B - Baseus Power (chargers / power banks) (dollardealers)\n[DollarDealers] Fetching: https://dollardealers.co.nz/?s=baseus&post_type=product\n[DollarDealers] HTTP 504 for https://dollardealers.co.nz/?s=baseus&post_type=product\n[src-b-baseus-blade] Scrape error: HTTP 504\nExecuting search: Source A - Bluetti Power Stations (cashconverters)\n[CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=Bluetti&StatusFilter=active_only\n[CashConverters] Found 2 listings for /Browse?FullTextQuery=Bluetti&StatusFilter=active_only\nExecuting search: Source B - Bluetti Power Stations (dollardealers)\n[DollarDealers] Fetching: https://dollardealers.co.nz/?s=bluetti&post_type=product\n"
+  "commit": "d7f27c0e68342e2e3e174e66bed51e992055be49",
+  "runUrl": "https://github.com/Lukestaz/market-watch/actions/runs/49763666644",
+  "finishedAt": "2026-12-16T09:28:46.227Z",
+  "summary": "[AI] \"Baseus 20,800mAh Portable Power Bank\" -> Fair Price (score: 6/10, valid: true)\n[AI] \"Bluetti Portable Power Station AC180P\" -> Steal (score: 9/10, valid: true)\n[AI] \"Bluetti Portable Power Station 300W\" -> Fair Price (score: 6/10, valid: true)\n[AI] \"Ecoflow Inverter 245WH EFR705\" -> Great Deal (score: 8/10, valid: true)\n[AI] \"Eufy Security Camera S3 PRO CAMERA ADD ON\" -> Great Deal (score: 8/10, valid: true)\n[AI] \"Eufy 2K Doorbell Battery + Homebase 2 *Used* E8123C12\" -> Fair Price (score: 6/10, valid: true)\n[AI] \"Eufy Security Camera EUFYCAM C35 T8110\" -> Fair Price (score: 5/10, valid: true)\n[AI] \"Eufy Security Camera EUFYCAM C35 T8110\" -> Fair Price (score: 5/10, valid: true)\n[AI] \"Eufy Security Camera EUFYCAM 2C T8113V\" -> Fair Price (score: 6/10, valid: true)\n[AI] \"Eufy Security Camera INDOOR CAM 2K PAN & TILT\" -> Overpriced (score: 3/10, valid: true)\n[AI] \"Eufy Smart Home Security Hub\" -> Great Deal (score: 8/10, valid: true)\n[AI] \"EUFY T8210C DOORBELL CAMERA\" -> Overpriced (score: 4/10, valid: true)\n[AI] \"EUFY SECURITY CAMERA S330\" -> Great Deal (score: 7/10, valid: true)\n[AI] \"EUFY CAMERA 2K RESOLUTION CAM2C PRO3\" -> Overpriced (score: 3/10, valid: true)\n[AI] \"EUFY SECURITY CAMERA E40\" -> Overpriced (score: 4/10, valid: true)\nListings verified after AI assessment: 32\nListing events detected: 32\n[UI] Generated index.html and feed.json in ./dist\nMarket Watch run complete.\n"
 }
