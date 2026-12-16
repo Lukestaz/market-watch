@@ -1,6 +1,7 @@
 [
   {"id":"src-a-eufy","site":"cashconverters","label":"Source A - eufy","path":"/Browse?FullTextQuery=eufy&StatusFilter=active_only","enabled":true,"rules":[
     {"id":"rule-a-high-eufy-lock","label":"eufy lock","priority":"high","includeKeywords":["eufy*","lock"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]},
+    {"id":"rule-a-high-eufy-familock","label":"eufy FamiLock","priority":"high","includeKeywords":["eufy*","familock*"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]},
     {"id":"rule-a-high-eufy-doorbell","label":"eufy doorbell","priority":"high","includeKeywords":["eufy*","doorbell"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]},
     {"id":"rule-a-high-eufy-camera","label":"eufy camera","priority":"high","includeKeywords":["eufy*","camera"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]},
     {"id":"rule-a-high-eufycam","label":"EufyCam","priority":"high","includeKeywords":["eufycam*"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]},
@@ -10,12 +11,35 @@
   ]},
   {"id":"src-b-eufy","site":"dollardealers","label":"Source B - eufy","path":"/?s=eufy&post_type=product","enabled":true,"rules":[
     {"id":"rule-b-high-eufy-lock","label":"eufy lock","priority":"high","includeKeywords":["eufy*","lock"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]},
+    {"id":"rule-b-high-eufy-familock","label":"eufy FamiLock","priority":"high","includeKeywords":["eufy*","familock*"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]},
     {"id":"rule-b-high-eufy-doorbell","label":"eufy doorbell","priority":"high","includeKeywords":["eufy*","doorbell"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]},
     {"id":"rule-b-high-eufy-camera","label":"eufy camera","priority":"high","includeKeywords":["eufy*","camera"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]},
     {"id":"rule-b-high-eufycam","label":"EufyCam","priority":"high","includeKeywords":["eufycam*"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]},
     {"id":"rule-b-high-eufy-robovac","label":"eufy RoboVac","priority":"high","includeKeywords":["eufy*","robovac*"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]},
     {"id":"rule-b-high-eufy-homebase","label":"eufy HomeBase","priority":"high","includeKeywords":["eufy*","homebase*"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]},
     {"id":"rule-b-normal-eufy","label":"Any eufy item","priority":"normal","includeKeywords":["eufy*"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]}
+  ]},
+  {"id":"src-a-familock","site":"cashconverters","label":"Source A - FamiLock","path":"/Browse?FullTextQuery=familock&StatusFilter=active_only","enabled":true,"rules":[
+    {"id":"rule-a-high-familock","label":"FamiLock","priority":"high","includeKeywords":["familock*"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]}
+  ]},
+  {"id":"src-b-familock","site":"dollardealers","label":"Source B - FamiLock","path":"/?s=familock&post_type=product","enabled":true,"rules":[
+    {"id":"rule-b-high-familock","label":"FamiLock","priority":"high","includeKeywords":["familock*"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]}
+  ]},
+  {"id":"src-a-smartlock","site":"cashconverters","label":"Source A - Smart lock","path":"/Browse?FullTextQuery=smart%20lock&StatusFilter=active_only","enabled":true,"rules":[
+    {"id":"rule-a-high-lock-familock","label":"FamiLock","priority":"high","includeKeywords":["familock*"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]},
+    {"id":"rule-a-high-lock-s330","label":"eufy S330","priority":"high","includeKeywords":["s330"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]},
+    {"id":"rule-a-high-lock-e330","label":"eufy E330","priority":"high","includeKeywords":["e330"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]},
+    {"id":"rule-a-high-lock-e8530ty1","label":"eufy E8530TY1","priority":"high","includeKeywords":["e8530ty1"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]},
+    {"id":"rule-a-high-lock-t8531","label":"eufy T8531","priority":"high","includeKeywords":["t8531*"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]},
+    {"id":"rule-a-normal-smartlock","label":"Smart lock","priority":"normal","includeKeywords":["smart lock"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]}
+  ]},
+  {"id":"src-b-smartlock","site":"dollardealers","label":"Source B - Smart lock","path":"/?s=smart+lock&post_type=product","enabled":true,"rules":[
+    {"id":"rule-b-high-lock-familock","label":"FamiLock","priority":"high","includeKeywords":["familock*"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]},
+    {"id":"rule-b-high-lock-s330","label":"eufy S330","priority":"high","includeKeywords":["s330"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]},
+    {"id":"rule-b-high-lock-e330","label":"eufy E330","priority":"high","includeKeywords":["e330"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]},
+    {"id":"rule-b-high-lock-e8530ty1","label":"eufy E8530TY1","priority":"high","includeKeywords":["e8530ty1"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]},
+    {"id":"rule-b-high-lock-t8531","label":"eufy T8531","priority":"high","includeKeywords":["t8531*"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]},
+    {"id":"rule-b-normal-smartlock","label":"Smart lock","priority":"normal","includeKeywords":["smart lock"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]}
   ]},
   {"id":"src-a-schlage","site":"cashconverters","label":"Source A - Schlage","path":"/Browse?FullTextQuery=Schlage&StatusFilter=active_only","enabled":true,"rules":[
     {"id":"rule-a-high-schlage","label":"Any Schlage item","priority":"high","includeKeywords":["schlage"],"excludeKeywords":["case only","cable only","charger only","mount only","box only"]}
