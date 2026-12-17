@@ -5,7 +5,7 @@
 Starting Market Watch run...
 Executing search: Source A - Displays 65" / OLED (cashconverters)
 [CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=LG%20tv
-[CashConverters] Found 28 listings for /Browse?FullTextQuery=LG%20tv
+[CashConverters] Found 29 listings for /Browse?FullTextQuery=LG%20tv
 Executing search: Source A - Cordless Power Equipment (cashconverters)
 [CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=EGO%2056V
 [CashConverters] Found 6 listings for /Browse?FullTextQuery=EGO%2056V
@@ -87,12 +87,12 @@ Executing search: Source A - Schlage (cashconverters)
 Executing search: Source B - Schlage (dollardealers)
 [DollarDealers] Fetching: https://dollardealers.co.nz/?s=schlage&post_type=product
 [DollarDealers] Found 0 listings for /?s=schlage&post_type=product
-Total raw listings collected: 101
-[Details] Enriching high item: Ego Tool Battery - 56V 4.0Ah BA2240E**Faulty - Parts Only**
-[Details] Enriching high item: Ego Lithium Ion Battery**56V BA2240E
+Total raw listings collected: 102
 [Details] Enriching high item: Ego Battery 2.5AH 56V 2023 BA1400T
 [Details] Enriching high item: Ego Tool Charger POWER+ CHARGER 56V CH2100E
 [Details] Enriching high item: Ego 5Ah Rechargeable Battery 56V BA2800T
+[Details] Enriching high item: Ego Tool Battery - 56V 4.0Ah BA2240E**Faulty - Parts Only**
+[Details] Enriching high item: Ego Lithium Ion Battery**56V BA2240E
 [Details] Enriching high item: Ego 56V Cordless Line Trimmer ST1400E- ST
 [Details] Enriching high item: Anker Power Bank 25K ANKER POWER BANK
 [Details] Enriching high item: Anker Power Bank 25K POWER BANK
@@ -101,8 +101,8 @@ Total raw listings collected: 101
 [Details] Enriching high item: Baseus Powerbank **10K**
 [Details] Enriching high item: ANKER POWERBANK
 [Details] Enriching high item: Baseus 20,800mAh Portable Power Bank
-[Details] Enriching high item: Bluetti Portable Power Station AC180P
 [Details] Enriching high item: Bluetti Portable Power Station 300W
+[Details] Enriching high item: Bluetti Portable Power Station AC180P
 [Details] Enriching high item: Eufy Security Camera S3 PRO CAMERA ADD ON
 [Details] Enriching high item: Eufy 2K Doorbell Battery + Homebase 2 *Used* E8123C12
 [Details] Enriching high item: Eufy Security Camera EUFYCAM C35 T8110
@@ -114,13 +114,14 @@ Total raw listings collected: 101
 [Details] Enriching high item: EUFY CAMERA 2K RESOLUTION CAM2C PRO3
 [Details] Enriching high item: EUFY SECURITY CAMERA E40
 Candidate listings passing keyword rules: 32
+[AI Evaluator] Available flash models: gemini-flash-latest, gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash
 [AI] "Lg Tv - 65 Inch 4K Uhd Smart Led 65UP7550PVG" -> Great Deal (score: 8/10, valid: true)
 [AI] "Lg Tv 65 INCH SMART 65UA7350PSB" -> Great Deal (score: 8/10, valid: true)
-[AI] "Ego Tool Battery - 56V 4.0Ah BA2240E**Faulty - Parts Only**" -> Overpriced (score: 1/10, valid: true)
-[AI] "Ego Lithium Ion Battery**56V BA2240E" -> Steal (score: 9/10, valid: true)
 [AI] "Ego Battery 2.5AH 56V 2023 BA1400T" -> Steal (score: 9/10, valid: true)
 [AI] "Ego Tool Charger POWER+ CHARGER 56V CH2100E" -> Overpriced (score: 1/10, valid: true)
 [AI] "Ego 5Ah Rechargeable Battery 56V BA2800T" -> Great Deal (score: 8/10, valid: true)
+[AI] "Ego Tool Battery - 56V 4.0Ah BA2240E**Faulty - Parts Only**" -> Overpriced (score: 1/10, valid: true)
+[AI] "Ego Lithium Ion Battery**56V BA2240E" -> Steal (score: 9/10, valid: true)
 [AI] "Ego 56V Cordless Line Trimmer ST1400E- ST" -> Steal (score: 10/10, valid: true)
 [AI] "Anker Power Bank 25K ANKER POWER BANK" -> Great Deal (score: 8/10, valid: true)
 [AI] "Anker Power Bank 25K POWER BANK" -> Great Deal (score: 8/10, valid: true)
@@ -131,8 +132,8 @@ Candidate listings passing keyword rules: 32
 [AI] "LG TV 65" -> Fair Price (score: 5/10, valid: true)
 [AI] "ANKER POWERBANK" -> Fair Price (score: 6/10, valid: true)
 [AI] "Baseus 20,800mAh Portable Power Bank" -> Fair Price (score: 6/10, valid: true)
-[AI] "Bluetti Portable Power Station AC180P" -> Steal (score: 9/10, valid: true)
 [AI] "Bluetti Portable Power Station 300W" -> Fair Price (score: 6/10, valid: true)
+[AI] "Bluetti Portable Power Station AC180P" -> Steal (score: 9/10, valid: true)
 [AI] "Ecoflow Inverter 245WH EFR705" -> Great Deal (score: 8/10, valid: true)
 [AI] "Eufy Security Camera S3 PRO CAMERA ADD ON" -> Great Deal (score: 8/10, valid: true)
 [AI] "Eufy 2K Doorbell Battery + Homebase 2 *Used* E8123C12" -> Fair Price (score: 6/10, valid: true)
@@ -145,8 +146,10 @@ Candidate listings passing keyword rules: 32
 [AI] "EUFY SECURITY CAMERA S330" -> Great Deal (score: 7/10, valid: true)
 [AI] "EUFY CAMERA 2K RESOLUTION CAM2C PRO3" -> Overpriced (score: 3/10, valid: true)
 [AI] "EUFY SECURITY CAMERA E40" -> Overpriced (score: 4/10, valid: true)
-[AI] "Tuya Smart Lock P12/P14" -> Overpriced (score: 3/10, valid: true)
+[AI] "Tuya Smart Lock P12/P14" -> Overpriced (score: 4/10, valid: true)
 Listings verified after AI assessment: 32
 Listing events detected: 32
+Sending email alert for 1 event(s) to [REDACTED_EMAIL]...
+Email alert sent successfully.
 [UI] Generated index.html and feed.json in ./dist
 Market Watch run complete.
