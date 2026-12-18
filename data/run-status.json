@@ -8,8 +8,8 @@
     "pipeline": "success",
     "pagesOutput": "success"
   },
-  "commit": "23d8072c74489a78f77f44013a7d43548ccaae46",
-  "runUrl": "https://github.com/Lukestaz/market-watch/actions/runs/50189857318",
-  "finishedAt": "2026-12-18T00:13:43.551Z",
+  "commit": "14cb589a8a694464c63ac370caa43e925a405c85",
+  "runUrl": "https://github.com/Lukestaz/market-watch/actions/runs/50205027959",
+  "finishedAt": "2026-12-18T01:58:16.983Z",
   "summary": "[AI] \"Baseus 20,800mAh Portable Power Bank\" -> Fair Price (score: 6/10, valid: true)\n[AI] \"Bluetti Portable Power Station 300W\" -> Fair Price (score: 6/10, valid: true)\n[AI] \"Bluetti Portable Power Station AC180P\" -> Steal (score: 9/10, valid: true)\n[AI] \"Ecoflow Inverter 245WH EFR705\" -> Great Deal (score: 8/10, valid: true)\n[AI] \"Eufy Security Camera S3 PRO CAMERA ADD ON\" -> Great Deal (score: 8/10, valid: true)\n[AI] \"Eufy 2K Doorbell Battery + Homebase 2 *Used* E8123C12\" -> Fair Price (score: 6/10, valid: true)\n[AI] \"Eufy Security Camera EUFYCAM C35 T8110\" -> Fair Price (score: 5/10, valid: true)\n[AI] \"Eufy Security Camera EUFYCAM C35 T8110\" -> Fair Price (score: 5/10, valid: true)\n[AI] \"Eufy Security Camera EUFYCAM 2C T8113V\" -> Fair Price (score: 6/10, valid: true)\n[AI] \"Eufy Security Camera INDOOR CAM 2K PAN & TILT\" -> Overpriced (score: 3/10, valid: true)\n[AI] \"Eufy Smart Home Security Hub\" -> Great Deal (score: 8/10, valid: true)\n[AI] \"EUFY SECURITY CAMERA S330\" -> Great Deal (score: 7/10, valid: true)\n[AI] \"EUFY CAMERA 2K RESOLUTION CAM2C PRO3\" -> Overpriced (score: 3/10, valid: true)\n[AI] \"EUFY SECURITY CAMERA E40\" -> Overpriced (score: 4/10, valid: true)\n[AI] \"Tuya Smart Lock P12/P14\" -> Overpriced (score: 4/10, valid: true)\nListings verified after AI assessment: 31\nListing events detected: 31\n[UI] Generated index.html and feed.json in ./dist\nMarket Watch run complete.\n"
 }

@@ -5,7 +5,7 @@
 Starting Market Watch run...
 Executing search: Source A - Displays 65" / OLED (cashconverters)
 [CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=LG%20tv
-[CashConverters] Found 30 listings for /Browse?FullTextQuery=LG%20tv
+[CashConverters] Found 29 listings for /Browse?FullTextQuery=LG%20tv
 Executing search: Source A - Cordless Power Equipment (cashconverters)
 [CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=EGO%2056V
 [CashConverters] Found 6 listings for /Browse?FullTextQuery=EGO%2056V
@@ -87,7 +87,7 @@ Executing search: Source A - Schlage (cashconverters)
 Executing search: Source B - Schlage (dollardealers)
 [DollarDealers] Fetching: https://dollardealers.co.nz/?s=schlage&post_type=product
 [DollarDealers] Found 0 listings for /?s=schlage&post_type=product
-Total raw listings collected: 101
+Total raw listings collected: 100
 [Details] Enriching high item: Ego Battery 2.5AH 56V 2023 BA1400T
 [Details] Enriching high item: Ego Tool Charger POWER+ CHARGER 56V CH2100E
 [Details] Enriching high item: Ego 5Ah Rechargeable Battery 56V BA2800T
