@@ -5,7 +5,7 @@
 Starting Market Watch run...
 Executing search: Source A - Displays 65" / OLED (cashconverters)
 [CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=LG%20tv
-[CashConverters] Found 28 listings for /Browse?FullTextQuery=LG%20tv
+[CashConverters] Found 27 listings for /Browse?FullTextQuery=LG%20tv
 Executing search: Source A - Cordless Power Equipment (cashconverters)
 [CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=EGO%2056V
 [CashConverters] Found 7 listings for /Browse?FullTextQuery=EGO%2056V
@@ -77,7 +77,7 @@ Executing search: Source B - FamiLock (dollardealers)
 [DollarDealers] Found 0 listings for /?s=familock&post_type=product
 Executing search: Source A - Smart lock (cashconverters)
 [CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=smart%20lock&StatusFilter=active_only
-[CashConverters] Found 3 listings for /Browse?FullTextQuery=smart%20lock&StatusFilter=active_only
+[CashConverters] Found 4 listings for /Browse?FullTextQuery=smart%20lock&StatusFilter=active_only
 Executing search: Source B - Smart lock (dollardealers)
 [DollarDealers] Fetching: https://dollardealers.co.nz/?s=smart+lock&post_type=product
 [DollarDealers] Found 32 listings for /?s=smart+lock&post_type=product
@@ -113,7 +113,30 @@ Total raw listings collected: 99
 [Details] Enriching high item: Eufy Security Camera INDOOR CAM 2K PAN & TILT
 [Details] Enriching high item: EUFY SECURITY CAMERA S330
 [Details] Enriching high item: EUFY CAMERA 2K RESOLUTION CAM2C PRO3
-Candidate listings passing keyword rules: 32
+Candidate listings passing keyword rules: 33
+[AI Evaluator] Available flash models: gemini-flash-latest, gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash
+[AI Evaluator] Gemini (gemini-flash-latest) HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
+[AI Evaluator] Error evaluating batch 1 (1 items) with gemini-3.8-flash: TypeError: fetch failed
+    at node:internal/deps/undici/undici:14976:13
+    at async callGeminiJson (/home/runner/work/market-watch/market-watch/src/ai.ts:97:21)
+    at async callAiJson (/home/runner/work/market-watch/market-watch/src/ai.ts:225:22)
+    at async evaluateListingsBatchWithGemini (/home/runner/work/market-watch/market-watch/src/ai.ts:339:20)
+    at async main (/home/runner/work/market-watch/market-watch/src/index.ts:78:46) {
+  [cause]: HeadersTimeoutError: Headers Timeout Error
+      at FastTimer.onParserTimeout [as _onTimeout] (/home/runner/work/market-watch/market-watch/node_modules/undici/lib/dispatcher/client-h1.js:811:28)
+      at Timeout.onTick [as _onTimeout] (/home/runner/work/market-watch/market-watch/node_modules/undici/lib/util/timers.js:162:13)
+      at listOnTimeout (node:internal/timers:581:17)
+      at process.processTimers (node:internal/timers:519:7) {
+    code: 'UND_ERR_HEADERS_TIMEOUT'
+  }
+}
+[AI Evaluator] Gemini (gemini-3.7-flash) HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
 [AI] "Lg Tv - 65 Inch 4K Uhd Smart Led 65UP7550PVG" -> Great Deal (score: 8/10, valid: true)
 [AI] "Lg Tv 65 INCH SMART 65UA7350PSB" -> Great Deal (score: 8/10, valid: true)
 [AI] "Lg Smart Tv 65 INCH" -> Fair Price (score: 5/10, valid: true)
@@ -146,7 +169,10 @@ Candidate listings passing keyword rules: 32
 [AI] "EUFY SECURITY CAMERA S330" -> Great Deal (score: 7/10, valid: true)
 [AI] "EUFY CAMERA 2K RESOLUTION CAM2C PRO3" -> Overpriced (score: 3/10, valid: true)
 [AI] "Tuya Smart Lock P12/P14" -> Overpriced (score: 4/10, valid: true)
-Listings verified after AI assessment: 32
-Listing events detected: 32
+[AI] "Philips Smart Lock EASYKEY 7300 73005HWS" -> Fair Price (score: 5/10, valid: true)
+Listings verified after AI assessment: 33
+Listing events detected: 33
+Sending email alert for 1 event(s) to [REDACTED_EMAIL]...
+Email alert sent successfully.
 [UI] Generated index.html and feed.json in ./dist
 Market Watch run complete.
