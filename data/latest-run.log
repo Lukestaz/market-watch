@@ -20,7 +20,7 @@ Executing search: Source A - Baseus Power (chargers / power banks) (cashconverte
 [CashConverters] Found 3 listings for /Browse?FullTextQuery=Baseus&StatusFilter=active_only
 Executing search: Source B - Displays 65" / OLED (dollardealers)
 [DollarDealers] Fetching: https://dollardealers.co.nz/?s=lg+tv&post_type=product
-[DollarDealers] Found 18 listings for /?s=lg+tv&post_type=product
+[DollarDealers] Found 20 listings for /?s=lg+tv&post_type=product
 Executing search: Source B - Cordless Power Equipment (dollardealers)
 [DollarDealers] Fetching: https://dollardealers.co.nz/?s=ego+56v&post_type=product
 [DollarDealers] Found 16 listings for /?s=ego+56v&post_type=product
@@ -80,7 +80,7 @@ Executing search: Source A - Smart lock (cashconverters)
 [CashConverters] Found 4 listings for /Browse?FullTextQuery=smart%20lock&StatusFilter=active_only
 Executing search: Source B - Smart lock (dollardealers)
 [DollarDealers] Fetching: https://dollardealers.co.nz/?s=smart+lock&post_type=product
-[DollarDealers] Found 34 listings for /?s=smart+lock&post_type=product
+[DollarDealers] Found 32 listings for /?s=smart+lock&post_type=product
 Executing search: Source A - Schlage (cashconverters)
 [CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=Schlage&StatusFilter=active_only
 [CashConverters] Found 0 listings for /Browse?FullTextQuery=Schlage&StatusFilter=active_only
@@ -112,10 +112,28 @@ Total raw listings collected: 98
 [Details] Enriching high item: Eufy 2K Doorbell Battery + Homebase 2 *Used* E8123C12
 [Details] Enriching high item: EUFY SECURITY CAMERA S330
 [Details] Enriching high item: EUFY CAMERA 2K RESOLUTION CAM2C PRO3
-Candidate listings passing keyword rules: 32
-[AI] "Lg Tv 65 INCH SMART 65UA7350PSB" -> Great Deal (score: 8/10, valid: true)
+Candidate listings passing keyword rules: 33
+[AI Evaluator] Available flash models: gemini-flash-latest, gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash
+[AI Evaluator] Gemini (gemini-flash-latest) HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
+[AI Evaluator] Gemini (gemini-3.8-flash) HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
+[AI Evaluator] Gemini (gemini-3.7-flash) HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
+[AI Evaluator] Gemini (gemini-3.6-flash) HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
+[AI Evaluator] batch 1 (1 items) scored by Groq (openai/gpt-oss-120b).
 [AI] "Lg Smart Tv 65 INCH" -> Fair Price (score: 5/10, valid: true)
 [AI] "Lg Tv - 65 Inch 4K Uhd Smart Led 65UP7550PVG" -> Great Deal (score: 8/10, valid: true)
+[AI] "Lg Tv 65 INCH SMART 65UA7350PSB" -> Great Deal (score: 8/10, valid: true)
 [AI] "Ego Tool Battery - 56V 4.0Ah BA2240E**Faulty - Parts Only**" -> Overpriced (score: 1/10, valid: true)
 [AI] "Ego Lithium Ion Battery**56V BA2240E" -> Steal (score: 9/10, valid: true)
 [AI] "Ego 56V Cordless Line Trimmer ST1400E- ST" -> Steal (score: 10/10, valid: true)
@@ -128,6 +146,7 @@ Candidate listings passing keyword rules: 32
 [AI] "Baseus Wireless Charger 5000 MAH" -> Fair Price (score: 5/10, valid: true)
 [AI] "Baseus Power Bank 10K" -> Fair Price (score: 4/10, valid: true)
 [AI] "Baseus Powerbank **10K**" -> Fair Price (score: 6.5/10, valid: true)
+[AI] "LG Smart TV 65-inch 4K" -> Great Deal (score: 8/10, valid: true)
 [AI] "ANKER POWERBANK" -> Fair Price (score: 6/10, valid: true)
 [AI] "Baseus 20,800mAh Portable Power Bank" -> Fair Price (score: 6/10, valid: true)
 [AI] "Bluetti Portable Power Station 300W" -> Fair Price (score: 6/10, valid: true)
@@ -145,7 +164,9 @@ Candidate listings passing keyword rules: 32
 [AI] "EUFY CAMERA 2K RESOLUTION CAM2C PRO3" -> Overpriced (score: 3/10, valid: true)
 [AI] "Tuya Smart Lock P12/P14" -> Overpriced (score: 4/10, valid: true)
 [AI] "Philips Smart Lock EASYKEY 7300 73005HWS" -> Fair Price (score: 5/10, valid: true)
-Listings verified after AI assessment: 32
-Listing events detected: 32
+Listings verified after AI assessment: 33
+Listing events detected: 33
+Sending email alert for 1 event(s) to [REDACTED_EMAIL]...
+Email alert sent successfully.
 [UI] Generated index.html and feed.json in ./dist
 Market Watch run complete.
