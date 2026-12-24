@@ -1,3 +1,18 @@
+[DollarDealers] Fetching: https://dollardealers.co.nz/?s=fimi&post_type=product
+[DollarDealers] Found 0 listings for /?s=fimi&post_type=product
+Executing search: Source A - XMRC Drones (M9 and other models) (cashconverters)
+[CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=XMRC&StatusFilter=active_only
+[CashConverters] Found 0 listings for /Browse?FullTextQuery=XMRC&StatusFilter=active_only
+Executing search: Source B - XMRC Drones (M9 and other models) (dollardealers)
+[DollarDealers] Fetching: https://dollardealers.co.nz/?s=xmrc&post_type=product
+[DollarDealers] Found 0 listings for /?s=xmrc&post_type=product
+Executing search: Source A - XMR/C Drones (alternate spelling) (cashconverters)
+[CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=XMR%2FC&StatusFilter=active_only
+[CashConverters] Found 0 listings for /Browse?FullTextQuery=XMR%2FC&StatusFilter=active_only
+Executing search: Source B - XMR/C Drones (alternate spelling) (dollardealers)
+[DollarDealers] Fetching: https://dollardealers.co.nz/?s=xmr%2Fc&post_type=product
+[DollarDealers] Found 0 listings for /?s=xmr%2Fc&post_type=product
+Executing search: Source A - eufy (cashconverters)
 [CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=eufy&StatusFilter=active_only
 [CashConverters] Found 8 listings for /Browse?FullTextQuery=eufy&StatusFilter=active_only
 Executing search: Source B - eufy (dollardealers)
@@ -14,14 +29,14 @@ Executing search: Source A - Smart lock (cashconverters)
 [CashConverters] Found 4 listings for /Browse?FullTextQuery=smart%20lock&StatusFilter=active_only
 Executing search: Source B - Smart lock (dollardealers)
 [DollarDealers] Fetching: https://dollardealers.co.nz/?s=smart+lock&post_type=product
-[DollarDealers] Found 32 listings for /?s=smart+lock&post_type=product
+[DollarDealers] Found 34 listings for /?s=smart+lock&post_type=product
 Executing search: Source A - Schlage (cashconverters)
 [CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=Schlage&StatusFilter=active_only
 [CashConverters] Found 0 listings for /Browse?FullTextQuery=Schlage&StatusFilter=active_only
 Executing search: Source B - Schlage (dollardealers)
 [DollarDealers] Fetching: https://dollardealers.co.nz/?s=schlage&post_type=product
 [DollarDealers] Found 0 listings for /?s=schlage&post_type=product
-Total raw listings collected: 100
+Total raw listings collected: 99
 [Details] Enriching high item: Ego Tool Battery - 56V 4.0Ah BA2240E**Faulty - Parts Only**
 [Details] Enriching high item: Ego Lithium Ion Battery**56V BA2240E
 [Details] Enriching high item: Ego 56V Cordless Line Trimmer ST1400E- ST
@@ -29,7 +44,6 @@ Total raw listings collected: 100
 [Details] Enriching high item: Ego Battery 2.5AH 56V 2023 BA1400T
 [Details] Enriching high item: Ego Tool Charger POWER+ CHARGER 56V CH2100E
 [Details] Enriching high item: Ego 5Ah Rechargeable Battery 56V BA2800T
-[Details] Enriching high item: Anker Powerbank **20,000Mah**
 [Details] Enriching high item: Anker Power Bank 25K ANKER POWER BANK
 [Details] Enriching high item: Anker Power Bank 25K POWER BANK
 [Details] Enriching high item: Baseus Power Bank 10K
@@ -47,20 +61,7 @@ Total raw listings collected: 100
 [Details] Enriching high item: Eufy 2K Doorbell Battery + Homebase 2 *Used* E8123C12
 [Details] Enriching high item: EUFY SECURITY CAMERA S330
 [Details] Enriching high item: EUFY CAMERA 2K RESOLUTION CAM2C PRO3
-Candidate listings passing keyword rules: 33
-[AI Evaluator] Available flash models: gemini-flash-latest, gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash
-[AI Evaluator] Gemini (gemini-flash-latest) HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
-[AI Evaluator] Gemini (gemini-3.8-flash) HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
-[AI Evaluator] Gemini (gemini-3.7-flash) HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
+Candidate listings passing keyword rules: 32
 [AI] "Lg Tv 65 INCH SMART 65UA7350PSB" -> Great Deal (score: 8/10, valid: true)
 [AI] "Lg Smart Tv 65 INCH" -> Fair Price (score: 5/10, valid: true)
 [AI] "Lg Tv - 65 Inch 4K Uhd Smart Led 65UP7550PVG" -> Great Deal (score: 8/10, valid: true)
@@ -71,7 +72,6 @@ Candidate listings passing keyword rules: 33
 [AI] "Ego Battery 2.5AH 56V 2023 BA1400T" -> Steal (score: 9/10, valid: true)
 [AI] "Ego Tool Charger POWER+ CHARGER 56V CH2100E" -> Overpriced (score: 1/10, valid: true)
 [AI] "Ego 5Ah Rechargeable Battery 56V BA2800T" -> Great Deal (score: 8/10, valid: true)
-[AI] "Anker Powerbank **20,000Mah**" -> Great Deal (score: 8/10, valid: true)
 [AI] "Anker Power Bank 25K ANKER POWER BANK" -> Great Deal (score: 8/10, valid: true)
 [AI] "Anker Power Bank 25K POWER BANK" -> Great Deal (score: 8/10, valid: true)
 [AI] "Baseus Wireless Charger 5000 MAH" -> Fair Price (score: 5/10, valid: true)
@@ -94,7 +94,7 @@ Candidate listings passing keyword rules: 33
 [AI] "EUFY CAMERA 2K RESOLUTION CAM2C PRO3" -> Overpriced (score: 3/10, valid: true)
 [AI] "Tuya Smart Lock P12/P14" -> Overpriced (score: 4/10, valid: true)
 [AI] "Philips Smart Lock EASYKEY 7300 73005HWS" -> Fair Price (score: 5/10, valid: true)
-Listings verified after AI assessment: 33
-Listing events detected: 33
+Listings verified after AI assessment: 32
+Listing events detected: 32
 [UI] Generated index.html and feed.json in ./dist
 Market Watch run complete.
