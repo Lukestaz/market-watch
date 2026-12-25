@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T10:02:41.079Z",
+  "updatedAt": "2026-12-25T01:03:55.834Z",
   "listings": {
     "dollardealers:dd-samsung-43-smart-tv-2": {
       "key": "dollardealers:dd-samsung-43-smart-tv-2",
@@ -1595,9 +1595,9 @@
         "src-a-baseus-blade"
       ],
       "firstSeenAt": "2026-10-06T01:13:27.461Z",
-      "lastSeenAt": "2026-12-24T10:02:41.079Z",
-      "firstSeen": "2026-12-24T10:02:41.079Z",
-      "lastSeen": "2026-12-24T10:02:41.079Z",
+      "lastSeenAt": "2026-12-25T01:03:55.834Z",
+      "firstSeen": "2026-12-25T01:03:55.834Z",
+      "lastSeen": "2026-12-25T01:03:55.834Z",
       "aiContext": "Baseus Power (chargers / power banks) (Baseus charger (GaN / USB-C), Baseus battery pack (mAh))",
       "ai": {
         "isTruePositive": true,
@@ -1611,7 +1611,7 @@
       "currentBid": 30,
       "minimumBid": 30,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-24T10:03:49.405Z",
+      "auctionFetchedAt": "2026-12-25T01:05:07.522Z",
       "bidIncrease": 0
     },
     "dollardealers:dd-3532010": {
@@ -2070,9 +2070,9 @@
         "src-a-display-65"
       ],
       "firstSeenAt": "2026-10-28T14:34:34.629Z",
-      "lastSeenAt": "2026-12-24T10:02:41.079Z",
-      "firstSeen": "2026-12-24T10:02:41.079Z",
-      "lastSeen": "2026-12-24T10:02:41.079Z",
+      "lastSeenAt": "2026-12-25T01:03:55.834Z",
+      "firstSeen": "2026-12-25T01:03:55.834Z",
+      "lastSeen": "2026-12-25T01:03:55.834Z",
       "aiContext": "Displays 65\" / OLED (Ref 65\" Display Generic)",
       "ai": {
         "isTruePositive": true,
@@ -2084,7 +2084,7 @@
       "currentBid": 450,
       "minimumBid": 450,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-24T10:02:55.367Z",
+      "auctionFetchedAt": "2026-12-25T01:04:10.760Z",
       "bidIncrease": 0
     },
     "dollardealers:dd-3584638": {
@@ -2282,9 +2282,9 @@
         "src-a-power-tools"
       ],
       "firstSeenAt": "2026-11-06T00:54:20.303Z",
-      "lastSeenAt": "2026-12-24T10:02:41.079Z",
-      "firstSeen": "2026-12-24T10:02:41.079Z",
-      "lastSeen": "2026-12-24T10:02:41.079Z",
+      "lastSeenAt": "2026-12-25T01:03:55.834Z",
+      "firstSeen": "2026-12-25T01:03:55.834Z",
+      "lastSeen": "2026-12-25T01:03:55.834Z",
       "aiContext": "Cordless Power Equipment (Arc Lithium Battery Pack, Any EGO 56V item)",
       "ai": {
         "isTruePositive": true,
@@ -2296,7 +2296,7 @@
       "currentBid": 149.5,
       "minimumBid": 149.5,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-24T10:03:33.056Z",
+      "auctionFetchedAt": "2026-12-25T01:04:50.195Z",
       "bidIncrease": 0
     },
     "cashconverters:cc-185832937": {
@@ -2525,9 +2525,9 @@
         "src-b-baseus-blade"
       ],
       "firstSeenAt": "2026-11-11T00:29:01.801Z",
-      "lastSeenAt": "2026-12-24T10:02:41.079Z",
-      "firstSeen": "2026-12-24T10:02:41.079Z",
-      "lastSeen": "2026-12-24T10:02:41.079Z",
+      "lastSeenAt": "2026-12-25T01:03:55.834Z",
+      "firstSeen": "2026-12-25T01:03:55.834Z",
+      "lastSeen": "2026-12-25T01:03:55.834Z",
       "aiContext": "Baseus Power (chargers / power banks) (Baseus power bank, Baseus battery pack (mAh))",
       "ai": {
         "isTruePositive": true,
@@ -2616,9 +2616,9 @@
         "src-b-anker-nano"
       ],
       "firstSeenAt": "2026-11-20T16:27:36.908Z",
-      "lastSeenAt": "2026-12-24T10:02:41.079Z",
-      "firstSeen": "2026-12-24T10:02:41.079Z",
-      "lastSeen": "2026-12-24T10:02:41.079Z",
+      "lastSeenAt": "2026-12-25T01:03:55.834Z",
+      "firstSeen": "2026-12-25T01:03:55.834Z",
+      "lastSeen": "2026-12-25T01:03:55.834Z",
       "aiContext": "Anker Power (chargers / power banks) (Anker power bank)",
       "ai": {
         "isTruePositive": true,
@@ -2681,9 +2681,9 @@
         "src-a-baseus-blade"
       ],
       "firstSeenAt": "2026-11-21T01:12:43.075Z",
-      "lastSeenAt": "2026-12-24T10:02:41.079Z",
-      "firstSeen": "2026-12-24T10:02:41.079Z",
-      "lastSeen": "2026-12-24T10:02:41.079Z",
+      "lastSeenAt": "2026-12-25T01:03:55.834Z",
+      "firstSeen": "2026-12-25T01:03:55.834Z",
+      "lastSeen": "2026-12-25T01:03:55.834Z",
       "aiContext": "Baseus Power (chargers / power banks) (Baseus power bank)",
       "ai": {
         "isTruePositive": true,
@@ -2695,7 +2695,7 @@
       "currentBid": 19.5,
       "minimumBid": 19.5,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-24T10:03:59.549Z",
+      "auctionFetchedAt": "2026-12-25T01:05:18.170Z",
       "bidIncrease": 0
     },
     "cashconverters:cc-186760769": {
@@ -2720,9 +2720,9 @@
         "src-a-power-tools"
       ],
       "firstSeenAt": "2026-11-22T00:10:52.113Z",
-      "lastSeenAt": "2026-12-24T10:02:41.079Z",
-      "firstSeen": "2026-12-24T10:02:41.079Z",
-      "lastSeen": "2026-12-24T10:02:41.079Z",
+      "lastSeenAt": "2026-12-25T01:03:55.834Z",
+      "firstSeen": "2026-12-25T01:03:55.834Z",
+      "lastSeen": "2026-12-25T01:03:55.834Z",
       "aiContext": "Cordless Power Equipment (Arc Lithium Battery Pack, Any EGO 56V item)",
       "ai": {
         "isTruePositive": true,
@@ -2735,7 +2735,7 @@
       "currentBid": 50,
       "minimumBid": 50,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-24T10:03:00.109Z",
+      "auctionFetchedAt": "2026-12-25T01:04:15.722Z",
       "bidIncrease": 0
     },
     "cashconverters:cc-186775743": {
@@ -2759,9 +2759,9 @@
         "src-a-display-65"
       ],
       "firstSeenAt": "2026-11-22T15:44:20.813Z",
-      "lastSeenAt": "2026-12-24T10:02:41.079Z",
-      "firstSeen": "2026-12-24T10:02:41.079Z",
-      "lastSeen": "2026-12-24T10:02:41.079Z",
+      "lastSeenAt": "2026-12-25T01:03:55.834Z",
+      "firstSeen": "2026-12-25T01:03:55.834Z",
+      "lastSeen": "2026-12-25T01:03:55.834Z",
       "aiContext": "Displays 65\" / OLED (Ref 65\" Display Generic)",
       "ai": {
         "isTruePositive": true,
@@ -2773,7 +2773,7 @@
       "currentBid": 324.5,
       "minimumBid": 324.5,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-24T10:02:50.556Z",
+      "auctionFetchedAt": "2026-12-25T01:04:05.771Z",
       "bidIncrease": 0
     },
     "cashconverters:cc-186878975": {
@@ -2836,9 +2836,9 @@
         "src-a-ecoflow"
       ],
       "firstSeenAt": "2026-11-24T04:40:31.091Z",
-      "lastSeenAt": "2026-12-24T10:02:41.079Z",
-      "firstSeen": "2026-12-24T10:02:41.079Z",
-      "lastSeen": "2026-12-24T10:02:41.079Z",
+      "lastSeenAt": "2026-12-25T01:03:55.834Z",
+      "firstSeen": "2026-12-25T01:03:55.834Z",
+      "lastSeen": "2026-12-25T01:03:55.834Z",
       "aiContext": "EcoFlow Power Stations (Any Ecoflow item (solar panel, battery, accessory))",
       "ai": {
         "isTruePositive": true,
@@ -2850,7 +2850,7 @@
       "currentBid": 130,
       "minimumBid": 130,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-24T10:04:18.338Z",
+      "auctionFetchedAt": "2026-12-25T01:05:38.214Z",
       "bidIncrease": 0
     },
     "cashconverters:cc-187382731": {
@@ -2875,9 +2875,9 @@
         "src-a-power-tools"
       ],
       "firstSeenAt": "2026-12-02T15:59:42.741Z",
-      "lastSeenAt": "2026-12-24T10:02:41.079Z",
-      "firstSeen": "2026-12-24T10:02:41.079Z",
-      "lastSeen": "2026-12-24T10:02:41.079Z",
+      "lastSeenAt": "2026-12-25T01:03:55.834Z",
+      "firstSeen": "2026-12-25T01:03:55.834Z",
+      "lastSeen": "2026-12-25T01:03:55.834Z",
       "aiContext": "Cordless Power Equipment (Arc Lithium Battery Pack, Any EGO 56V item)",
       "ai": {
         "isTruePositive": true,
@@ -2889,7 +2889,7 @@
       "currentBid": 74.5,
       "minimumBid": 74.5,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-24T10:03:05.743Z",
+      "auctionFetchedAt": "2026-12-25T01:04:21.608Z",
       "bidIncrease": 0
     },
     "cashconverters:cc-187470354": {
@@ -2913,9 +2913,9 @@
         "src-a-anker-nano"
       ],
       "firstSeenAt": "2026-12-04T16:28:56.923Z",
-      "lastSeenAt": "2026-12-24T10:02:41.079Z",
-      "firstSeen": "2026-12-24T10:02:41.079Z",
-      "lastSeen": "2026-12-24T10:02:41.079Z",
+      "lastSeenAt": "2026-12-25T01:03:55.834Z",
+      "firstSeen": "2026-12-25T01:03:55.834Z",
+      "lastSeen": "2026-12-25T01:03:55.834Z",
       "aiContext": "Anker Power (chargers / power banks) (Anker power bank)",
       "ai": {
         "isTruePositive": true,
@@ -2927,7 +2927,7 @@
       "currentBid": 64.5,
       "minimumBid": 65.5,
       "bidCount": 1,
-      "auctionFetchedAt": "2026-12-24T10:03:38.545Z",
+      "auctionFetchedAt": "2026-12-25T01:04:55.928Z",
       "bidIncrease": 0
     },
     "cashconverters:cc-187470404": {
@@ -2951,9 +2951,9 @@
         "src-a-anker-nano"
       ],
       "firstSeenAt": "2026-12-04T16:28:56.923Z",
-      "lastSeenAt": "2026-12-24T10:02:41.079Z",
-      "firstSeen": "2026-12-24T10:02:41.079Z",
-      "lastSeen": "2026-12-24T10:02:41.079Z",
+      "lastSeenAt": "2026-12-25T01:03:55.834Z",
+      "firstSeen": "2026-12-25T01:03:55.834Z",
+      "lastSeen": "2026-12-25T01:03:55.834Z",
       "aiContext": "Anker Power (chargers / power banks) (Anker power bank)",
       "ai": {
         "isTruePositive": true,
@@ -2965,7 +2965,7 @@
       "currentBid": 64.5,
       "minimumBid": 64.5,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-24T10:03:43.965Z",
+      "auctionFetchedAt": "2026-12-25T01:05:01.824Z",
       "bidIncrease": 0
     },
     "cashconverters:cc-187580224": {
@@ -2990,9 +2990,9 @@
         "src-a-power-tools"
       ],
       "firstSeenAt": "2026-12-05T16:38:43.299Z",
-      "lastSeenAt": "2026-12-24T10:02:41.079Z",
-      "firstSeen": "2026-12-24T10:02:41.079Z",
-      "lastSeen": "2026-12-24T10:02:41.079Z",
+      "lastSeenAt": "2026-12-25T01:03:55.834Z",
+      "firstSeen": "2026-12-25T01:03:55.834Z",
+      "lastSeen": "2026-12-25T01:03:55.834Z",
       "aiContext": "Cordless Power Equipment (Arc Lithium Battery Pack, Any EGO 56V item)",
       "ai": {
         "isTruePositive": true,
@@ -3004,7 +3004,7 @@
       "currentBid": 69.5,
       "minimumBid": 69.5,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-24T10:03:22.073Z",
+      "auctionFetchedAt": "2026-12-25T01:04:38.751Z",
       "bidIncrease": 0
     },
     "cashconverters:cc-187593227": {
@@ -3029,9 +3029,9 @@
         "src-a-bluetti"
       ],
       "firstSeenAt": "2026-12-06T01:33:15.097Z",
-      "lastSeenAt": "2026-12-24T10:02:41.079Z",
-      "firstSeen": "2026-12-24T10:02:41.079Z",
-      "lastSeen": "2026-12-24T10:02:41.079Z",
+      "lastSeenAt": "2026-12-25T01:03:55.834Z",
+      "firstSeen": "2026-12-25T01:03:55.834Z",
+      "lastSeen": "2026-12-25T01:03:55.834Z",
       "aiContext": "Bluetti Power Stations (Bluetti Power Station power station, Any Bluetti item (solar panel, battery, accessory))",
       "ai": {
         "isTruePositive": true,
@@ -3043,7 +3043,7 @@
       "currentBid": 279,
       "minimumBid": 279,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-24T10:04:07.465Z",
+      "auctionFetchedAt": "2026-12-25T01:05:26.759Z",
       "bidIncrease": 0
     },
     "cashconverters:cc-178912346": {
@@ -3108,9 +3108,9 @@
         "src-a-eufy"
       ],
       "firstSeenAt": "2026-12-07T01:47:34.261Z",
-      "lastSeenAt": "2026-12-24T10:02:41.079Z",
-      "firstSeen": "2026-12-24T10:02:41.079Z",
-      "lastSeen": "2026-12-24T10:02:41.079Z",
+      "lastSeenAt": "2026-12-25T01:03:55.834Z",
+      "firstSeen": "2026-12-25T01:03:55.834Z",
+      "lastSeen": "2026-12-25T01:03:55.834Z",
       "aiContext": "eufy (eufy doorbell, eufy HomeBase, Any eufy item)",
       "ai": {
         "isTruePositive": true,
@@ -3123,7 +3123,7 @@
       "currentBid": 99.5,
       "minimumBid": 99.5,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-24T10:05:00.666Z",
+      "auctionFetchedAt": "2026-12-25T01:06:22.837Z",
       "bidIncrease": 0
     },
     "cashconverters:cc-187444794": {
@@ -3148,9 +3148,9 @@
         "src-a-eufy"
       ],
       "firstSeenAt": "2026-12-07T01:47:34.261Z",
-      "lastSeenAt": "2026-12-24T10:02:41.079Z",
-      "firstSeen": "2026-12-24T10:02:41.079Z",
-      "lastSeen": "2026-12-24T10:02:41.079Z",
+      "lastSeenAt": "2026-12-25T01:03:55.834Z",
+      "firstSeen": "2026-12-25T01:03:55.834Z",
+      "lastSeen": "2026-12-25T01:03:55.834Z",
       "aiContext": "eufy (eufy camera, Any eufy item)",
       "ai": {
         "isTruePositive": true,
@@ -3162,7 +3162,7 @@
       "currentBid": 200.99,
       "minimumBid": 205.99,
       "bidCount": 3,
-      "auctionFetchedAt": "2026-12-24T10:04:27.995Z",
+      "auctionFetchedAt": "2026-12-25T01:05:48.138Z",
       "bidIncrease": 0
     },
     "cashconverters:cc-179162677": {
@@ -3347,9 +3347,9 @@
         "src-a-eufy"
       ],
       "firstSeenAt": "2026-12-07T01:47:34.261Z",
-      "lastSeenAt": "2026-12-24T10:02:41.079Z",
-      "firstSeen": "2026-12-24T10:02:41.079Z",
-      "lastSeen": "2026-12-24T10:02:41.079Z",
+      "lastSeenAt": "2026-12-25T01:03:55.834Z",
+      "firstSeen": "2026-12-25T01:03:55.834Z",
+      "lastSeen": "2026-12-25T01:03:55.834Z",
       "aiContext": "eufy (Any eufy item)",
       "ai": {
         "isTruePositive": true,
@@ -3361,7 +3361,7 @@
       "currentBid": 49.5,
       "minimumBid": 49.5,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-24T10:04:23.044Z",
+      "auctionFetchedAt": "2026-12-25T01:05:43.167Z",
       "bidIncrease": 0
     },
     "dollardealers:dd-3668023": {
@@ -3456,9 +3456,9 @@
         "src-b-eufy"
       ],
       "firstSeenAt": "2026-12-07T01:47:34.261Z",
-      "lastSeenAt": "2026-12-24T10:02:41.079Z",
-      "firstSeen": "2026-12-24T10:02:41.079Z",
-      "lastSeen": "2026-12-24T10:02:41.079Z",
+      "lastSeenAt": "2026-12-25T01:03:55.834Z",
+      "firstSeen": "2026-12-25T01:03:55.834Z",
+      "lastSeen": "2026-12-25T01:03:55.834Z",
       "aiContext": "eufy (eufy camera, Any eufy item)",
       "ai": {
         "isTruePositive": true,
@@ -3490,9 +3490,9 @@
         "src-b-eufy"
       ],
       "firstSeenAt": "2026-12-07T01:47:34.261Z",
-      "lastSeenAt": "2026-12-24T10:02:41.079Z",
-      "firstSeen": "2026-12-24T10:02:41.079Z",
-      "lastSeen": "2026-12-24T10:02:41.079Z",
+      "lastSeenAt": "2026-12-25T01:03:55.834Z",
+      "firstSeen": "2026-12-25T01:03:55.834Z",
+      "lastSeen": "2026-12-25T01:03:55.834Z",
       "aiContext": "eufy (eufy camera, Any eufy item)",
       "ai": {
         "isTruePositive": true,
@@ -3583,7 +3583,7 @@
       "currentBid": 134.5,
       "minimumBid": 134.5,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-24T10:03:27.501Z",
+      "auctionFetchedAt": "2026-12-25T01:04:44.447Z",
       "key": "cashconverters:cc-187662099",
       "status": "active",
       "siteId": "cashconverters",
@@ -3598,9 +3598,9 @@
         "src-a-power-tools"
       ],
       "firstSeenAt": "2026-12-07T10:00:49.565Z",
-      "lastSeenAt": "2026-12-24T10:02:41.079Z",
-      "firstSeen": "2026-12-24T10:02:41.079Z",
-      "lastSeen": "2026-12-24T10:02:41.079Z",
+      "lastSeenAt": "2026-12-25T01:03:55.834Z",
+      "firstSeen": "2026-12-25T01:03:55.834Z",
+      "lastSeen": "2026-12-25T01:03:55.834Z",
       "aiContext": "Cordless Power Equipment (Power Equipment Bare Tool, Any EGO 56V item)",
       "bidIncrease": 0,
       "ai": {
@@ -3772,7 +3772,7 @@
       "currentBid": 39.5,
       "minimumBid": 39.5,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-24T10:04:55.235Z",
+      "auctionFetchedAt": "2026-12-25T01:06:17.086Z",
       "key": "cashconverters:cc-188006675",
       "status": "active",
       "siteId": "cashconverters",
@@ -3787,9 +3787,9 @@
         "src-a-eufy"
       ],
       "firstSeenAt": "2026-12-12T10:53:41.487Z",
-      "lastSeenAt": "2026-12-24T10:02:41.079Z",
-      "firstSeen": "2026-12-24T10:02:41.079Z",
-      "lastSeen": "2026-12-24T10:02:41.079Z",
+      "lastSeenAt": "2026-12-25T01:03:55.834Z",
+      "firstSeen": "2026-12-25T01:03:55.834Z",
+      "lastSeen": "2026-12-25T01:03:55.834Z",
       "aiContext": "eufy (eufy camera, Any eufy item)",
       "ai": {
         "isTruePositive": true,
@@ -3812,7 +3812,7 @@
       "currentBid": 44.5,
       "minimumBid": 44.5,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-24T10:04:38.883Z",
+      "auctionFetchedAt": "2026-12-25T01:05:59.587Z",
       "key": "cashconverters:cc-188062864",
       "status": "active",
       "siteId": "cashconverters",
@@ -3828,9 +3828,9 @@
         "src-a-eufy"
       ],
       "firstSeenAt": "2026-12-14T09:20:27.117Z",
-      "lastSeenAt": "2026-12-24T10:02:41.079Z",
-      "firstSeen": "2026-12-24T10:02:41.079Z",
-      "lastSeen": "2026-12-24T10:02:41.079Z",
+      "lastSeenAt": "2026-12-25T01:03:55.834Z",
+      "firstSeen": "2026-12-25T01:03:55.834Z",
+      "lastSeen": "2026-12-25T01:03:55.834Z",
       "aiContext": "eufy (eufy camera, EufyCam, Any eufy item)",
       "ai": {
         "isTruePositive": true,
@@ -3853,7 +3853,7 @@
       "currentBid": 44.5,
       "minimumBid": 44.5,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-24T10:04:44.335Z",
+      "auctionFetchedAt": "2026-12-25T01:06:05.306Z",
       "key": "cashconverters:cc-188062915",
       "status": "active",
       "siteId": "cashconverters",
@@ -3869,9 +3869,9 @@
         "src-a-eufy"
       ],
       "firstSeenAt": "2026-12-14T09:20:27.117Z",
-      "lastSeenAt": "2026-12-24T10:02:41.079Z",
-      "firstSeen": "2026-12-24T10:02:41.079Z",
-      "lastSeen": "2026-12-24T10:02:41.079Z",
+      "lastSeenAt": "2026-12-25T01:03:55.834Z",
+      "firstSeen": "2026-12-25T01:03:55.834Z",
+      "lastSeen": "2026-12-25T01:03:55.834Z",
       "aiContext": "eufy (eufy camera, EufyCam, Any eufy item)",
       "ai": {
         "isTruePositive": true,
@@ -3934,7 +3934,7 @@
       "currentBid": 44.5,
       "minimumBid": 44.5,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-24T10:04:49.756Z",
+      "auctionFetchedAt": "2026-12-25T01:06:10.993Z",
       "key": "cashconverters:cc-188062967",
       "status": "active",
       "siteId": "cashconverters",
@@ -3950,9 +3950,9 @@
         "src-a-eufy"
       ],
       "firstSeenAt": "2026-12-14T09:20:27.117Z",
-      "lastSeenAt": "2026-12-24T10:02:41.079Z",
-      "firstSeen": "2026-12-24T10:02:41.079Z",
-      "lastSeen": "2026-12-24T10:02:41.079Z",
+      "lastSeenAt": "2026-12-25T01:03:55.834Z",
+      "firstSeen": "2026-12-25T01:03:55.834Z",
+      "lastSeen": "2026-12-25T01:03:55.834Z",
       "aiContext": "eufy (eufy camera, EufyCam, Any eufy item)",
       "ai": {
         "isTruePositive": true,
@@ -3975,7 +3975,7 @@
       "currentBid": 14.5,
       "minimumBid": 14.5,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-24T10:03:11.195Z",
+      "auctionFetchedAt": "2026-12-25T01:04:27.334Z",
       "key": "cashconverters:cc-188129558",
       "status": "active",
       "siteId": "cashconverters",
@@ -3990,9 +3990,9 @@
         "src-a-power-tools"
       ],
       "firstSeenAt": "2026-12-15T15:15:59.196Z",
-      "lastSeenAt": "2026-12-24T10:02:41.079Z",
-      "firstSeen": "2026-12-24T10:02:41.079Z",
-      "lastSeen": "2026-12-24T10:02:41.079Z",
+      "lastSeenAt": "2026-12-25T01:03:55.834Z",
+      "firstSeen": "2026-12-25T01:03:55.834Z",
+      "lastSeen": "2026-12-25T01:03:55.834Z",
       "aiContext": "Cordless Power Equipment (Line Trimmer / Brushcutter, Any EGO 56V item)",
       "ai": {
         "isTruePositive": true,
@@ -4054,7 +4054,7 @@
       "currentBid": 49.5,
       "minimumBid": 49.5,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-24T10:05:08.594Z",
+      "auctionFetchedAt": "2026-12-25T01:06:31.468Z",
       "key": "cashconverters:cc-188338794",
       "status": "active",
       "siteId": "cashconverters",
@@ -4068,9 +4068,9 @@
         "src-a-smartlock"
       ],
       "firstSeenAt": "2026-12-17T09:33:18.835Z",
-      "lastSeenAt": "2026-12-24T10:02:41.079Z",
-      "firstSeen": "2026-12-24T10:02:41.079Z",
-      "lastSeen": "2026-12-24T10:02:41.079Z",
+      "lastSeenAt": "2026-12-25T01:03:55.834Z",
+      "firstSeen": "2026-12-25T01:03:55.834Z",
+      "lastSeen": "2026-12-25T01:03:55.834Z",
       "aiContext": "Smart lock (Smart lock)",
       "ai": {
         "isTruePositive": true,
@@ -4173,7 +4173,7 @@
       "currentBid": 682.8,
       "minimumBid": 682.8,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-24T10:02:45.829Z",
+      "auctionFetchedAt": "2026-12-25T01:04:00.817Z",
       "key": "cashconverters:cc-188423172",
       "status": "active",
       "siteId": "cashconverters",
@@ -4187,9 +4187,9 @@
         "src-a-display-65"
       ],
       "firstSeenAt": "2026-12-19T00:05:44.168Z",
-      "lastSeenAt": "2026-12-24T10:02:41.079Z",
-      "firstSeen": "2026-12-24T10:02:41.079Z",
-      "lastSeen": "2026-12-24T10:02:41.079Z",
+      "lastSeenAt": "2026-12-25T01:03:55.834Z",
+      "firstSeen": "2026-12-25T01:03:55.834Z",
+      "lastSeen": "2026-12-25T01:03:55.834Z",
       "aiContext": "Displays 65\" / OLED (Ref 65\" Display Generic)",
       "ai": {
         "isTruePositive": true,
@@ -4212,7 +4212,7 @@
       "currentBid": 249.5,
       "minimumBid": 249.5,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-24T10:04:33.447Z",
+      "auctionFetchedAt": "2026-12-25T01:05:53.842Z",
       "key": "cashconverters:cc-188492896",
       "status": "active",
       "siteId": "cashconverters",
@@ -4228,9 +4228,9 @@
         "src-a-eufy"
       ],
       "firstSeenAt": "2026-12-21T00:11:41.837Z",
-      "lastSeenAt": "2026-12-24T10:02:41.079Z",
-      "firstSeen": "2026-12-24T10:02:41.079Z",
-      "lastSeen": "2026-12-24T10:02:41.079Z",
+      "lastSeenAt": "2026-12-25T01:03:55.834Z",
+      "firstSeen": "2026-12-25T01:03:55.834Z",
+      "lastSeen": "2026-12-25T01:03:55.834Z",
       "aiContext": "eufy (eufy camera, eufy HomeBase, Any eufy item)",
       "ai": {
         "isTruePositive": true,
@@ -4253,7 +4253,7 @@
       "currentBid": 69.5,
       "minimumBid": 69.5,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-24T10:03:16.622Z",
+      "auctionFetchedAt": "2026-12-25T01:04:33.048Z",
       "key": "cashconverters:cc-188523554",
       "status": "active",
       "siteId": "cashconverters",
@@ -4268,9 +4268,9 @@
         "src-a-power-tools"
       ],
       "firstSeenAt": "2026-12-21T10:21:46.792Z",
-      "lastSeenAt": "2026-12-24T10:02:41.079Z",
-      "firstSeen": "2026-12-24T10:02:41.079Z",
-      "lastSeen": "2026-12-24T10:02:41.079Z",
+      "lastSeenAt": "2026-12-25T01:03:55.834Z",
+      "firstSeen": "2026-12-25T01:03:55.834Z",
+      "lastSeen": "2026-12-25T01:03:55.834Z",
       "aiContext": "Cordless Power Equipment (Arc Lithium Battery Pack, Any EGO 56V item)",
       "ai": {
         "isTruePositive": true,
@@ -4293,7 +4293,7 @@
       "currentBid": 449.5,
       "minimumBid": 449.5,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-24T10:04:12.911Z",
+      "auctionFetchedAt": "2026-12-25T01:05:32.470Z",
       "key": "cashconverters:cc-188550148",
       "status": "active",
       "siteId": "cashconverters",
@@ -4309,9 +4309,9 @@
         "src-a-bluetti"
       ],
       "firstSeenAt": "2026-12-22T02:32:55.913Z",
-      "lastSeenAt": "2026-12-24T10:02:41.079Z",
-      "firstSeen": "2026-12-24T10:02:41.079Z",
-      "lastSeen": "2026-12-24T10:02:41.079Z",
+      "lastSeenAt": "2026-12-25T01:03:55.834Z",
+      "firstSeen": "2026-12-25T01:03:55.834Z",
+      "lastSeen": "2026-12-25T01:03:55.834Z",
       "aiContext": "Bluetti Power Stations (Bluetti AC power station, Bluetti Power Station power station, Any Bluetti item (solar panel, battery, accessory))",
       "ai": {
         "isTruePositive": true,
@@ -4334,7 +4334,7 @@
       "currentBid": 19.5,
       "minimumBid": 19.5,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-24T10:03:54.107Z",
+      "auctionFetchedAt": "2026-12-25T01:05:12.466Z",
       "key": "cashconverters:cc-188603551",
       "status": "active",
       "siteId": "cashconverters",
@@ -4348,9 +4348,9 @@
         "src-a-baseus-blade"
       ],
       "firstSeenAt": "2026-12-22T09:59:53.534Z",
-      "lastSeenAt": "2026-12-24T10:02:41.079Z",
-      "firstSeen": "2026-12-24T10:02:41.079Z",
-      "lastSeen": "2026-12-24T10:02:41.079Z",
+      "lastSeenAt": "2026-12-25T01:03:55.834Z",
+      "firstSeen": "2026-12-25T01:03:55.834Z",
+      "lastSeen": "2026-12-25T01:03:55.834Z",
       "aiContext": "Baseus Power (chargers / power banks) (Baseus power bank)",
       "ai": {
         "isTruePositive": true,
@@ -4373,7 +4373,7 @@
       "currentBid": 529,
       "minimumBid": 529,
       "bidCount": 0,
-      "auctionFetchedAt": "2026-12-24T10:05:13.318Z",
+      "auctionFetchedAt": "2026-12-25T01:06:36.422Z",
       "key": "cashconverters:cc-188649556",
       "status": "active",
       "siteId": "cashconverters",
@@ -4387,9 +4387,9 @@
         "src-a-smartlock"
       ],
       "firstSeenAt": "2026-12-23T03:02:46.702Z",
-      "lastSeenAt": "2026-12-24T10:02:41.079Z",
-      "firstSeen": "2026-12-24T10:02:41.079Z",
-      "lastSeen": "2026-12-24T10:02:41.079Z",
+      "lastSeenAt": "2026-12-25T01:03:55.834Z",
+      "firstSeen": "2026-12-25T01:03:55.834Z",
+      "lastSeen": "2026-12-25T01:03:55.834Z",
       "aiContext": "Smart lock (Smart lock)",
       "ai": {
         "isTruePositive": true,
@@ -4421,9 +4421,9 @@
         "src-b-display-65"
       ],
       "firstSeenAt": "2026-12-24T10:02:41.079Z",
-      "lastSeenAt": "2026-12-24T10:02:41.079Z",
-      "firstSeen": "2026-12-24T10:02:41.079Z",
-      "lastSeen": "2026-12-24T10:02:41.079Z",
+      "lastSeenAt": "2026-12-25T01:03:55.834Z",
+      "firstSeen": "2026-12-25T01:03:55.834Z",
+      "lastSeen": "2026-12-25T01:03:55.834Z",
       "aiContext": "Displays 65\" / OLED (Ref 65\" Display Generic)",
       "ai": {
         "isTruePositive": true,
