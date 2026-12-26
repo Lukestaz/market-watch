@@ -38,7 +38,7 @@ Executing search: Source A - Bluetti Power Stations (cashconverters)
 [CashConverters] Found 1 listings for /Browse?FullTextQuery=Bluetti&StatusFilter=active_only
 Executing search: Source B - Bluetti Power Stations (dollardealers)
 [DollarDealers] Fetching: https://dollardealers.co.nz/?s=bluetti&post_type=product
-[DollarDealers] Found 0 listings for /?s=bluetti&post_type=product
+[DollarDealers] Found 16 listings for /?s=bluetti&post_type=product
 Executing search: Source A - EcoFlow Power Stations (cashconverters)
 [CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=EcoFlow&StatusFilter=active_only
 [CashConverters] Found 2 listings for /Browse?FullTextQuery=EcoFlow&StatusFilter=active_only
@@ -87,7 +87,7 @@ Executing search: Source A - Schlage (cashconverters)
 Executing search: Source B - Schlage (dollardealers)
 [DollarDealers] Fetching: https://dollardealers.co.nz/?s=schlage&post_type=product
 [DollarDealers] Found 0 listings for /?s=schlage&post_type=product
-Total raw listings collected: 98
+Total raw listings collected: 104
 [Details] Enriching high item: Ego Battery 56V 2.5AH BA1400
 [Details] Enriching high item: Ego Battery 2.5AH 56V 2023 BA1400T
 [Details] Enriching high item: Ego Tool Charger POWER+ CHARGER 56V CH2100E
@@ -102,19 +102,19 @@ Total raw listings collected: 98
 [Details] Enriching high item: ANKER POWERBANK
 [Details] Enriching high item: Baseus 20,800mAh Portable Power Bank
 [Details] Enriching high item: Bluetti Portable Power Station AC180P
-[Details] Enriching high item: Eufy Security Camera S3 PRO CAMERA ADD ON
 [Details] Enriching high item: Eufy Security Camera Set 2X CAM 2C PRO + HOMEBASE 2 T8010
 [Details] Enriching high item: Eufy Security Camera EUFYCAM C35 T8110
 [Details] Enriching high item: Eufy Security Camera EUFYCAM C35 T8110
 [Details] Enriching high item: Eufy Security Camera EUFYCAM 2C T8113V
 [Details] Enriching high item: Eufy Security Camera INDOOR CAM 2K PAN & TILT
 [Details] Enriching high item: Eufy 2K Doorbell Battery + Homebase 2 *Used* E8123C12
+[Details] Enriching high item: Eufy Security Camera S3 PRO CAMERA ADD ON
 [Details] Enriching high item: EUFY SECURITY CAMERA S330
 [Details] Enriching high item: EUFY CAMERA 2K RESOLUTION CAM2C PRO3
 Candidate listings passing keyword rules: 32
-[AI] "Lg Smart Tv 65 INCH" -> Fair Price (score: 5/10, valid: true)
 [AI] "Lg Tv - 65 Inch 4K Uhd Smart Led 65UP7550PVG" -> Great Deal (score: 8/10, valid: true)
 [AI] "Lg Tv 65 INCH SMART 65UA7350PSB" -> Great Deal (score: 8/10, valid: true)
+[AI] "Lg Smart Tv 65 INCH" -> Fair Price (score: 5/10, valid: true)
 [AI] "Ego Battery 56V 2.5AH BA1400" -> Fair Price (score: 5/10, valid: true)
 [AI] "Ego Battery 2.5AH 56V 2023 BA1400T" -> Steal (score: 9/10, valid: true)
 [AI] "Ego Tool Charger POWER+ CHARGER 56V CH2100E" -> Overpriced (score: 1/10, valid: true)
@@ -132,14 +132,14 @@ Candidate listings passing keyword rules: 32
 [AI] "Baseus 20,800mAh Portable Power Bank" -> Fair Price (score: 6/10, valid: true)
 [AI] "Bluetti Portable Power Station AC180P" -> Great Deal (score: 8/10, valid: true)
 [AI] "Ecoflow Inverter 245WH EFR705" -> Great Deal (score: 8/10, valid: true)
-[AI] "Eufy Smart Home Security Hub" -> Great Deal (score: 8/10, valid: true)
-[AI] "Eufy Security Camera S3 PRO CAMERA ADD ON" -> Great Deal (score: 8/10, valid: true)
 [AI] "Eufy Security Camera Set 2X CAM 2C PRO + HOMEBASE 2 T8010" -> Overpriced (score: 3/10, valid: true)
 [AI] "Eufy Security Camera EUFYCAM C35 T8110" -> Fair Price (score: 5/10, valid: true)
 [AI] "Eufy Security Camera EUFYCAM C35 T8110" -> Fair Price (score: 5/10, valid: true)
 [AI] "Eufy Security Camera EUFYCAM 2C T8113V" -> Fair Price (score: 6/10, valid: true)
 [AI] "Eufy Security Camera INDOOR CAM 2K PAN & TILT" -> Overpriced (score: 3/10, valid: true)
 [AI] "Eufy 2K Doorbell Battery + Homebase 2 *Used* E8123C12" -> Fair Price (score: 6/10, valid: true)
+[AI] "Eufy Security Camera S3 PRO CAMERA ADD ON" -> Great Deal (score: 8/10, valid: true)
+[AI] "Eufy Smart Home Security Hub" -> Great Deal (score: 8/10, valid: true)
 [AI] "EUFY SECURITY CAMERA S330" -> Great Deal (score: 7/10, valid: true)
 [AI] "EUFY CAMERA 2K RESOLUTION CAM2C PRO3" -> Overpriced (score: 3/10, valid: true)
 [AI] "Tuya Smart Lock P12/P14" -> Overpriced (score: 4/10, valid: true)
