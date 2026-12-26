@@ -1,3 +1,5 @@
+Executing search: Source B - FIMI Drones (all models) (dollardealers)
+[DollarDealers] Fetching: https://dollardealers.co.nz/?s=fimi&post_type=product
 [DollarDealers] Found 0 listings for /?s=fimi&post_type=product
 Executing search: Source A - XMRC Drones (M9 and other models) (cashconverters)
 [CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=XMRC&StatusFilter=active_only
@@ -49,7 +51,6 @@ Total raw listings collected: 98
 [Details] Enriching high item: Baseus Powerbank **10K**
 [Details] Enriching high item: ANKER POWERBANK
 [Details] Enriching high item: Baseus 20,800mAh Portable Power Bank
-[Details] Enriching high item: Bluetti Portable Power Station 300W
 [Details] Enriching high item: Bluetti Portable Power Station AC180P
 [Details] Enriching high item: Eufy Security Camera S3 PRO CAMERA ADD ON
 [Details] Enriching high item: Eufy Security Camera Set 2X CAM 2C PRO + HOMEBASE 2 T8010
@@ -60,7 +61,7 @@ Total raw listings collected: 98
 [Details] Enriching high item: Eufy 2K Doorbell Battery + Homebase 2 *Used* E8123C12
 [Details] Enriching high item: EUFY SECURITY CAMERA S330
 [Details] Enriching high item: EUFY CAMERA 2K RESOLUTION CAM2C PRO3
-Candidate listings passing keyword rules: 33
+Candidate listings passing keyword rules: 32
 [AI] "Lg Smart Tv 65 INCH" -> Fair Price (score: 5/10, valid: true)
 [AI] "Lg Tv - 65 Inch 4K Uhd Smart Led 65UP7550PVG" -> Great Deal (score: 8/10, valid: true)
 [AI] "Lg Tv 65 INCH SMART 65UA7350PSB" -> Great Deal (score: 8/10, valid: true)
@@ -79,7 +80,6 @@ Candidate listings passing keyword rules: 33
 [AI] "LG Smart TV 65-inch 4K" -> Great Deal (score: 8/10, valid: true)
 [AI] "ANKER POWERBANK" -> Fair Price (score: 6/10, valid: true)
 [AI] "Baseus 20,800mAh Portable Power Bank" -> Fair Price (score: 6/10, valid: true)
-[AI] "Bluetti Portable Power Station 300W" -> Fair Price (score: 6/10, valid: true)
 [AI] "Bluetti Portable Power Station AC180P" -> Great Deal (score: 8/10, valid: true)
 [AI] "Ecoflow Inverter 245WH EFR705" -> Great Deal (score: 8/10, valid: true)
 [AI] "Eufy Smart Home Security Hub" -> Great Deal (score: 8/10, valid: true)
@@ -94,7 +94,7 @@ Candidate listings passing keyword rules: 33
 [AI] "EUFY CAMERA 2K RESOLUTION CAM2C PRO3" -> Overpriced (score: 3/10, valid: true)
 [AI] "Tuya Smart Lock P12/P14" -> Overpriced (score: 4/10, valid: true)
 [AI] "Philips Smart Lock EASYKEY 7300 73005HWS" -> Fair Price (score: 5/10, valid: true)
-Listings verified after AI assessment: 33
-Listing events detected: 33
+Listings verified after AI assessment: 32
+Listing events detected: 32
 [UI] Generated index.html and feed.json in ./dist
 Market Watch run complete.
