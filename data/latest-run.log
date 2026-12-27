@@ -38,7 +38,7 @@ Executing search: Source A - Bluetti Power Stations (cashconverters)
 [CashConverters] Found 0 listings for /Browse?FullTextQuery=Bluetti&StatusFilter=active_only
 Executing search: Source B - Bluetti Power Stations (dollardealers)
 [DollarDealers] Fetching: https://dollardealers.co.nz/?s=bluetti&post_type=product
-[DollarDealers] Found 16 listings for /?s=bluetti&post_type=product
+[DollarDealers] Found 0 listings for /?s=bluetti&post_type=product
 Executing search: Source A - EcoFlow Power Stations (cashconverters)
 [CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=EcoFlow&StatusFilter=active_only
 [CashConverters] Found 2 listings for /Browse?FullTextQuery=EcoFlow&StatusFilter=active_only
@@ -77,7 +77,7 @@ Executing search: Source B - FamiLock (dollardealers)
 [DollarDealers] Found 0 listings for /?s=familock&post_type=product
 Executing search: Source A - Smart lock (cashconverters)
 [CashConverters] Fetching: https://shop.cashconverters.co.nz/Browse?FullTextQuery=smart%20lock&StatusFilter=active_only
-[CashConverters] Found 4 listings for /Browse?FullTextQuery=smart%20lock&StatusFilter=active_only
+[CashConverters] Found 5 listings for /Browse?FullTextQuery=smart%20lock&StatusFilter=active_only
 Executing search: Source B - Smart lock (dollardealers)
 [DollarDealers] Fetching: https://dollardealers.co.nz/?s=smart+lock&post_type=product
 [DollarDealers] Found 32 listings for /?s=smart+lock&post_type=product
@@ -87,7 +87,7 @@ Executing search: Source A - Schlage (cashconverters)
 Executing search: Source B - Schlage (dollardealers)
 [DollarDealers] Fetching: https://dollardealers.co.nz/?s=schlage&post_type=product
 [DollarDealers] Found 0 listings for /?s=schlage&post_type=product
-Total raw listings collected: 103
+Total raw listings collected: 98
 [Details] Enriching high item: Ego Battery 56V 2.5AH BA1400
 [Details] Enriching high item: Ego Battery 2.5AH 56V 2023 BA1400T
 [Details] Enriching high item: Ego Tool Charger POWER+ CHARGER 56V CH2100E
@@ -140,8 +140,8 @@ Candidate listings passing keyword rules: 31
 [AI] "Eufy Smart Home Security Hub" -> Great Deal (score: 8/10, valid: true)
 [AI] "EUFY SECURITY CAMERA S330" -> Great Deal (score: 7/10, valid: true)
 [AI] "EUFY CAMERA 2K RESOLUTION CAM2C PRO3" -> Overpriced (score: 3/10, valid: true)
-[AI] "Tuya Smart Lock P12/P14" -> Overpriced (score: 4/10, valid: true)
 [AI] "Philips Smart Lock EASYKEY 7300 73005HWS" -> Fair Price (score: 5/10, valid: true)
+[AI] "Tuya Smart Lock P12/P14" -> Overpriced (score: 4/10, valid: true)
 Listings verified after AI assessment: 31
 Listing events detected: 31
 [UI] Generated index.html and feed.json in ./dist
