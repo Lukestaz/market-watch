@@ -9,8 +9,8 @@ export const latestRun = {
     "pipeline": "success",
     "pagesOutput": "success"
   },
-  "commit": "8f033f1b58593e667912eab4470b1fa562234952",
-  "runUrl": "https://github.com/Lukestaz/market-watch/actions/runs/52669150187",
-  "finishedAt": "2026-12-30T03:16:52.952Z",
+  "commit": "8d0b31f64a20258f0d52057eb989d2e9fb12fd22",
+  "runUrl": "https://github.com/Lukestaz/market-watch/actions/runs/52731137699",
+  "finishedAt": "2026-12-30T10:33:22.660Z",
   "summary": "[AI] \"ANKER POWERBANK\" -> Fair Price (score: 6/10, valid: true)\n[AI] \"Baseus 20,800mAh Portable Power Bank\" -> Fair Price (score: 6/10, valid: true)\n[AI] \"Eufy Security Camera INDOOR CAM 2K PAN & TILT\" -> Overpriced (score: 3/10, valid: true)\n[AI] \"Eufy 2K Doorbell Battery + Homebase 2 *Used* E8123C12\" -> Fair Price (score: 6/10, valid: true)\n[AI] \"Eufy Security Camera S3 PRO CAMERA ADD ON\" -> Great Deal (score: 8/10, valid: true)\n[AI] \"Eufy Security Camera Set 2X CAM 2C PRO + HOMEBASE 2 T8010\" -> Great Deal (score: 7/10, valid: true)\n[AI] \"Eufy Smart Home Security Hub\" -> Great Deal (score: 8/10, valid: true)\n[AI] \"Eufy Security Camera EUFYCAM C35 T8110\" -> Fair Price (score: 5/10, valid: true)\n[AI] \"Eufy Security Camera EUFYCAM C35 T8110\" -> Fair Price (score: 5/10, valid: true)\n[AI] \"Eufy Security Camera EUFYCAM 2C T8113V\" -> Fair Price (score: 6/10, valid: true)\n[AI] \"Eufy Security Camera 2K Ai 8Gb\" -> Fair Price (score: 5/10, valid: true)\n[AI] \"EUFY SECURITY CAMERA S330\" -> Great Deal (score: 7/10, valid: true)\n[AI] \"EUFY CAMERA 2K RESOLUTION CAM2C PRO3\" -> Overpriced (score: 3/10, valid: true)\n[AI] \"Philips Smart Lock EASYKEY 7300 73005HWS\" -> Fair Price (score: 5/10, valid: true)\n[AI] \"Tuya Smart Lock P12/P14\" -> Overpriced (score: 4/10, valid: true)\nListings verified after AI assessment: 31\nListing events detected: 31\n[UI] Generated index.html and feed.json in ./dist\nMarket Watch run complete.\n"
 } as const;
