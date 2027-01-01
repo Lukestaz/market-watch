@@ -98,8 +98,8 @@ Total raw listings collected: 97
 [Details] Enriching high item: Anker Power Bank 25K ANKER POWER BANK
 [Details] Enriching high item: Anker Power Bank 25K POWER BANK
 [Details] Enriching high item: Anker Powerbank **10,000Mah**New**
-[Details] Enriching high item: Baseus Power Bank 10K
 [Details] Enriching high item: Baseus Powerbank **10K**
+[Details] Enriching high item: Baseus Power Bank 10K
 [Details] Enriching high item: ANKER POWERBANK
 [Details] Enriching high item: Baseus 20,800mAh Portable Power Bank
 [Details] Enriching high item: Eufy Security Camera INDOOR CAM 2K PAN & TILT
@@ -113,9 +113,9 @@ Total raw listings collected: 97
 [Details] Enriching high item: EUFY SECURITY CAMERA S330
 [Details] Enriching high item: EUFY CAMERA 2K RESOLUTION CAM2C PRO3
 Candidate listings passing keyword rules: 32
-[AI] "Lg Tv 65 INCH SMART 65UA7350PSB" -> Great Deal (score: 8/10, valid: true)
 [AI] "Lg Smart Tv 65 INCH" -> Fair Price (score: 5/10, valid: true)
 [AI] "Lg Smart Tv #56 65INCH SMART TV 65UA8055PSA" -> Overpriced (score: 4/10, valid: true)
+[AI] "Lg Tv 65 INCH SMART 65UA7350PSB" -> Great Deal (score: 8/10, valid: true)
 [AI] "Ego Lithium Ion Battery**56V BA2240E" -> Steal (score: 9/10, valid: true)
 [AI] "Ego Tool Battery - 56V 4.0Ah BA2240E**Faulty - Parts Only**" -> Overpriced (score: 3/10, valid: true)
 [AI] "Ego 56V Cordless Line Trimmer ST1400E- ST" -> Steal (score: 10/10, valid: true)
@@ -126,9 +126,9 @@ Candidate listings passing keyword rules: 32
 [AI] "Anker Power Bank 25K ANKER POWER BANK" -> Great Deal (score: 8/10, valid: true)
 [AI] "Anker Power Bank 25K POWER BANK" -> Great Deal (score: 8/10, valid: true)
 [AI] "Anker Powerbank **10,000Mah**New**" -> Great Deal (score: 8/10, valid: true)
+[AI] "Baseus Powerbank **10K**" -> Fair Price (score: 6.5/10, valid: true)
 [AI] "Baseus Wireless Charger 5000 MAH" -> Fair Price (score: 5/10, valid: true)
 [AI] "Baseus Power Bank 10K" -> Fair Price (score: 4/10, valid: true)
-[AI] "Baseus Powerbank **10K**" -> Fair Price (score: 6.5/10, valid: true)
 [AI] "LG Smart TV 65-inch 4K" -> Great Deal (score: 8/10, valid: true)
 [AI] "ANKER POWERBANK" -> Fair Price (score: 6/10, valid: true)
 [AI] "Baseus 20,800mAh Portable Power Bank" -> Fair Price (score: 6/10, valid: true)
